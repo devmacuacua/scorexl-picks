@@ -1,0 +1,257 @@
+{
+  "date": "2026-11-28",
+  "sport": "NBA",
+  "profile": "handicap_plus",
+  "note": "Recolha fresca OK (generated_at 2026-11-28T19:47:57Z). 5 jogos, todos com odds 1xBet e Pinnacle (5/5). 93 linhas 1xBet entre 1.80 e 2.00 comparadas com a Pinnacle (16 de handicap +): nenhum handicap + com valor >= 1.025. Melhor handicap + rejeitado: Philadelphia 76ers +13 (Rockets vs 76ers) 1xBet 1.87 vs Pinnacle 1.85/2.03, P_justa 0.523, valor 0.978. Fora do perfil: 1 (Hornets -5 @1.82, valor 1.027); Under 212/213/214 de Hornets-Nets ignorados por linhas inteiras 1xBet incoerentes com as .5 vizinhas. Sombra: 24 candidatos {'over_modelo': 16, 'azarao': 8}, melhor valor contra a Pinnacle 0.973. Lesões (web): 76ers sem Embiid, LeBron James e Jaylen Brown; Thunder com várias baixas (Holmgren listado); Magic com Banchero listado; sem palpites, não afeta. Sem palpites hoje.",
+  "picks": [],
+  "fora_perfil": [
+    {
+      "match": "Charlotte Hornets vs Brooklyn Nets",
+      "tipoff_maputo": "2026-11-29T01:00+02:00",
+      "market": "handicap",
+      "strategy": "pinnacle_value",
+      "selection": "Charlotte Hornets -5",
+      "line": -5,
+      "min_odds": 1.8,
+      "odds_ref": 1.82,
+      "bookmaker": "1xBet",
+      "sharp_odds": {
+        "bookmaker": "Pinnacle",
+        "Hornets -5": 1.72,
+        "Nets +5": 2.23
+      },
+      "win_prob": 0.565,
+      "confidence": "media",
+      "stake_units": 0.5,
+      "reason": "Fora do perfil (handicap negativo). Pinnacle Hornets -5 1.72 / Nets +5 2.23 (generated_at 2026-11-28T19:47:57Z) → P_justa 0.565; 1xBet 1.82 → valor 1.027. Linha inteira (push se margem 5)."
+    }
+  ],
+  "shadow": [
+    {
+      "match": "Washington Wizards vs Orlando Magic",
+      "strategy": "over_modelo",
+      "selection": "Over 217.5",
+      "odds_1xbet": 1.82,
+      "p_modelo": 0.626,
+      "p_pinnacle_justa": 0.514,
+      "valor_pinnacle": 0.936
+    },
+    {
+      "match": "Washington Wizards vs Orlando Magic",
+      "strategy": "over_modelo",
+      "selection": "Over 218",
+      "odds_1xbet": 1.87,
+      "p_modelo": 0.616,
+      "p_pinnacle_justa": 0.503,
+      "valor_pinnacle": 0.94
+    },
+    {
+      "match": "Washington Wizards vs Orlando Magic",
+      "strategy": "over_modelo",
+      "selection": "Over 218.5",
+      "odds_1xbet": 1.92,
+      "p_modelo": 0.605,
+      "p_pinnacle_justa": 0.491,
+      "valor_pinnacle": 0.943
+    },
+    {
+      "match": "Washington Wizards vs Orlando Magic",
+      "strategy": "over_modelo",
+      "selection": "Over 219",
+      "odds_1xbet": 1.93,
+      "p_modelo": 0.594,
+      "p_pinnacle_justa": 0.478,
+      "valor_pinnacle": 0.923
+    },
+    {
+      "match": "Washington Wizards vs Orlando Magic",
+      "strategy": "over_modelo",
+      "selection": "Over 219.5",
+      "odds_1xbet": 2.0,
+      "p_modelo": 0.584,
+      "p_pinnacle_justa": 0.468,
+      "valor_pinnacle": 0.936
+    },
+    {
+      "match": "Washington Wizards vs Orlando Magic",
+      "strategy": "over_modelo",
+      "selection": "Over 220",
+      "odds_1xbet": 1.98,
+      "p_modelo": 0.573,
+      "p_pinnacle_justa": 0.456,
+      "valor_pinnacle": 0.904
+    },
+    {
+      "match": "Charlotte Hornets vs Brooklyn Nets",
+      "strategy": "azarao",
+      "selection": "Brooklyn Nets +6",
+      "odds_1xbet": 1.93,
+      "p_modelo": 0.639,
+      "p_pinnacle_justa": 0.469,
+      "valor_pinnacle": 0.906
+    },
+    {
+      "match": "Charlotte Hornets vs Brooklyn Nets",
+      "strategy": "over_modelo",
+      "selection": "Over 214",
+      "odds_1xbet": 1.93,
+      "p_modelo": 0.64,
+      "p_pinnacle_justa": 0.456,
+      "valor_pinnacle": 0.881
+    },
+    {
+      "match": "Charlotte Hornets vs Brooklyn Nets",
+      "strategy": "over_modelo",
+      "selection": "Over 215",
+      "odds_1xbet": 1.98,
+      "p_modelo": 0.619,
+      "p_pinnacle_justa": 0.472,
+      "valor_pinnacle": 0.934
+    },
+    {
+      "match": "Charlotte Hornets vs Brooklyn Nets",
+      "strategy": "over_modelo",
+      "selection": "Over 211.5",
+      "odds_1xbet": 1.86,
+      "p_modelo": 0.69,
+      "p_pinnacle_justa": 0.515,
+      "valor_pinnacle": 0.959
+    },
+    {
+      "match": "Charlotte Hornets vs Brooklyn Nets",
+      "strategy": "over_modelo",
+      "selection": "Over 212.5",
+      "odds_1xbet": 1.94,
+      "p_modelo": 0.67,
+      "p_pinnacle_justa": 0.494,
+      "valor_pinnacle": 0.957
+    },
+    {
+      "match": "Charlotte Hornets vs Brooklyn Nets",
+      "strategy": "over_modelo",
+      "selection": "Over 213",
+      "odds_1xbet": 1.87,
+      "p_modelo": 0.66,
+      "p_pinnacle_justa": 0.481,
+      "valor_pinnacle": 0.899
+    },
+    {
+      "match": "Chicago Bulls vs Indiana Pacers",
+      "strategy": "azarao",
+      "selection": "Indiana Pacers +3",
+      "odds_1xbet": 1.88,
+      "p_modelo": 0.574,
+      "p_pinnacle_justa": 0.512,
+      "valor_pinnacle": 0.962
+    },
+    {
+      "match": "Chicago Bulls vs Indiana Pacers",
+      "strategy": "azarao",
+      "selection": "Indiana Pacers +2.5",
+      "odds_1xbet": 1.93,
+      "p_modelo": 0.558,
+      "p_pinnacle_justa": 0.491,
+      "valor_pinnacle": 0.948
+    },
+    {
+      "match": "Chicago Bulls vs Indiana Pacers",
+      "strategy": "azarao",
+      "selection": "Indiana Pacers +3.5",
+      "odds_1xbet": 1.82,
+      "p_modelo": 0.59,
+      "p_pinnacle_justa": 0.532,
+      "valor_pinnacle": 0.968
+    },
+    {
+      "match": "Milwaukee Bucks vs Oklahoma City Thunder",
+      "strategy": "azarao",
+      "selection": "Milwaukee Bucks +11.5",
+      "odds_1xbet": 1.94,
+      "p_modelo": 0.501,
+      "p_pinnacle_justa": 0.494,
+      "valor_pinnacle": 0.958
+    },
+    {
+      "match": "Milwaukee Bucks vs Oklahoma City Thunder",
+      "strategy": "azarao",
+      "selection": "Milwaukee Bucks +12",
+      "odds_1xbet": 1.89,
+      "p_modelo": 0.517,
+      "p_pinnacle_justa": 0.514,
+      "valor_pinnacle": 0.972
+    },
+    {
+      "match": "Milwaukee Bucks vs Oklahoma City Thunder",
+      "strategy": "azarao",
+      "selection": "Milwaukee Bucks +12.5",
+      "odds_1xbet": 1.82,
+      "p_modelo": 0.534,
+      "p_pinnacle_justa": 0.535,
+      "valor_pinnacle": 0.973
+    },
+    {
+      "match": "Houston Rockets vs Philadelphia 76ers",
+      "strategy": "azarao",
+      "selection": "Philadelphia 76ers +12",
+      "odds_1xbet": 1.98,
+      "p_modelo": 0.649,
+      "p_pinnacle_justa": 0.482,
+      "valor_pinnacle": 0.954
+    },
+    {
+      "match": "Houston Rockets vs Philadelphia 76ers",
+      "strategy": "over_modelo",
+      "selection": "Over 219",
+      "odds_1xbet": 1.83,
+      "p_modelo": 0.676,
+      "p_pinnacle_justa": 0.521,
+      "valor_pinnacle": 0.953
+    },
+    {
+      "match": "Houston Rockets vs Philadelphia 76ers",
+      "strategy": "over_modelo",
+      "selection": "Over 219.5",
+      "odds_1xbet": 1.89,
+      "p_modelo": 0.666,
+      "p_pinnacle_justa": 0.509,
+      "valor_pinnacle": 0.962
+    },
+    {
+      "match": "Houston Rockets vs Philadelphia 76ers",
+      "strategy": "over_modelo",
+      "selection": "Over 220",
+      "odds_1xbet": 1.93,
+      "p_modelo": 0.655,
+      "p_pinnacle_justa": 0.499,
+      "valor_pinnacle": 0.962
+    },
+    {
+      "match": "Houston Rockets vs Philadelphia 76ers",
+      "strategy": "over_modelo",
+      "selection": "Over 220.5",
+      "odds_1xbet": 1.95,
+      "p_modelo": 0.645,
+      "p_pinnacle_justa": 0.486,
+      "valor_pinnacle": 0.947
+    },
+    {
+      "match": "Houston Rockets vs Philadelphia 76ers",
+      "strategy": "over_modelo",
+      "selection": "Over 221",
+      "odds_1xbet": 1.99,
+      "p_modelo": 0.635,
+      "p_pinnacle_justa": 0.474,
+      "valor_pinnacle": 0.943
+    }
+  ],
+  "avoid": [
+    {
+      "match": "Houston Rockets vs Philadelphia 76ers",
+      "reason": "76ers sem Embiid, LeBron e Jaylen Brown; linha já ajustada, sem valor"
+    },
+    {
+      "match": "Milwaukee Bucks vs Oklahoma City Thunder",
+      "reason": "Thunder com várias baixas; sem valor no handicap +"
+    }
+  ]
+}
