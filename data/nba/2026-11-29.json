@@ -150,21 +150,21 @@
    "id": 519814,
    "home": "Washington Wizards",
    "away": "Orlando Magic",
-   "status": "Q2",
-   "score_home": 23,
-   "score_away": 37,
+   "status": "Q3",
+   "score_home": 54,
+   "score_away": 87,
    "quarters": {
     "q1": [
      21,
      30
     ],
     "q2": [
-     2,
-     7
+     17,
+     38
     ],
     "q3": [
-     null,
-     null
+     16,
+     19
     ],
     "q4": [
      null,
@@ -180,17 +180,17 @@
    "id": 519815,
    "home": "Charlotte Hornets",
    "away": "Brooklyn Nets",
-   "status": "NS",
-   "score_home": null,
-   "score_away": null,
+   "status": "Q2",
+   "score_home": 26,
+   "score_away": 42,
    "quarters": {
     "q1": [
-     null,
-     null
+     21,
+     39
     ],
     "q2": [
-     null,
-     null
+     5,
+     3
     ],
     "q3": [
      null,
@@ -1651,7 +1651,7 @@
    }
   }
  },
- "generated_at": "2026-11-28T22:44:18+00:00",
+ "generated_at": "2026-11-28T23:40:39+00:00",
  "source": "api-sports.io",
  "api_calls": 14,
  "errors": []
