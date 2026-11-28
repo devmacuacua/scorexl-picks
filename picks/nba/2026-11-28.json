@@ -1,9 +1,94 @@
 {
   "date": "2026-11-28",
   "sport": "NBA",
-  "profile": "handicap_plus",
-  "note": "Recolha fresca OK (generated_at 2026-11-28T19:47:57Z). 5 jogos, todos com odds 1xBet e Pinnacle (5/5). 93 linhas 1xBet entre 1.80 e 2.00 comparadas com a Pinnacle (16 de handicap +): nenhum handicap + com valor >= 1.025. Melhor handicap + rejeitado: Philadelphia 76ers +13 (Rockets vs 76ers) 1xBet 1.87 vs Pinnacle 1.85/2.03, P_justa 0.523, valor 0.978. Fora do perfil: 1 (Hornets -5 @1.82, valor 1.027); Under 212/213/214 de Hornets-Nets ignorados por linhas inteiras 1xBet incoerentes com as .5 vizinhas. Sombra: 24 candidatos {'over_modelo': 16, 'azarao': 8}, melhor valor contra a Pinnacle 0.973. Lesões (web): 76ers sem Embiid, LeBron James e Jaylen Brown; Thunder com várias baixas (Holmgren listado); Magic com Banchero listado; sem palpites, não afeta. Sem palpites hoje.",
-  "picks": [],
+  "profile": "handicap_plus_todos_jogos",
+  "note": "Recolha fresca OK (generated_at 2026-11-28T19:47:57Z). 5 jogos, todos com odds 1xBet e Pinnacle (5/5). 93 linhas 1xBet entre 1.80 e 2.00 comparadas com a Pinnacle (16 de handicap +): nenhum handicap + com valor >= 1.025. Melhor handicap + rejeitado: Philadelphia 76ers +13 (Rockets vs 76ers) 1xBet 1.87 vs Pinnacle 1.85/2.03, P_justa 0.523, valor 0.978. Fora do perfil: 1 (Hornets -5 @1.82, valor 1.027); Under 212/213/214 de Hornets-Nets ignorados por linhas inteiras 1xBet incoerentes com as .5 vizinhas. Sombra: 24 candidatos {'over_modelo': 16, 'azarao': 8}, melhor valor contra a Pinnacle 0.973. Lesões (web): 76ers sem Embiid, LeBron James e Jaylen Brown; Thunder com várias baixas (Holmgren listado); Magic com Banchero listado; sem palpites, não afeta. Sem palpites hoje. ATUALIZAÇÃO 29/11 00h50 Maputo: a pedido do Francisco (um palpite handicap + por jogo), acrescentados 4 palpites 'todos_jogos' (stake 0.25, valor < 1) com as odds de 19:47 UTC; a recolha nova já só trazia os jogos de 29/11. Wizards-Magic já tinha começado.",
+  "picks": [
+    {
+      "match": "Charlotte Hornets vs Brooklyn Nets",
+      "tipoff_maputo": "2026-11-29T01:00+02:00",
+      "market": "handicap",
+      "strategy": "todos_jogos",
+      "selection": "Brooklyn Nets +6.5",
+      "line": 6.5,
+      "min_odds": 1.83,
+      "odds_ref": 1.88,
+      "bookmaker": "1xBet",
+      "sharp_odds": {
+        "bookmaker": "Pinnacle",
+        "Brooklyn Nets +6.5": 1.99,
+        "Charlotte Hornets -6.5": 1.9
+      },
+      "win_prob": 0.488,
+      "valor_pinnacle": 0.918,
+      "confidence": "baixa",
+      "stake_units": 0.25,
+      "reason": "Regra 'todos os jogos' (pedido do Francisco a 29/11, publicado às 00h50 de Maputo). Melhor handicap + do jogo contra a Pinnacle: Pinnacle 1.99/1.9 → P_justa 0.488 (odd justa 2.05); 1xBet 1.88 → valor 0.918 (< 1, perda esperada). ODDS DE 2026-11-28T19:47:57Z (5 h antes): confirmar a linha e a odd na 1xBet."
+    },
+    {
+      "match": "Chicago Bulls vs Indiana Pacers",
+      "tipoff_maputo": "2026-11-29T03:00+02:00",
+      "market": "handicap",
+      "strategy": "todos_jogos",
+      "selection": "Indiana Pacers +3.5",
+      "line": 3.5,
+      "min_odds": 1.77,
+      "odds_ref": 1.82,
+      "bookmaker": "1xBet",
+      "sharp_odds": {
+        "bookmaker": "Pinnacle",
+        "Indiana Pacers +3.5": 1.82,
+        "Chicago Bulls -3.5": 2.07
+      },
+      "win_prob": 0.532,
+      "valor_pinnacle": 0.968,
+      "confidence": "baixa",
+      "stake_units": 0.25,
+      "reason": "Regra 'todos os jogos' (pedido do Francisco a 29/11, publicado às 00h50 de Maputo). Melhor handicap + do jogo contra a Pinnacle: Pinnacle 1.82/2.07 → P_justa 0.532 (odd justa 1.88); 1xBet 1.82 → valor 0.968 (< 1, perda esperada). ODDS DE 2026-11-28T19:47:57Z (5 h antes): confirmar a linha e a odd na 1xBet."
+    },
+    {
+      "match": "Milwaukee Bucks vs Oklahoma City Thunder",
+      "tipoff_maputo": "2026-11-29T03:00+02:00",
+      "market": "handicap",
+      "strategy": "todos_jogos",
+      "selection": "Milwaukee Bucks +12.5",
+      "line": 12.5,
+      "min_odds": 1.77,
+      "odds_ref": 1.82,
+      "bookmaker": "1xBet",
+      "sharp_odds": {
+        "bookmaker": "Pinnacle",
+        "Milwaukee Bucks +12.5": 1.81,
+        "Oklahoma City Thunder -12.5": 2.08
+      },
+      "win_prob": 0.535,
+      "valor_pinnacle": 0.973,
+      "confidence": "baixa",
+      "stake_units": 0.25,
+      "reason": "Regra 'todos os jogos' (pedido do Francisco a 29/11, publicado às 00h50 de Maputo). Melhor handicap + do jogo contra a Pinnacle: Pinnacle 1.81/2.08 → P_justa 0.535 (odd justa 1.87); 1xBet 1.82 → valor 0.973 (< 1, perda esperada). ODDS DE 2026-11-28T19:47:57Z (5 h antes): confirmar a linha e a odd na 1xBet. Lesões: Thunder com várias baixas (Holmgren listado)."
+    },
+    {
+      "match": "Houston Rockets vs Philadelphia 76ers",
+      "tipoff_maputo": "2026-11-29T03:30+02:00",
+      "market": "handicap",
+      "strategy": "todos_jogos",
+      "selection": "Philadelphia 76ers +13",
+      "line": 13.0,
+      "min_odds": 1.82,
+      "odds_ref": 1.87,
+      "bookmaker": "1xBet",
+      "sharp_odds": {
+        "bookmaker": "Pinnacle",
+        "Philadelphia 76ers +13": 1.85,
+        "Houston Rockets -13": 2.03
+      },
+      "win_prob": 0.523,
+      "valor_pinnacle": 0.978,
+      "confidence": "baixa",
+      "stake_units": 0.25,
+      "reason": "Regra 'todos os jogos' (pedido do Francisco a 29/11, publicado às 00h50 de Maputo). Melhor handicap + do jogo contra a Pinnacle: Pinnacle 1.85/2.03 → P_justa 0.523 (odd justa 1.91); 1xBet 1.87 → valor 0.978 (< 1, perda esperada). ODDS DE 2026-11-28T19:47:57Z (5 h antes): confirmar a linha e a odd na 1xBet. Lesões: 76ers sem Embiid, LeBron e J. Brown (já na linha)."
+    }
+  ],
   "fora_perfil": [
     {
       "match": "Charlotte Hornets vs Brooklyn Nets",
@@ -245,6 +330,10 @@
     }
   ],
   "avoid": [
+    {
+      "match": "Washington Wizards vs Orlando Magic",
+      "reason": "Já tinha começado (00h00) quando os palpites foram publicados"
+    },
     {
       "match": "Houston Rockets vs Philadelphia 76ers",
       "reason": "76ers sem Embiid, LeBron e Jaylen Brown; linha já ajustada, sem valor"
