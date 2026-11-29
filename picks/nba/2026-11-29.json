@@ -1,0 +1,504 @@
+{
+  "date": "2026-11-29",
+  "sport": "NBA",
+  "profile": "handicap_plus_todos_jogos",
+  "note": "Recolha fresca OK (generated_at 2026-11-29T13:21:40Z, 15h21 Maputo). 10 jogos; 8 com odds 1xBet e Pinnacle, 2 sem nenhuma odd no feed (Warriors-Clippers, Kings-Timberwolves) → avoid. Palpites: 0 pinnacle_value, 8 todos_jogos (todos com valor < 1; melhor Pelicans +11 valor 1.005). Fora do perfil: 0. Sombra: 35 candidatos {'azarao': 11, 'over_modelo': 18, 'favorito': 6}, melhor valor 1.013. Lesões (DK Network 29/11 06:00 UTC, Lakers Daily): Grizzlies com 6 baixas e Edey duvidoso; Raptors sem Barrett, Quickley questionável; Knicks com Anunoby/Hart/McBride questionáveis; Ja Morant (Blazers) questionável; Gobert e LaVine questionáveis. Corrida às 15h21 Maputo (antes do horário habitual): odds com 7+ h de antecedência, confirmar na 1xBet.",
+  "picks": [
+    {
+      "match": "Cleveland Cavaliers vs Miami Heat",
+      "tipoff_maputo": "2026-11-29T22:30+02:00",
+      "market": "handicap",
+      "strategy": "todos_jogos",
+      "selection": "Cleveland Cavaliers +1.5",
+      "line": 1.5,
+      "min_odds": 1.85,
+      "odds_ref": 1.9,
+      "bookmaker": "1xBet",
+      "sharp_odds": {
+        "bookmaker": "Pinnacle",
+        "Cleveland Cavaliers +1.5": 1.87,
+        "Miami Heat -1.5": 2.01
+      },
+      "win_prob": 0.518,
+      "valor_pinnacle": 0.984,
+      "confidence": "baixa",
+      "stake_units": 0.25,
+      "reason": "Regra 'todos os jogos'. Melhor handicap + do jogo contra a Pinnacle: Pinnacle Cleveland Cavaliers +1.5 1.87 / Miami Heat -1.5 2.01 → P_justa 0.518 (odd justa 1.93); 1xBet 1.9 → valor 0.984 (< 1, perda esperada ≈ 1.6%). Odds de 2026-11-29T13:21:40Z."
+    },
+    {
+      "match": "Memphis Grizzlies vs Los Angeles Lakers",
+      "tipoff_maputo": "2026-11-29T23:00+02:00",
+      "market": "handicap",
+      "strategy": "todos_jogos",
+      "selection": "Memphis Grizzlies +4.5",
+      "line": 4.5,
+      "min_odds": 1.8,
+      "odds_ref": 1.85,
+      "bookmaker": "1xBet",
+      "sharp_odds": {
+        "bookmaker": "Pinnacle",
+        "Memphis Grizzlies +4.5": 1.81,
+        "Los Angeles Lakers -4.5": 2.08
+      },
+      "win_prob": 0.535,
+      "valor_pinnacle": 0.989,
+      "confidence": "baixa",
+      "stake_units": 0.25,
+      "reason": "Regra 'todos os jogos'. Melhor handicap + do jogo contra a Pinnacle: Pinnacle Memphis Grizzlies +4.5 1.81 / Los Angeles Lakers -4.5 2.08 → P_justa 0.535 (odd justa 1.87); 1xBet 1.85 → valor 0.989 (< 1, perda esperada ≈ 1.1%). Odds de 2026-11-29T13:21:40Z. Lesões: Grizzlies com 6 baixas (Boozer, J. Grant, GG Jackson, Pippen Jr. fora), Edey duvidoso, I. Stewart questionável; Lakers sem baixas relevantes (Reaves regressou). Relatório de 28/11 à noite, a linha da Pinnacle de 13:21 UTC já o deve refletir; confirmar Edey."
+    },
+    {
+      "match": "San Antonio Spurs vs Boston Celtics",
+      "tipoff_maputo": "2026-11-29T23:00+02:00",
+      "market": "handicap",
+      "strategy": "todos_jogos",
+      "selection": "Boston Celtics +5.5",
+      "line": 5.5,
+      "min_odds": 1.78,
+      "odds_ref": 1.83,
+      "bookmaker": "1xBet",
+      "sharp_odds": {
+        "bookmaker": "Pinnacle",
+        "Boston Celtics +5.5": 1.83,
+        "San Antonio Spurs -5.5": 2.06
+      },
+      "win_prob": 0.53,
+      "valor_pinnacle": 0.969,
+      "confidence": "baixa",
+      "stake_units": 0.25,
+      "reason": "Regra 'todos os jogos'. Melhor handicap + do jogo contra a Pinnacle: Pinnacle Boston Celtics +5.5 1.83 / San Antonio Spurs -5.5 2.06 → P_justa 0.53 (odd justa 1.89); 1xBet 1.83 → valor 0.969 (< 1, perda esperada ≈ 3.1%). Odds de 2026-11-29T13:21:40Z. Lesões: Spurs: Keldon Johnson questionável; Celtics: Mitchell Robinson questionável."
+    },
+    {
+      "match": "Utah Jazz vs Phoenix Suns",
+      "tipoff_maputo": "2026-11-30T00:00+02:00",
+      "market": "handicap",
+      "strategy": "todos_jogos",
+      "selection": "Utah Jazz +5.5",
+      "line": 5.5,
+      "min_odds": 1.79,
+      "odds_ref": 1.84,
+      "bookmaker": "1xBet",
+      "sharp_odds": {
+        "bookmaker": "Pinnacle",
+        "Utah Jazz +5.5": 1.83,
+        "Phoenix Suns -5.5": 2.05
+      },
+      "win_prob": 0.528,
+      "valor_pinnacle": 0.972,
+      "confidence": "baixa",
+      "stake_units": 0.25,
+      "reason": "Regra 'todos os jogos'. Melhor handicap + do jogo contra a Pinnacle: Pinnacle Utah Jazz +5.5 1.83 / Phoenix Suns -5.5 2.05 → P_justa 0.528 (odd justa 1.89); 1xBet 1.84 → valor 0.972 (< 1, perda esperada ≈ 2.8%). Odds de 2026-11-29T13:21:40Z."
+    },
+    {
+      "match": "Toronto Raptors vs Denver Nuggets",
+      "tipoff_maputo": "2026-11-30T01:00+02:00",
+      "market": "handicap",
+      "strategy": "todos_jogos",
+      "selection": "Toronto Raptors +4",
+      "line": 4.0,
+      "min_odds": 1.86,
+      "odds_ref": 1.91,
+      "bookmaker": "1xBet",
+      "sharp_odds": {
+        "bookmaker": "Pinnacle",
+        "Toronto Raptors +4": 1.89,
+        "Denver Nuggets -4": 1.98
+      },
+      "win_prob": 0.512,
+      "valor_pinnacle": 0.977,
+      "confidence": "baixa",
+      "stake_units": 0.25,
+      "reason": "Regra 'todos os jogos'. Melhor handicap + do jogo contra a Pinnacle: Pinnacle Toronto Raptors +4 1.89 / Denver Nuggets -4 1.98 → P_justa 0.512 (odd justa 1.95); 1xBet 1.91 → valor 0.977 (< 1, perda esperada ≈ 2.3%). Odds de 2026-11-29T13:21:40Z. Linha inteira: push se a margem for exatamente 4. Lesões: Raptors sem RJ Barrett; Quickley, Murray-Boyles e Walter questionáveis (afetam a equipa do palpite: confirmar)."
+    },
+    {
+      "match": "Portland Trail Blazers vs New Orleans Pelicans",
+      "tipoff_maputo": "2026-11-30T01:00+02:00",
+      "market": "handicap",
+      "strategy": "todos_jogos",
+      "selection": "New Orleans Pelicans +11",
+      "line": 11.0,
+      "min_odds": 1.83,
+      "odds_ref": 1.88,
+      "bookmaker": "1xBet",
+      "sharp_odds": {
+        "bookmaker": "Pinnacle",
+        "New Orleans Pelicans +11": 1.81,
+        "Portland Trail Blazers -11": 2.08
+      },
+      "win_prob": 0.535,
+      "valor_pinnacle": 1.005,
+      "confidence": "baixa",
+      "stake_units": 0.25,
+      "reason": "Regra 'todos os jogos'. Melhor handicap + do jogo contra a Pinnacle: Pinnacle New Orleans Pelicans +11 1.81 / Portland Trail Blazers -11 2.08 → P_justa 0.535 (odd justa 1.87); 1xBet 1.88 → valor 1.005 (< 1, perda esperada ≈ -0.5%). Odds de 2026-11-29T13:21:40Z. Linha inteira: push se a margem for exatamente 11. Lesões: Blazers: Ja Morant questionável (se jogar, mau para o palpite)."
+    },
+    {
+      "match": "New York Knicks vs Atlanta Hawks",
+      "tipoff_maputo": "2026-11-30T01:00+02:00",
+      "market": "handicap",
+      "strategy": "todos_jogos",
+      "selection": "Atlanta Hawks +6",
+      "line": 6.0,
+      "min_odds": 1.87,
+      "odds_ref": 1.92,
+      "bookmaker": "1xBet",
+      "sharp_odds": {
+        "bookmaker": "Pinnacle",
+        "Atlanta Hawks +6": 1.87,
+        "New York Knicks -6": 2.0
+      },
+      "win_prob": 0.517,
+      "valor_pinnacle": 0.992,
+      "confidence": "baixa",
+      "stake_units": 0.25,
+      "reason": "Regra 'todos os jogos'. Melhor handicap + do jogo contra a Pinnacle: Pinnacle Atlanta Hawks +6 1.87 / New York Knicks -6 2.0 → P_justa 0.517 (odd justa 1.94); 1xBet 1.92 → valor 0.992 (< 1, perda esperada ≈ 0.8%). Odds de 2026-11-29T13:21:40Z. Linha inteira: push se a margem for exatamente 6. Lesões: Knicks: OG Anunoby, Josh Hart e Miles McBride questionáveis (favorável ao palpite)."
+    },
+    {
+      "match": "Detroit Pistons vs Orlando Magic",
+      "tipoff_maputo": "2026-11-30T01:00+02:00",
+      "market": "handicap",
+      "strategy": "todos_jogos",
+      "selection": "Orlando Magic +5.5",
+      "line": 5.5,
+      "min_odds": 1.78,
+      "odds_ref": 1.83,
+      "bookmaker": "1xBet",
+      "sharp_odds": {
+        "bookmaker": "Pinnacle",
+        "Orlando Magic +5.5": 1.81,
+        "Detroit Pistons -5.5": 2.08
+      },
+      "win_prob": 0.535,
+      "valor_pinnacle": 0.979,
+      "confidence": "baixa",
+      "stake_units": 0.25,
+      "reason": "Regra 'todos os jogos'. Melhor handicap + do jogo contra a Pinnacle: Pinnacle Orlando Magic +5.5 1.81 / Detroit Pistons -5.5 2.08 → P_justa 0.535 (odd justa 1.87); 1xBet 1.83 → valor 0.979 (< 1, perda esperada ≈ 2.1%). Odds de 2026-11-29T13:21:40Z."
+    }
+  ],
+  "fora_perfil": [],
+  "shadow": [
+    {
+      "match": "Cleveland Cavaliers vs Miami Heat",
+      "strategy": "azarao",
+      "selection": "Cleveland Cavaliers +1",
+      "odds_1xbet": 1.88,
+      "p_modelo": 0.598,
+      "p_pinnacle_justa": 0.504,
+      "valor_pinnacle": 0.947
+    },
+    {
+      "match": "Cleveland Cavaliers vs Miami Heat",
+      "strategy": "azarao",
+      "selection": "Cleveland Cavaliers +1.5",
+      "odds_1xbet": 1.9,
+      "p_modelo": 0.614,
+      "p_pinnacle_justa": 0.518,
+      "valor_pinnacle": 0.984
+    },
+    {
+      "match": "Memphis Grizzlies vs Los Angeles Lakers",
+      "strategy": "over_modelo",
+      "selection": "Over 227.5",
+      "odds_1xbet": 1.87,
+      "p_modelo": 0.561,
+      "p_pinnacle_justa": 0.516,
+      "valor_pinnacle": 0.964
+    },
+    {
+      "match": "Memphis Grizzlies vs Los Angeles Lakers",
+      "strategy": "over_modelo",
+      "selection": "Over 228",
+      "odds_1xbet": 1.87,
+      "p_modelo": 0.55,
+      "p_pinnacle_justa": 0.504,
+      "valor_pinnacle": 0.942
+    },
+    {
+      "match": "San Antonio Spurs vs Boston Celtics",
+      "strategy": "over_modelo",
+      "selection": "Over 213.5",
+      "odds_1xbet": 1.98,
+      "p_modelo": 0.586,
+      "p_pinnacle_justa": 0.512,
+      "valor_pinnacle": 1.013
+    },
+    {
+      "match": "San Antonio Spurs vs Boston Celtics",
+      "strategy": "over_modelo",
+      "selection": "Over 211.5",
+      "odds_1xbet": 1.8,
+      "p_modelo": 0.629,
+      "p_pinnacle_justa": 0.554,
+      "valor_pinnacle": 0.997
+    },
+    {
+      "match": "San Antonio Spurs vs Boston Celtics",
+      "strategy": "over_modelo",
+      "selection": "Over 212.5",
+      "odds_1xbet": 1.88,
+      "p_modelo": 0.608,
+      "p_pinnacle_justa": 0.532,
+      "valor_pinnacle": 1.001
+    },
+    {
+      "match": "San Antonio Spurs vs Boston Celtics",
+      "strategy": "azarao",
+      "selection": "Boston Celtics +5",
+      "odds_1xbet": 1.88,
+      "p_modelo": 0.518,
+      "p_pinnacle_justa": 0.509,
+      "valor_pinnacle": 0.957
+    },
+    {
+      "match": "San Antonio Spurs vs Boston Celtics",
+      "strategy": "azarao",
+      "selection": "Boston Celtics +4.5",
+      "odds_1xbet": 1.94,
+      "p_modelo": 0.501,
+      "p_pinnacle_justa": 0.488,
+      "valor_pinnacle": 0.947
+    },
+    {
+      "match": "San Antonio Spurs vs Boston Celtics",
+      "strategy": "azarao",
+      "selection": "Boston Celtics +5.5",
+      "odds_1xbet": 1.83,
+      "p_modelo": 0.535,
+      "p_pinnacle_justa": 0.53,
+      "valor_pinnacle": 0.969
+    },
+    {
+      "match": "Utah Jazz vs Phoenix Suns",
+      "strategy": "over_modelo",
+      "selection": "Over 221.5",
+      "odds_1xbet": 1.87,
+      "p_modelo": 0.598,
+      "p_pinnacle_justa": 0.535,
+      "valor_pinnacle": 1.0
+    },
+    {
+      "match": "Utah Jazz vs Phoenix Suns",
+      "strategy": "over_modelo",
+      "selection": "Over 222.5",
+      "odds_1xbet": 1.94,
+      "p_modelo": 0.576,
+      "p_pinnacle_justa": 0.513,
+      "valor_pinnacle": 0.995
+    },
+    {
+      "match": "Utah Jazz vs Phoenix Suns",
+      "strategy": "azarao",
+      "selection": "Utah Jazz +4.5",
+      "odds_1xbet": 1.97,
+      "p_modelo": 0.52,
+      "p_pinnacle_justa": 0.486,
+      "valor_pinnacle": 0.957
+    },
+    {
+      "match": "Utah Jazz vs Phoenix Suns",
+      "strategy": "azarao",
+      "selection": "Utah Jazz +5.5",
+      "odds_1xbet": 1.84,
+      "p_modelo": 0.553,
+      "p_pinnacle_justa": 0.528,
+      "valor_pinnacle": 0.972
+    },
+    {
+      "match": "Utah Jazz vs Phoenix Suns",
+      "strategy": "azarao",
+      "selection": "Utah Jazz +5",
+      "odds_1xbet": 1.91,
+      "p_modelo": 0.536,
+      "p_pinnacle_justa": 0.506,
+      "valor_pinnacle": 0.967
+    },
+    {
+      "match": "Toronto Raptors vs Denver Nuggets",
+      "strategy": "over_modelo",
+      "selection": "Over 222.5",
+      "odds_1xbet": 1.82,
+      "p_modelo": 0.604,
+      "p_pinnacle_justa": 0.53,
+      "valor_pinnacle": 0.964
+    },
+    {
+      "match": "Toronto Raptors vs Denver Nuggets",
+      "strategy": "over_modelo",
+      "selection": "Over 223.5",
+      "odds_1xbet": 1.92,
+      "p_modelo": 0.582,
+      "p_pinnacle_justa": 0.506,
+      "valor_pinnacle": 0.972
+    },
+    {
+      "match": "Toronto Raptors vs Denver Nuggets",
+      "strategy": "over_modelo",
+      "selection": "Over 224",
+      "odds_1xbet": 1.99,
+      "p_modelo": 0.571,
+      "p_pinnacle_justa": 0.496,
+      "valor_pinnacle": 0.987
+    },
+    {
+      "match": "Toronto Raptors vs Denver Nuggets",
+      "strategy": "over_modelo",
+      "selection": "Over 224.5",
+      "odds_1xbet": 1.99,
+      "p_modelo": 0.56,
+      "p_pinnacle_justa": 0.486,
+      "valor_pinnacle": 0.967
+    },
+    {
+      "match": "Portland Trail Blazers vs New Orleans Pelicans",
+      "strategy": "over_modelo",
+      "selection": "Over 228.5",
+      "odds_1xbet": 1.81,
+      "p_modelo": 0.554,
+      "p_pinnacle_justa": 0.519,
+      "valor_pinnacle": 0.94
+    },
+    {
+      "match": "Portland Trail Blazers vs New Orleans Pelicans",
+      "strategy": "favorito",
+      "selection": "Portland Trail Blazers -10.5",
+      "odds_1xbet": 1.98,
+      "p_modelo": 0.713,
+      "p_pinnacle_justa": 0.485,
+      "valor_pinnacle": 0.959
+    },
+    {
+      "match": "Portland Trail Blazers vs New Orleans Pelicans",
+      "strategy": "favorito",
+      "selection": "Portland Trail Blazers -10",
+      "odds_1xbet": 1.87,
+      "p_modelo": 0.727,
+      "p_pinnacle_justa": 0.504,
+      "valor_pinnacle": 0.942
+    },
+    {
+      "match": "Portland Trail Blazers vs New Orleans Pelicans",
+      "strategy": "favorito",
+      "selection": "Portland Trail Blazers -9.5",
+      "odds_1xbet": 1.85,
+      "p_modelo": 0.741,
+      "p_pinnacle_justa": 0.526,
+      "valor_pinnacle": 0.973
+    },
+    {
+      "match": "New York Knicks vs Atlanta Hawks",
+      "strategy": "over_modelo",
+      "selection": "Over 216.5",
+      "odds_1xbet": 1.84,
+      "p_modelo": 0.576,
+      "p_pinnacle_justa": 0.526,
+      "valor_pinnacle": 0.968
+    },
+    {
+      "match": "New York Knicks vs Atlanta Hawks",
+      "strategy": "over_modelo",
+      "selection": "Over 217.5",
+      "odds_1xbet": 1.94,
+      "p_modelo": 0.554,
+      "p_pinnacle_justa": 0.501,
+      "valor_pinnacle": 0.973
+    },
+    {
+      "match": "New York Knicks vs Atlanta Hawks",
+      "strategy": "azarao",
+      "selection": "Atlanta Hawks +6",
+      "odds_1xbet": 1.92,
+      "p_modelo": 0.518,
+      "p_pinnacle_justa": 0.517,
+      "valor_pinnacle": 0.992
+    },
+    {
+      "match": "New York Knicks vs Atlanta Hawks",
+      "strategy": "azarao",
+      "selection": "Atlanta Hawks +5.5",
+      "odds_1xbet": 1.99,
+      "p_modelo": 0.502,
+      "p_pinnacle_justa": 0.496,
+      "valor_pinnacle": 0.987
+    },
+    {
+      "match": "New York Knicks vs Atlanta Hawks",
+      "strategy": "azarao",
+      "selection": "Atlanta Hawks +6.5",
+      "odds_1xbet": 1.82,
+      "p_modelo": 0.535,
+      "p_pinnacle_justa": 0.535,
+      "valor_pinnacle": 0.973
+    },
+    {
+      "match": "Detroit Pistons vs Orlando Magic",
+      "strategy": "over_modelo",
+      "selection": "Over 207.5",
+      "odds_1xbet": 1.84,
+      "p_modelo": 0.744,
+      "p_pinnacle_justa": 0.521,
+      "valor_pinnacle": 0.958
+    },
+    {
+      "match": "Detroit Pistons vs Orlando Magic",
+      "strategy": "over_modelo",
+      "selection": "Over 208",
+      "odds_1xbet": 1.89,
+      "p_modelo": 0.735,
+      "p_pinnacle_justa": 0.509,
+      "valor_pinnacle": 0.962
+    },
+    {
+      "match": "Detroit Pistons vs Orlando Magic",
+      "strategy": "over_modelo",
+      "selection": "Over 208.5",
+      "odds_1xbet": 1.93,
+      "p_modelo": 0.726,
+      "p_pinnacle_justa": 0.499,
+      "valor_pinnacle": 0.963
+    },
+    {
+      "match": "Detroit Pistons vs Orlando Magic",
+      "strategy": "over_modelo",
+      "selection": "Over 209",
+      "odds_1xbet": 1.95,
+      "p_modelo": 0.717,
+      "p_pinnacle_justa": 0.487,
+      "valor_pinnacle": 0.95
+    },
+    {
+      "match": "Detroit Pistons vs Orlando Magic",
+      "strategy": "favorito",
+      "selection": "Detroit Pistons -4",
+      "odds_1xbet": 1.86,
+      "p_modelo": 0.745,
+      "p_pinnacle_justa": 0.526,
+      "valor_pinnacle": 0.978
+    },
+    {
+      "match": "Detroit Pistons vs Orlando Magic",
+      "strategy": "favorito",
+      "selection": "Detroit Pistons -5",
+      "odds_1xbet": 1.96,
+      "p_modelo": 0.717,
+      "p_pinnacle_justa": 0.485,
+      "valor_pinnacle": 0.95
+    },
+    {
+      "match": "Detroit Pistons vs Orlando Magic",
+      "strategy": "favorito",
+      "selection": "Detroit Pistons -4.5",
+      "odds_1xbet": 1.93,
+      "p_modelo": 0.731,
+      "p_pinnacle_justa": 0.504,
+      "valor_pinnacle": 0.972
+    }
+  ],
+  "avoid": [
+    {
+      "match": "Golden State Warriors vs Los Angeles Clippers",
+      "reason": "Sem odds 1xBet/Pinnacle no feed (bookmakers_available vazio às 13:21 UTC)"
+    },
+    {
+      "match": "Sacramento Kings vs Minnesota Timberwolves",
+      "reason": "Sem odds 1xBet/Pinnacle no feed (bookmakers_available vazio às 13:21 UTC)"
+    }
+  ]
+}
