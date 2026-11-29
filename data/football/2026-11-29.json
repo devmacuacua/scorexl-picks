@@ -2,7 +2,7 @@
  "date": "2026-11-29",
  "sport": "football",
  "source": "scorexl.com (Sportmonks + The Odds API)",
- "generated_at": "2026-11-29T05:10:59.344Z",
+ "generated_at": "2026-11-29T05:34:08.415Z",
  "note": "odds_goals: Mais/Menos golos do jogo todo (casas europeias; best = melhor odd, pinnacle = referência justa, onexbet = 1xBet). venue = equipa da casa em casa e visitante fora; overall = todos os jogos. prob = probabilidade de Mais na linha (%), média das duas equipas. metrics: goals, corners, cards (amarelos+vermelhos), shots (remates enquadrados), fouls, offsides; period ft/h1/h2.",
  "fixtures": [
   {
