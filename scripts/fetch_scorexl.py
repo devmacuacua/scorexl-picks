@@ -39,12 +39,12 @@ def fetch(date: str) -> dict:
             with urllib.request.urlopen(req, timeout=180) as res:
                 return json.load(res)
         except urllib.error.HTTPError as e:
-            if e.code in (401, 400):
+            if e.code in (401, 400):  # 503 = dados ainda a carregar: tenta de novo
                 sys.exit(f"ScoreXL {e.code}: {e.read().decode()[:200]}")
             last = e
         except Exception as e:  # rede, timeout
             last = e
-        time.sleep(10 * (attempt + 1))
+        time.sleep(60 * (attempt + 1))
     raise SystemExit(f"ScoreXL falhou para {date}: {last}")
 
 
@@ -62,6 +62,15 @@ def main() -> None:
         day = (start + dt.timedelta(days=i)).isoformat()
         data = fetch(day)
         path = out_dir / f"{day}.json"
+        # Nunca trocar um ficheiro com jogos por um vazio (ex.: o site acabou de reiniciar).
+        if not data["fixtures"] and path.exists():
+            try:
+                old = json.loads(path.read_text())
+            except Exception:
+                old = {}
+            if old.get("fixtures"):
+                print(f"{path.relative_to(ROOT)}: o ScoreXL devolveu 0 jogos; mantém-se o ficheiro anterior ({len(old['fixtures'])} jogos)")
+                continue
         path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
         with_odds = sum(1 for f in data["fixtures"] if f["odds_goals"])
         print(f"{path.relative_to(ROOT)}: {len(data['fixtures'])} jogos ({with_odds} com odds), "
