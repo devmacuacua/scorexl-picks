@@ -91,7 +91,7 @@ Todos os dias, a mesma tarefa liquida os palpites do dia anterior.
 
 ## Dados de futebol (ScoreXL)
 
-A GitHub Action `.github/workflows/scorexl.yml` (08h23 e 16h23 de Maputo, ou Run workflow) corre `scripts/fetch_scorexl.py`, que pede ao site `https://scorexl.com/api/odds/goal-lines?date=D` e grava `data/football/D.json` (hoje e amanhã):
+A GitHub Action `.github/workflows/scorexl.yml` (08h23 e 16h23 de Maputo, ou Run workflow) corre `scripts/fetch_scorexl.py`, que pede ao site `https://feed.scorexl.com/api/odds/goal-lines?date=D` (subdomínio fora da Cloudflare, para o Bot Fight Mode não o desafiar) e grava `data/football/D.json` (hoje e amanhã):
 
 - `fixtures[]`: jogos do dia nas 10 ligas principais (Champions, Liga Europa, Conferência, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Liga Portugal, Eredivisie), cada um com:
   - `odds_goals`: odds Mais/Menos golos do jogo todo por linha (2.5, 3, 3.5…), `best` (melhor odd entre casas europeias) e `pinnacle` (referência justa). O mercado seguido é o dos 3 golos.

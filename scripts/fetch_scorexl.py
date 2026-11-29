@@ -22,7 +22,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-URL = os.environ.get("SCOREXL_FEED_URL", "https://scorexl.com/api/odds/goal-lines")
+URL = os.environ.get("SCOREXL_FEED_URL", "https://feed.scorexl.com/api/odds/goal-lines")
 SECRET = os.environ.get("PICKS_ODDS_SECRET", "").strip()
 ROOT = Path(__file__).resolve().parent.parent
 MAPUTO = dt.timezone(dt.timedelta(hours=2))
