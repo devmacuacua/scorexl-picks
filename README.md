@@ -89,11 +89,22 @@ Todos os dias, a mesma tarefa liquida os palpites do dia anterior.
   - `win_prob` pode faltar quando não há probabilidade de modelo
 - Mercados sempre no **total do jogo** (não por equipa).
 
-## Dados brutos (api-sports.io)
+## Dados de futebol (ScoreXL)
+
+A GitHub Action `.github/workflows/scorexl.yml` (08h23 e 16h23 de Maputo, ou Run workflow) corre `scripts/fetch_scorexl.py`, que pede ao site `https://scorexl.com/api/odds/goal-lines?date=D` e grava `data/football/D.json` (hoje e amanhã):
+
+- `fixtures[]`: jogos do dia nas 10 ligas principais (Champions, Liga Europa, Conferência, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Liga Portugal, Eredivisie), cada um com:
+  - `odds_goals`: odds Mais/Menos golos do jogo todo por linha (2.5, 3, 3.5…), `best` (melhor odd entre casas europeias) e `pinnacle` (referência justa). O mercado seguido é o dos 3 golos.
+  - `venue` (equipa da casa em casa, visitante fora) e `overall` (todos os jogos): números da época em `metrics.goals|corners|cards|shots|fouls|offsides`, por parte (`ft`, `h1`, `h2`), com `expected` e, por linha, `home_pct`, `away_pct` e `prob` (% de jogos acima da linha); `outcomes` (ambas marcam, baliza a zero…).
+- `yesterday_results[]`: resultados de D-1 com golos, cantos, cartões… do jogo (`full_time`) e da 1.ª parte (`first_half`), para liquidar.
+
+Requer o secret `PICKS_ODDS_SECRET` (igual ao do `.env` do servidor). As odds vêm da cache do site, por isso não gastam a quota da The Odds API além do que o site já gasta.
+
+## Dados brutos (api-sports.io) — só NBA e basquetebol
 
 A GitHub Action `.github/workflows/apisports.yml` recolhe dados da api-sports.io e grava-os em `data/`:
 
-- `data/football/AAAA-MM-DD.json`: jogos do dia (hora de Maputo) nas 5 grandes ligas, Champions, Liga Europa e Conferência, com classificação, previsão, odds (1xBet quando disponível), lesões, médias dos últimos 5 jogos de cada equipa (cantos, remates enquadrados, golos, a favor e contra) e resultados com estatísticas de D-1.
+- `data/football/AAAA-MM-DD.json` (até 25/11/2026; desde então vem do ScoreXL, ver acima): jogos do dia (hora de Maputo) nas 5 grandes ligas, Champions, Liga Europa e Conferência, com classificação, previsão, odds (1xBet quando disponível), lesões, médias dos últimos 5 jogos de cada equipa (cantos, remates enquadrados, golos, a favor e contra) e resultados com estatísticas de D-1.
 - `data/nba/AAAA-MM-DD.json`: jogos da data americana D (madrugada de D+1 em Maputo), odds (1xBet em `odds`; Pinnacle/Betfair como referência justa em `odds_sharp`), back-to-back, classificação, médias por quarto (`team_quarters`) e resultados de D-1.
 
 Horários: de 2 em 2 horas, aos 17 minutos (00h17, 02h17, …, 22h17 de Maputo), só NBA (o futebol saiu em 27/11/2026, quando a subscrição API-Football terminou; passa para a Sportmonks). Os horários do GitHub podem atrasar; também corre à mão em Actions → "Dados api-sports" → Run workflow.

@@ -1,0 +1,48 @@
+name: Dados futebol (ScoreXL)
+
+on:
+  schedule:
+    # 08h23 e 16h23 de Maputo. As odds vêm da cache do site (renovada no máximo de
+    # 18 em 18 h por liga), por isso a segunda recolha quase não gasta créditos.
+    - cron: "23 6,14 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Data AAAA-MM-DD (vazio = hoje em Maputo)"
+        required: false
+      days:
+        description: "Quantos dias a partir da data (1 = só esse dia)"
+        required: false
+        default: "2"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scorexl-football
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recolher dados
+        env:
+          PICKS_ODDS_SECRET: ${{ secrets.PICKS_ODDS_SECRET }}
+        run: |
+          ARGS="--days ${{ github.event.inputs.days || '2' }}"
+          if [ -n "${{ github.event.inputs.date }}" ]; then ARGS="$ARGS --date ${{ github.event.inputs.date }}"; fi
+          python scripts/fetch_scorexl.py $ARGS
+      - name: Publicar
+        run: |
+          git config user.name "scorexl-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/football
+          if git diff --cached --quiet; then echo "Sem alterações"; exit 0; fi
+          git commit -m "Dados futebol ScoreXL $(TZ=Africa/Maputo date +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done

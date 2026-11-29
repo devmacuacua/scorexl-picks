@@ -476,7 +476,7 @@ def main():
     generated = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
 
     # Futebol fora do default desde 27/11/2026: a subscrição API-Football terminou (passa para
-    # a Sportmonks). Ainda corre com --only football enquanto houver plano.
+    # o ScoreXL: scripts/fetch_scorexl.py). Ainda corre com --only football enquanto houver plano.
     only = [x.strip() for x in (args.only or "nba").split(",") if x.strip()]
     if "basket" in only:
         only = [x for x in only if x != "basket"] + list(BASKET_LEAGUES)

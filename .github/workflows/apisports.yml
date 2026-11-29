@@ -4,7 +4,7 @@ on:
   schedule:
     # De 2 em 2 horas (minuto 17 para fugir à hora certa, quando o GitHub mais atrasa):
     # 00h17, 02h17, ..., 22h17 Maputo. Só NBA (~11 pedidos por recolha): o futebol saiu
-    # em 27/11/2026, quando a subscrição API-Football terminou (passa para a Sportmonks).
+    # em 27/11/2026, quando a subscrição API-Football terminou (passa para o ScoreXL: workflow scorexl.yml).
     - cron: "17 */2 * * *"
   workflow_dispatch:
     inputs:
@@ -12,7 +12,7 @@ on:
         description: "Data AAAA-MM-DD (vazio = hoje em Maputo)"
         required: false
       only:
-        description: "Lista por vírgulas: nba, football, basket (todas as ligas), euroleague, eurocup, nbl, bleague, cba, acb, bsl, gbl, aba, leagues-index. Vazio = nba"
+        description: "Lista por vírgulas: nba, football, basket (todas as ligas), euroleague, eurocup, nbl, bleague, cba, acb, bsl, gbl, aba, leagues-index. Vazio = nba (o futebol vem do ScoreXL: workflow scorexl.yml)"
         required: false
 
 permissions:
