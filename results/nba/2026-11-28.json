@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-28",
+  "sport": "NBA",
+  "results": [
+    {
+      "match": "Charlotte Hornets vs Brooklyn Nets",
+      "market": "handicap",
+      "strategy": "todos_jogos",
+      "selection": "Brooklyn Nets +6.5",
+      "final_score": "Charlotte Hornets 116-118 Brooklyn Nets",
+      "margin": 2,
+      "total_points": 234,
+      "status": "win",
+      "stake_units": 0.25,
+      "odds_ref": 1.88,
+      "valor_pinnacle": 0.918,
+      "profit_units": 0.22
+    },
+    {
+      "match": "Chicago Bulls vs Indiana Pacers",
+      "market": "handicap",
+      "strategy": "todos_jogos",
+      "selection": "Indiana Pacers +3.5",
+      "final_score": "Chicago Bulls 108-107 Indiana Pacers",
+      "margin": -1,
+      "total_points": 215,
+      "status": "win",
+      "stake_units": 0.25,
+      "odds_ref": 1.82,
+      "valor_pinnacle": 0.968,
+      "profit_units": 0.205
+    },
+    {
+      "match": "Milwaukee Bucks vs Oklahoma City Thunder",
+      "market": "handicap",
+      "strategy": "todos_jogos",
+      "selection": "Milwaukee Bucks +12.5",
+      "final_score": "Milwaukee Bucks 119-111 Oklahoma City Thunder",
+      "margin": 8,
+      "total_points": 230,
+      "status": "win",
+      "stake_units": 0.25,
+      "odds_ref": 1.82,
+      "valor_pinnacle": 0.973,
+      "profit_units": 0.205
+    },
+    {
+      "match": "Houston Rockets vs Philadelphia 76ers",
+      "market": "handicap",
+      "strategy": "todos_jogos",
+      "selection": "Philadelphia 76ers +13",
+      "final_score": "Houston Rockets 131-93 Philadelphia 76ers",
+      "margin": -38,
+      "total_points": 224,
+      "status": "loss",
+      "stake_units": 0.25,
+      "odds_ref": 1.87,
+      "valor_pinnacle": 0.978,
+      "profit_units": -0.25
+    }
+  ],
+  "day": {
+    "bets": 4,
+    "wins": 3,
+    "losses": 1,
+    "pushes": 0,
+    "profit_units": 0.38
+  },
+  "fora_perfil": [
+    {
+      "match": "Charlotte Hornets vs Brooklyn Nets",
+      "market": "handicap",
+      "strategy": "pinnacle_value",
+      "selection": "Charlotte Hornets -5",
+      "final_score": "Charlotte Hornets 116-118 Brooklyn Nets",
+      "margin": -2,
+      "total_points": 234,
+      "status": "loss",
+      "stake_units": 0.5,
+      "odds_ref": 1.82,
+      "valor_pinnacle": null,
+      "profit_units": -0.5
+    }
+  ],
+  "fora_perfil_day": {
+    "bets": 1,
+    "wins": 0,
+    "losses": 1,
+    "pushes": 0,
+    "profit_units": -0.5
+  }
+}
