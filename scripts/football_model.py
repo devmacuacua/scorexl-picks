@@ -105,6 +105,51 @@ def build():
     print(json.dumps({mk: {L: (v["overall"], v["w"]) for L, v in d.items()} for mk, d in model["markets"].items()}, indent=1))
 
 
+# ------------------------------------------------- dados ScoreXL (desde 29/11/2026)
+# A api-football terminou a 27/11/2026. data/football/D.json passou a vir do ScoreXL
+# (scripts/fetch_scorexl.py): odds de golos por linha (odds_goals, com a 1xBet em
+# "onexbet") e números da época de cada equipa (overall/venue). Este conversor põe-no
+# na forma que o modelo já usa; as regras v2 não mudam.
+def _from_scorexl(fx):
+    ov = (fx.get("overall") or {}).get("metrics") or {}
+    def ft(metric):
+        return next((m for m in ov.get(metric, []) if m.get("period") == "ft"), None)
+    avgs = {"home": {}, "away": {}}
+    for metric, (kf, ka, kn) in (("goals", ("gf", "ga", "n_goals")), ("corners", ("cf", "ca", "n_corners"))):
+        m = ft(metric)
+        for side in ("home", "away"):
+            t = (m or {}).get(side) or {}
+            avgs[side][kn] = t.get("games", 0)
+            if t.get("games", 0) >= 3:
+                avgs[side][kf], avgs[side][ka] = t["for"], t["against"]
+    bets = {"Goals Over/Under": []}
+    for o in fx.get("odds_goals") or []:
+        x = o.get("onexbet")
+        if x and x.get("over") and x.get("under"):
+            bets["Goals Over/Under"] += [{"value": f"Over {o['line']}", "odd": str(x["over"])},
+                                         {"value": f"Under {o['line']}", "odd": str(x["under"])}]
+    return {**fx, "_avgs": avgs, "odds": {"bookmaker": "1xBet", "bets": bets}}
+
+
+def _result_from_scorexl(y):
+    ft, h1 = y.get("full_time") or {}, y.get("first_half") or {}
+    g, gh = ft.get("goals") or {}, h1.get("goals") or {}
+    side = lambda blk, k: {"corners": (blk.get("corners") or {}).get(k)} if blk.get("corners") else {}
+    return {**y, "goals_home": g.get("home"), "goals_away": g.get("away"),
+            "halftime": {"home": gh.get("home"), "away": gh.get("away")} if gh else {},
+            "stats_home": side(ft, "home"), "stats_away": side(ft, "away"),
+            "stats_1h_home": side(h1, "home"), "stats_1h_away": side(h1, "away")}
+
+
+def load_football(path):
+    """data/football/D.json em qualquer das fontes (api-sports até 27/11/2026, ScoreXL depois)."""
+    d = json.load(open(path))
+    if "scorexl" in (d.get("source") or "").lower():
+        d["fixtures"] = [_from_scorexl(fx) for fx in d.get("fixtures", [])]
+        d["yesterday_results"] = [_result_from_scorexl(y) for y in d.get("yesterday_results", [])]
+    return d
+
+
 def is_cup(name):
     n = (name or "").lower()
     return any(w in n for w in CUP_WORDS) and "champions" not in n and "europa" not in n and "conference" not in n
@@ -141,7 +186,10 @@ def market_pairs(bets, key):
 def evaluate(fx, model):
     comp = COMP_ALIAS.get(fx["competition"], fx["competition"])
     tf = fx.get("team_form") or {}
-    h, a = team_avgs(tf.get("home")), team_avgs(tf.get("away"))
+    if "_avgs" in fx:  # ScoreXL: médias da época na prova (sem taças), já calculadas
+        h, a = fx["_avgs"]["home"], fx["_avgs"]["away"]
+    else:
+        h, a = team_avgs(tf.get("home")), team_avgs(tf.get("away"))
     E = {}
     if "cf" in h and "cf" in a:
         E["c"] = expected(h["cf"], h["ca"], a["cf"], a["ca"])
@@ -175,7 +223,7 @@ LABEL = {"goals_1h": "golos na 1.ª parte", "corners_1h": "cantos na 1.ª parte"
 
 def picks(d, write=False):
     model = json.load(open(MODEL))
-    data = json.load(open(os.path.join(ROOT, "data", "football", f"{d}.json")))
+    data = load_football(os.path.join(ROOT, "data", "football", f"{d}.json"))
     allc, avoid = [], []
     for fx in data["fixtures"]:
         if fx.get("status") not in (None, "NS", "TBD"):
@@ -255,11 +303,11 @@ def backtest(per_market=False):
     res = {}
     files = sorted(glob.glob(os.path.join(ROOT, "data", "football", "*.json")))
     for f in files:
-        for y in json.load(open(f)).get("yesterday_results", []):
+        for y in load_football(f).get("yesterday_results", []):
             res[y["id"]] = y
     bets = []
     for f in files:
-        for fx in json.load(open(f))["fixtures"]:
+        for fx in load_football(f)["fixtures"]:
             y, s = res.get(fx["id"]), st.get(str(fx["id"]))
             cands, *_ = evaluate(fx, model)
             ok = [c for c in cands if c["ev"] >= MIN_EV and ODD_MIN <= c["odd"] <= ODD_MAX and c["data_ok"]]
@@ -313,7 +361,7 @@ def settle(d):
     res = {}
     for f in sorted(glob.glob(os.path.join(ROOT, "data", "football", "*.json"))):
         try:
-            for y in json.load(open(f)).get("yesterday_results", []):
+            for y in load_football(f).get("yesterday_results", []):
                 res[(y["home"], y["away"])] = y
         except Exception:
             pass
