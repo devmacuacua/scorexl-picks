@@ -1,0 +1,1373 @@
+{
+ "date": "2026-12-01",
+ "sport": "football",
+ "source": "scorexl.com (Sportmonks + The Odds API)",
+ "generated_at": "2026-11-30T19:29:19.717Z",
+ "note": "odds_goals: Mais/Menos golos do jogo todo (casas europeias; best = melhor odd, pinnacle = referência justa, onexbet = 1xBet). venue = equipa da casa em casa e visitante fora; overall = todos os jogos. prob = probabilidade de Mais na linha (%), média das duas equipas. metrics: goals, corners, cards (amarelos+vermelhos), shots (remates enquadrados), fouls, offsides; period ft/h1/h2.",
+ "fixtures": [
+  {
+   "id": 19722079,
+   "competition": "Premier League",
+   "league_id": 8,
+   "kickoff_maputo": "2026-12-01T22:00:00+02:00",
+   "status": "NS",
+   "home": "Coventry City",
+   "away": "Ipswich Town",
+   "home_id": 117,
+   "away_id": 116,
+   "url": "https://scorexl.com/football/matches/19722079",
+   "odds_goals": [
+    {
+     "line": 3,
+     "bookmakers": 3,
+     "best": {
+      "over": 2.17,
+      "under": 1.74
+     },
+     "pinnacle": null,
+     "onexbet": null
+    },
+    {
+     "line": 2.75,
+     "bookmakers": 1,
+     "best": {
+      "over": 1.94,
+      "under": 1.94
+     },
+     "pinnacle": {
+      "over": 1.94,
+      "under": 1.94
+     },
+     "onexbet": null
+    },
+    {
+     "line": 2.5,
+     "bookmakers": 13,
+     "best": {
+      "over": 1.74,
+      "under": 2.27
+     },
+     "pinnacle": null,
+     "onexbet": {
+      "over": 1.74,
+      "under": 2.27
+     }
+    }
+   ],
+   "venue": {
+    "home_games": 6,
+    "away_games": 6,
+    "metrics": {
+     "goals": [
+      {
+       "period": "ft",
+       "expected": 3.75,
+       "home": {
+        "games": 6,
+        "avg_total": 3.5,
+        "for": 1.67,
+        "against": 1.83
+       },
+       "away": {
+        "games": 6,
+        "avg_total": 4,
+        "for": 1.5,
+        "against": 2.5
+       },
+       "lines": [
+        {
+         "line": 0.5,
+         "home_pct": 100,
+         "away_pct": 100,
+         "prob": 100
+        },
+        {
+         "line": 1.5,
+         "home_pct": 67,
+         "away_pct": 83,
+         "prob": 75
+        },
+        {
+         "line": 2.5,
+         "home_pct": 67,
+         "away_pct": 67,
+         "prob": 67
+        },
+        {
+         "line": 3.5,
+         "home_pct": 67,
+         "away_pct": 67,
+         "prob": 67
+        },
+        {
+         "line": 4.5,
+         "home_pct": 50,
+         "away_pct": 50,
+         "prob": 50
+        }
+       ]
+      },
+      {
+       "period": "h1",
+       "expected": 1.58,
+       "home": {
+        "games": 6,
+        "avg_total": 1.33,
+        "for": 0.83,
+        "against": 0.5
+       },
+       "away": {
+        "games": 6,
+        "avg_total": 1.83,
+        "for": 0.83,
+        "against": 1
+       },
+       "lines": [
+        {
+         "line": 0.5,
+         "home_pct": 67,
+         "away_pct": 100,
+         "prob": 83
+        },
+        {
+         "line": 1.5,
+         "home_pct": 33,
+         "away_pct": 50,
+         "prob": 42
+        },
+        {
+         "line": 2.5,
+         "home_pct": 17,
+         "away_pct": 33,
+         "prob": 25
+        }
+       ]
+      },
+      {
+       "period": "h2",
+       "expected": 2.17,
+       "home": {
+        "games": 6,
+        "avg_total": 2.17,
+        "for": 0.83,
+        "against": 1.33
+       },
+       "away": {
+        "games": 6,
+        "avg_total": 2.17,
+        "for": 0.67,
+        "against": 1.5
+       },
+       "lines": [
+        {
+         "line": 0.5,
+         "home_pct": 100,
+         "away_pct": 83,
+         "prob": 92
+        },
+        {
+         "line": 1.5,
+         "home_pct": 50,
+         "away_pct": 67,
+         "prob": 58
+        },
+        {
+         "line": 2.5,
+         "home_pct": 33,
+         "away_pct": 33,
+         "prob": 33
+        }
+       ]
+      }
+     ],
+     "corners": [
+      {
+       "period": "ft",
+       "expected": 9.08,
+       "home": {
+        "games": 6,
+        "avg_total": 8.67,
+        "for": 4.17,
+        "against": 4.5
+       },
+       "away": {
+        "games": 6,
+        "avg_total": 9.5,
+        "for": 3.83,
+        "against": 5.67
+       },
+       "lines": [
+        {
+         "line": 7.5,
+         "home_pct": 100,
+         "away_pct": 83,
+         "prob": 92
+        },
+        {
+         "line": 8.5,
+         "home_pct": 33,
+         "away_pct": 67,
+         "prob": 50
+        },
+        {
+         "line": 9.5,
+         "home_pct": 33,
+         "away_pct": 33,
+         "prob": 33
+        },
+        {
+         "line": 10.5,
+         "home_pct": 0,
+         "away_pct": 33,
+         "prob": 17
+        },
+        {
+         "line": 11.5,
+         "home_pct": 0,
+         "away_pct": 33,
+         "prob": 17
+        },
+        {
+         "line": 12.5,
+         "home_pct": 0,
+         "away_pct": 17,
+         "prob": 8
+        }
+       ]
+      },
+      {
+       "period": "h1",
+       "expected": 4.25,
+       "home": {
+        "games": 6,
+        "avg_total": 3.83,
+        "for": 1.83,
+        "against": 2
+       },
+       "away": {
+        "games": 6,
+        "avg_total": 4.67,
+        "for": 1.67,
+        "against": 3
+       },
+       "lines": [
+        {
+         "line": 2.5,
+         "home_pct": 83,
+         "away_pct": 83,
+         "prob": 83
+        },
+        {
+         "line": 3.5,
+         "home_pct": 50,
+         "away_pct": 67,
+         "prob": 58
+        },
+        {
+         "line": 4.5,
+         "home_pct": 17,
+         "away_pct": 67,
+         "prob": 42
+        },
+        {
+         "line": 5.5,
+         "home_pct": 17,
+         "away_pct": 50,
+         "prob": 33
+        },
+        {
+         "line": 6.5,
+         "home_pct": 17,
+         "away_pct": 17,
+         "prob": 17
+        }
+       ]
+      },
+      {
+       "period": "h2",
+       "expected": 4.83,
+       "home": {
+        "games": 6,
+        "avg_total": 4.83,
+        "for": 2.33,
+        "against": 2.5
+       },
+       "away": {
+        "games": 6,
+        "avg_total": 4.83,
+        "for": 2.17,
+        "against": 2.67
+       },
+       "lines": [
+        {
+         "line": 2.5,
+         "home_pct": 83,
+         "away_pct": 100,
+         "prob": 92
+        },
+        {
+         "line": 3.5,
+         "home_pct": 83,
+         "away_pct": 83,
+         "prob": 83
+        },
+        {
+         "line": 4.5,
+         "home_pct": 50,
+         "away_pct": 50,
+         "prob": 50
+        },
+        {
+         "line": 5.5,
+         "home_pct": 33,
+         "away_pct": 33,
+         "prob": 33
+        },
+        {
+         "line": 6.5,
+         "home_pct": 33,
+         "away_pct": 17,
+         "prob": 25
+        }
+       ]
+      }
+     ],
+     "cards": [
+      {
+       "period": "ft",
+       "expected": 3.92,
+       "home": {
+        "games": 6,
+        "avg_total": 3,
+        "for": 1,
+        "against": 2
+       },
+       "away": {
+        "games": 6,
+        "avg_total": 4.83,
+        "for": 2.67,
+        "against": 2.17
+       },
+       "lines": [
+        {
+         "line": 2.5,
+         "home_pct": 50,
+         "away_pct": 100,
+         "prob": 75
+        },
+        {
+         "line": 3.5,
+         "home_pct": 33,
+         "away_pct": 83,
+         "prob": 58
+        },
+        {
+         "line": 4.5,
+         "home_pct": 33,
+         "away_pct": 67,
+         "prob": 50
+        },
+        {
+         "line": 5.5,
+         "home_pct": 0,
+         "away_pct": 33,
+         "prob": 17
+        },
+        {
+         "line": 6.5,
+         "home_pct": 0,
+         "away_pct": 0,
+         "prob": 0
+        }
+       ]
+      },
+      {
+       "period": "h1",
+       "expected": 1,
+       "home": {
+        "games": 6,
+        "avg_total": 0.67,
+        "for": 0.17,
+        "against": 0.5
+       },
+       "away": {
+        "games": 6,
+        "avg_total": 1.33,
+        "for": 0.83,
+        "against": 0.5
+       },
+       "lines": [
+        {
+         "line": 0.5,
+         "home_pct": 67,
+         "away_pct": 83,
+         "prob": 75
+        },
+        {
+         "line": 1.5,
+         "home_pct": 0,
+         "away_pct": 50,
+         "prob": 25
+        },
+        {
+         "line": 2.5,
+         "home_pct": 0,
+         "away_pct": 0,
+         "prob": 0
+        },
+        {
+         "line": 3.5,
+         "home_pct": 0,
+         "away_pct": 0,
+         "prob": 0
+        }
+       ]
+      },
+      {
+       "period": "h2",
+       "expected": 2.92,
+       "home": {
+        "games": 6,
+        "avg_total": 2.33,
+        "for": 0.83,
+        "against": 1.5
+       },
+       "away": {
+        "games": 6,
+        "avg_total": 3.5,
+        "for": 1.83,
+        "against": 1.67
+       },
+       "lines": [
+        {
+         "line": 0.5,
+         "home_pct": 100,
+         "away_pct": 100,
+         "prob": 100
+        },
+        {
+         "line": 1.5,
+         "home_pct": 67,
+         "away_pct": 100,
+         "prob": 83
+        },
+        {
+         "line": 2.5,
+         "home_pct": 33,
+         "away_pct": 83,
+         "prob": 58
+        },
+        {
+         "line": 3.5,
+         "home_pct": 33,
+         "away_pct": 50,
+         "prob": 42
+        }
+       ]
+      }
+     ],
+     "shots": [
+      {
+       "period": "ft",
+       "expected": 9.25,
+       "home": {
+        "games": 6,
+        "avg_total": 8.83,
+        "for": 4.67,
+        "against": 4.17
+       },
+       "away": {
+        "games": 6,
+        "avg_total": 9.67,
+        "for": 4,
+        "against": 5.67
+       },
+       "lines": [
+        {
+         "line": 5.5,
+         "home_pct": 67,
+         "away_pct": 100,
+         "prob": 83
+        },
+        {
+         "line": 6.5,
+         "home_pct": 50,
+         "away_pct": 67,
+         "prob": 58
+        },
+        {
+         "line": 7.5,
+         "home_pct": 50,
+         "away_pct": 67,
+         "prob": 58
+        },
+        {
+         "line": 8.5,
+         "home_pct": 50,
+         "away_pct": 67,
+         "prob": 58
+        },
+        {
+         "line": 9.5,
+         "home_pct": 50,
+         "away_pct": 50,
+         "prob": 50
+        },
+        {
+         "line": 10.5,
+         "home_pct": 50,
+         "away_pct": 33,
+         "prob": 42
+        }
+       ]
+      }
+     ],
+     "fouls": [
+      {
+       "period": "ft",
+       "expected": 22.42,
+       "home": {
+        "games": 6,
+        "avg_total": 21.17,
+        "for": 10,
+        "against": 11.17
+       },
+       "away": {
+        "games": 6,
+        "avg_total": 23.67,
+        "for": 14.17,
+        "against": 9.5
+       },
+       "lines": [
+        {
+         "line": 18.5,
+         "home_pct": 83,
+         "away_pct": 83,
+         "prob": 83
+        },
+        {
+         "line": 20.5,
+         "home_pct": 50,
+         "away_pct": 67,
+         "prob": 58
+        },
+        {
+         "line": 22.5,
+         "home_pct": 50,
+         "away_pct": 50,
+         "prob": 50
+        },
+        {
+         "line": 24.5,
+         "home_pct": 33,
+         "away_pct": 33,
+         "prob": 33
+        },
+        {
+         "line": 26.5,
+         "home_pct": 0,
+         "away_pct": 17,
+         "prob": 8
+        }
+       ]
+      }
+     ],
+     "offsides": [
+      {
+       "period": "ft",
+       "expected": 3.75,
+       "home": {
+        "games": 6,
+        "avg_total": 4.17,
+        "for": 2.17,
+        "against": 2
+       },
+       "away": {
+        "games": 6,
+        "avg_total": 3.33,
+        "for": 2,
+        "against": 1.33
+       },
+       "lines": [
+        {
+         "line": 1.5,
+         "home_pct": 100,
+         "away_pct": 50,
+         "prob": 75
+        },
+        {
+         "line": 2.5,
+         "home_pct": 100,
+         "away_pct": 50,
+         "prob": 75
+        },
+        {
+         "line": 3.5,
+         "home_pct": 67,
+         "away_pct": 33,
+         "prob": 50
+        },
+        {
+         "line": 4.5,
+         "home_pct": 17,
+         "away_pct": 33,
+         "prob": 25
+        },
+        {
+         "line": 5.5,
+         "home_pct": 17,
+         "away_pct": 33,
+         "prob": 25
+        }
+       ]
+      }
+     ]
+    },
+    "outcomes": [
+     {
+      "key": "homeWin",
+      "home_pct": 50,
+      "away_pct": 67,
+      "prob": 58
+     },
+     {
+      "key": "draw",
+      "home_pct": 0,
+      "away_pct": 17,
+      "prob": 8
+     },
+     {
+      "key": "awayWin",
+      "home_pct": 50,
+      "away_pct": 17,
+      "prob": 33
+     },
+     {
+      "key": "homeOrDraw",
+      "home_pct": 50,
+      "away_pct": 83,
+      "prob": 67
+     },
+     {
+      "key": "drawOrAway",
+      "home_pct": 50,
+      "away_pct": 33,
+      "prob": 42
+     },
+     {
+      "key": "homeOrAway",
+      "home_pct": 100,
+      "away_pct": 83,
+      "prob": 92
+     },
+     {
+      "key": "btts",
+      "home_pct": 50,
+      "away_pct": 67,
+      "prob": 58
+     },
+     {
+      "key": "bttsNo",
+      "home_pct": 50,
+      "away_pct": 33,
+      "prob": 42
+     },
+     {
+      "key": "homeCleanSheet",
+      "home_pct": 0,
+      "away_pct": 33,
+      "prob": 17
+     },
+     {
+      "key": "awayCleanSheet",
+      "home_pct": 50,
+      "away_pct": 0,
+      "prob": 25
+     },
+     {
+      "key": "homeToScore",
+      "home_pct": 50,
+      "away_pct": 100,
+      "prob": 75
+     },
+     {
+      "key": "awayToScore",
+      "home_pct": 100,
+      "away_pct": 67,
+      "prob": 83
+     },
+     {
+      "key": "homeBothHalves",
+      "home_pct": 50,
+      "away_pct": 67,
+      "prob": 58
+     },
+     {
+      "key": "awayBothHalves",
+      "home_pct": 17,
+      "away_pct": 67,
+      "prob": 42
+     }
+    ]
+   },
+   "overall": {
+    "home_games": 12,
+    "away_games": 12,
+    "metrics": {
+     "goals": [
+      {
+       "period": "ft",
+       "expected": 3.25,
+       "home": {
+        "games": 12,
+        "avg_total": 3.08,
+        "for": 1.08,
+        "against": 2
+       },
+       "away": {
+        "games": 12,
+        "avg_total": 3.42,
+        "for": 1.42,
+        "against": 2
+       },
+       "lines": [
+        {
+         "line": 0.5,
+         "home_pct": 100,
+         "away_pct": 100,
+         "prob": 100
+        },
+        {
+         "line": 1.5,
+         "home_pct": 67,
+         "away_pct": 92,
+         "prob": 79
+        },
+        {
+         "line": 2.5,
+         "home_pct": 67,
+         "away_pct": 67,
+         "prob": 67
+        },
+        {
+         "line": 3.5,
+         "home_pct": 50,
+         "away_pct": 42,
+         "prob": 46
+        },
+        {
+         "line": 4.5,
+         "home_pct": 25,
+         "away_pct": 25,
+         "prob": 25
+        }
+       ]
+      },
+      {
+       "period": "h1",
+       "expected": 1.46,
+       "home": {
+        "games": 12,
+        "avg_total": 1.17,
+        "for": 0.42,
+        "against": 0.75
+       },
+       "away": {
+        "games": 12,
+        "avg_total": 1.75,
+        "for": 0.67,
+        "against": 1.08
+       },
+       "lines": [
+        {
+         "line": 0.5,
+         "home_pct": 67,
+         "away_pct": 92,
+         "prob": 79
+        },
+        {
+         "line": 1.5,
+         "home_pct": 33,
+         "away_pct": 58,
+         "prob": 46
+        },
+        {
+         "line": 2.5,
+         "home_pct": 8,
+         "away_pct": 25,
+         "prob": 17
+        }
+       ]
+      },
+      {
+       "period": "h2",
+       "expected": 1.79,
+       "home": {
+        "games": 12,
+        "avg_total": 1.92,
+        "for": 0.67,
+        "against": 1.25
+       },
+       "away": {
+        "games": 12,
+        "avg_total": 1.67,
+        "for": 0.75,
+        "against": 0.92
+       },
+       "lines": [
+        {
+         "line": 0.5,
+         "home_pct": 92,
+         "away_pct": 75,
+         "prob": 83
+        },
+        {
+         "line": 1.5,
+         "home_pct": 42,
+         "away_pct": 50,
+         "prob": 46
+        },
+        {
+         "line": 2.5,
+         "home_pct": 33,
+         "away_pct": 25,
+         "prob": 29
+        }
+       ]
+      }
+     ],
+     "corners": [
+      {
+       "period": "ft",
+       "expected": 8.63,
+       "home": {
+        "games": 12,
+        "avg_total": 8.58,
+        "for": 3.58,
+        "against": 5
+       },
+       "away": {
+        "games": 12,
+        "avg_total": 8.67,
+        "for": 3.17,
+        "against": 5.5
+       },
+       "lines": [
+        {
+         "line": 7.5,
+         "home_pct": 92,
+         "away_pct": 67,
+         "prob": 79
+        },
+        {
+         "line": 8.5,
+         "home_pct": 42,
+         "away_pct": 50,
+         "prob": 46
+        },
+        {
+         "line": 9.5,
+         "home_pct": 33,
+         "away_pct": 25,
+         "prob": 29
+        },
+        {
+         "line": 10.5,
+         "home_pct": 8,
+         "away_pct": 25,
+         "prob": 17
+        },
+        {
+         "line": 11.5,
+         "home_pct": 8,
+         "away_pct": 17,
+         "prob": 12
+        },
+        {
+         "line": 12.5,
+         "home_pct": 0,
+         "away_pct": 8,
+         "prob": 4
+        }
+       ]
+      },
+      {
+       "period": "h1",
+       "expected": 4.29,
+       "home": {
+        "games": 12,
+        "avg_total": 4.25,
+        "for": 1.67,
+        "against": 2.58
+       },
+       "away": {
+        "games": 12,
+        "avg_total": 4.33,
+        "for": 1.42,
+        "against": 2.92
+       },
+       "lines": [
+        {
+         "line": 2.5,
+         "home_pct": 75,
+         "away_pct": 83,
+         "prob": 79
+        },
+        {
+         "line": 3.5,
+         "home_pct": 58,
+         "away_pct": 75,
+         "prob": 67
+        },
+        {
+         "line": 4.5,
+         "home_pct": 33,
+         "away_pct": 50,
+         "prob": 42
+        },
+        {
+         "line": 5.5,
+         "home_pct": 33,
+         "away_pct": 25,
+         "prob": 29
+        },
+        {
+         "line": 6.5,
+         "home_pct": 17,
+         "away_pct": 8,
+         "prob": 12
+        }
+       ]
+      },
+      {
+       "period": "h2",
+       "expected": 4.33,
+       "home": {
+        "games": 12,
+        "avg_total": 4.33,
+        "for": 1.92,
+        "against": 2.42
+       },
+       "away": {
+        "games": 12,
+        "avg_total": 4.33,
+        "for": 1.75,
+        "against": 2.58
+       },
+       "lines": [
+        {
+         "line": 2.5,
+         "home_pct": 83,
+         "away_pct": 92,
+         "prob": 88
+        },
+        {
+         "line": 3.5,
+         "home_pct": 75,
+         "away_pct": 67,
+         "prob": 71
+        },
+        {
+         "line": 4.5,
+         "home_pct": 33,
+         "away_pct": 42,
+         "prob": 38
+        },
+        {
+         "line": 5.5,
+         "home_pct": 25,
+         "away_pct": 25,
+         "prob": 25
+        },
+        {
+         "line": 6.5,
+         "home_pct": 17,
+         "away_pct": 8,
+         "prob": 12
+        }
+       ]
+      }
+     ],
+     "cards": [
+      {
+       "period": "ft",
+       "expected": 3.71,
+       "home": {
+        "games": 12,
+        "avg_total": 2.75,
+        "for": 1.17,
+        "against": 1.58
+       },
+       "away": {
+        "games": 12,
+        "avg_total": 4.67,
+        "for": 2,
+        "against": 2.67
+       },
+       "lines": [
+        {
+         "line": 2.5,
+         "home_pct": 42,
+         "away_pct": 92,
+         "prob": 67
+        },
+        {
+         "line": 3.5,
+         "home_pct": 25,
+         "away_pct": 75,
+         "prob": 50
+        },
+        {
+         "line": 4.5,
+         "home_pct": 17,
+         "away_pct": 58,
+         "prob": 38
+        },
+        {
+         "line": 5.5,
+         "home_pct": 0,
+         "away_pct": 33,
+         "prob": 17
+        },
+        {
+         "line": 6.5,
+         "home_pct": 0,
+         "away_pct": 8,
+         "prob": 4
+        }
+       ]
+      },
+      {
+       "period": "h1",
+       "expected": 1.21,
+       "home": {
+        "games": 12,
+        "avg_total": 0.83,
+        "for": 0.42,
+        "against": 0.42
+       },
+       "away": {
+        "games": 12,
+        "avg_total": 1.58,
+        "for": 0.67,
+        "against": 0.92
+       },
+       "lines": [
+        {
+         "line": 0.5,
+         "home_pct": 58,
+         "away_pct": 83,
+         "prob": 71
+        },
+        {
+         "line": 1.5,
+         "home_pct": 17,
+         "away_pct": 58,
+         "prob": 38
+        },
+        {
+         "line": 2.5,
+         "home_pct": 8,
+         "away_pct": 17,
+         "prob": 12
+        },
+        {
+         "line": 3.5,
+         "home_pct": 0,
+         "away_pct": 0,
+         "prob": 0
+        }
+       ]
+      },
+      {
+       "period": "h2",
+       "expected": 2.5,
+       "home": {
+        "games": 12,
+        "avg_total": 1.92,
+        "for": 0.75,
+        "against": 1.17
+       },
+       "away": {
+        "games": 12,
+        "avg_total": 3.08,
+        "for": 1.33,
+        "against": 1.75
+       },
+       "lines": [
+        {
+         "line": 0.5,
+         "home_pct": 92,
+         "away_pct": 100,
+         "prob": 96
+        },
+        {
+         "line": 1.5,
+         "home_pct": 67,
+         "away_pct": 100,
+         "prob": 83
+        },
+        {
+         "line": 2.5,
+         "home_pct": 17,
+         "away_pct": 58,
+         "prob": 38
+        },
+        {
+         "line": 3.5,
+         "home_pct": 17,
+         "away_pct": 42,
+         "prob": 29
+        }
+       ]
+      }
+     ],
+     "shots": [
+      {
+       "period": "ft",
+       "expected": 8.88,
+       "home": {
+        "games": 12,
+        "avg_total": 8.25,
+        "for": 3.58,
+        "against": 4.67
+       },
+       "away": {
+        "games": 12,
+        "avg_total": 9.5,
+        "for": 3.92,
+        "against": 5.58
+       },
+       "lines": [
+        {
+         "line": 5.5,
+         "home_pct": 83,
+         "away_pct": 100,
+         "prob": 92
+        },
+        {
+         "line": 6.5,
+         "home_pct": 58,
+         "away_pct": 75,
+         "prob": 67
+        },
+        {
+         "line": 7.5,
+         "home_pct": 42,
+         "away_pct": 67,
+         "prob": 54
+        },
+        {
+         "line": 8.5,
+         "home_pct": 42,
+         "away_pct": 58,
+         "prob": 50
+        },
+        {
+         "line": 9.5,
+         "home_pct": 33,
+         "away_pct": 50,
+         "prob": 42
+        },
+        {
+         "line": 10.5,
+         "home_pct": 33,
+         "away_pct": 33,
+         "prob": 33
+        }
+       ]
+      }
+     ],
+     "fouls": [
+      {
+       "period": "ft",
+       "expected": 22.58,
+       "home": {
+        "games": 12,
+        "avg_total": 22,
+        "for": 10.92,
+        "against": 11.08
+       },
+       "away": {
+        "games": 12,
+        "avg_total": 23.17,
+        "for": 11.83,
+        "against": 11.33
+       },
+       "lines": [
+        {
+         "line": 18.5,
+         "home_pct": 83,
+         "away_pct": 83,
+         "prob": 83
+        },
+        {
+         "line": 20.5,
+         "home_pct": 67,
+         "away_pct": 58,
+         "prob": 63
+        },
+        {
+         "line": 22.5,
+         "home_pct": 58,
+         "away_pct": 50,
+         "prob": 54
+        },
+        {
+         "line": 24.5,
+         "home_pct": 25,
+         "away_pct": 42,
+         "prob": 33
+        },
+        {
+         "line": 26.5,
+         "home_pct": 8,
+         "away_pct": 17,
+         "prob": 12
+        }
+       ]
+      }
+     ],
+     "offsides": [
+      {
+       "period": "ft",
+       "expected": 3.92,
+       "home": {
+        "games": 12,
+        "avg_total": 4.25,
+        "for": 1.58,
+        "against": 2.67
+       },
+       "away": {
+        "games": 12,
+        "avg_total": 3.58,
+        "for": 1.92,
+        "against": 1.67
+       },
+       "lines": [
+        {
+         "line": 1.5,
+         "home_pct": 92,
+         "away_pct": 67,
+         "prob": 79
+        },
+        {
+         "line": 2.5,
+         "home_pct": 83,
+         "away_pct": 58,
+         "prob": 71
+        },
+        {
+         "line": 3.5,
+         "home_pct": 67,
+         "away_pct": 33,
+         "prob": 50
+        },
+        {
+         "line": 4.5,
+         "home_pct": 33,
+         "away_pct": 33,
+         "prob": 33
+        },
+        {
+         "line": 5.5,
+         "home_pct": 25,
+         "away_pct": 25,
+         "prob": 25
+        }
+       ]
+      }
+     ]
+    },
+    "outcomes": [
+     {
+      "key": "homeWin",
+      "home_pct": 33,
+      "away_pct": 50,
+      "prob": 42
+     },
+     {
+      "key": "draw",
+      "home_pct": 0,
+      "away_pct": 25,
+      "prob": 13
+     },
+     {
+      "key": "awayWin",
+      "home_pct": 67,
+      "away_pct": 25,
+      "prob": 46
+     },
+     {
+      "key": "homeOrDraw",
+      "home_pct": 33,
+      "away_pct": 75,
+      "prob": 54
+     },
+     {
+      "key": "drawOrAway",
+      "home_pct": 67,
+      "away_pct": 50,
+      "prob": 58
+     },
+     {
+      "key": "homeOrAway",
+      "home_pct": 100,
+      "away_pct": 75,
+      "prob": 88
+     },
+     {
+      "key": "btts",
+      "home_pct": 42,
+      "away_pct": 75,
+      "prob": 58
+     },
+     {
+      "key": "bttsNo",
+      "home_pct": 58,
+      "away_pct": 25,
+      "prob": 42
+     },
+     {
+      "key": "homeCleanSheet",
+      "home_pct": 8,
+      "away_pct": 25,
+      "prob": 17
+     },
+     {
+      "key": "awayCleanSheet",
+      "home_pct": 50,
+      "away_pct": 0,
+      "prob": 25
+     },
+     {
+      "key": "homeToScore",
+      "home_pct": 50,
+      "away_pct": 100,
+      "prob": 75
+     },
+     {
+      "key": "awayToScore",
+      "home_pct": 92,
+      "away_pct": 75,
+      "prob": 83
+     },
+     {
+      "key": "homeBothHalves",
+      "home_pct": 25,
+      "away_pct": 42,
+      "prob": 33
+     },
+     {
+      "key": "awayBothHalves",
+      "home_pct": 33,
+      "away_pct": 50,
+      "prob": 42
+     }
+    ]
+   }
+  }
+ ],
+ "yesterday_results": [],
+ "errors": []
+}
