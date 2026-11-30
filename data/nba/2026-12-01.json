@@ -1,0 +1,1690 @@
+{
+ "date": "2026-12-01",
+ "sport": "NBA",
+ "season": "2026-2027",
+ "note": "date = data americana; tipoff_maputo é a madrugada seguinte em Maputo",
+ "games": [
+  {
+   "id": 519836,
+   "home": "Cleveland Cavaliers",
+   "away": "Indiana Pacers",
+   "tipoff_maputo": "2026-12-02T02:00+02:00",
+   "status": "NS",
+   "back_to_back": {
+    "home": false,
+    "away": false
+   },
+   "odds": null,
+   "odds_sharp": null,
+   "bookmakers_available": []
+  },
+  {
+   "id": 519837,
+   "home": "Philadelphia 76ers",
+   "away": "Memphis Grizzlies",
+   "tipoff_maputo": "2026-12-02T02:00+02:00",
+   "status": "NS",
+   "back_to_back": {
+    "home": false,
+    "away": false
+   },
+   "odds": null,
+   "odds_sharp": null,
+   "bookmakers_available": []
+  },
+  {
+   "id": 519838,
+   "home": "Miami Heat",
+   "away": "Atlanta Hawks",
+   "tipoff_maputo": "2026-12-02T02:30+02:00",
+   "status": "NS",
+   "back_to_back": {
+    "home": false,
+    "away": false
+   },
+   "odds": null,
+   "odds_sharp": null,
+   "bookmakers_available": []
+  },
+  {
+   "id": 519839,
+   "home": "Chicago Bulls",
+   "away": "New York Knicks",
+   "tipoff_maputo": "2026-12-02T03:00+02:00",
+   "status": "NS",
+   "back_to_back": {
+    "home": false,
+    "away": false
+   },
+   "odds": null,
+   "odds_sharp": null,
+   "bookmakers_available": []
+  },
+  {
+   "id": 519840,
+   "home": "Houston Rockets",
+   "away": "Toronto Raptors",
+   "tipoff_maputo": "2026-12-02T03:30+02:00",
+   "status": "NS",
+   "back_to_back": {
+    "home": true,
+    "away": false
+   },
+   "odds": null,
+   "odds_sharp": null,
+   "bookmakers_available": []
+  },
+  {
+   "id": 519841,
+   "home": "Phoenix Suns",
+   "away": "Los Angeles Clippers",
+   "tipoff_maputo": "2026-12-02T04:00+02:00",
+   "status": "NS",
+   "back_to_back": {
+    "home": false,
+    "away": false
+   },
+   "odds": null,
+   "odds_sharp": null,
+   "bookmakers_available": []
+  },
+  {
+   "id": 519843,
+   "home": "Golden State Warriors",
+   "away": "Utah Jazz",
+   "tipoff_maputo": "2026-12-02T05:00+02:00",
+   "status": "NS",
+   "back_to_back": {
+    "home": false,
+    "away": false
+   },
+   "odds": null,
+   "odds_sharp": null,
+   "bookmakers_available": []
+  },
+  {
+   "id": 519842,
+   "home": "Portland Trail Blazers",
+   "away": "Minnesota Timberwolves",
+   "tipoff_maputo": "2026-12-02T06:00+02:00",
+   "status": "NS",
+   "back_to_back": {
+    "home": false,
+    "away": false
+   },
+   "odds": null,
+   "odds_sharp": null,
+   "bookmakers_available": []
+  }
+ ],
+ "yesterday_results": [
+  {
+   "id": 519829,
+   "home": "Charlotte Hornets",
+   "away": "Washington Wizards",
+   "status": "NS",
+   "score_home": null,
+   "score_away": null,
+   "quarters": {
+    "q1": [
+     null,
+     null
+    ],
+    "q2": [
+     null,
+     null
+    ],
+    "q3": [
+     null,
+     null
+    ],
+    "q4": [
+     null,
+     null
+    ],
+    "ot": [
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "id": 519830,
+   "home": "Detroit Pistons",
+   "away": "Denver Nuggets",
+   "status": "NS",
+   "score_home": null,
+   "score_away": null,
+   "quarters": {
+    "q1": [
+     null,
+     null
+    ],
+    "q2": [
+     null,
+     null
+    ],
+    "q3": [
+     null,
+     null
+    ],
+    "q4": [
+     null,
+     null
+    ],
+    "ot": [
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "id": 519831,
+   "home": "Brooklyn Nets",
+   "away": "Oklahoma City Thunder",
+   "status": "NS",
+   "score_home": null,
+   "score_away": null,
+   "quarters": {
+    "q1": [
+     null,
+     null
+    ],
+    "q2": [
+     null,
+     null
+    ],
+    "q3": [
+     null,
+     null
+    ],
+    "q4": [
+     null,
+     null
+    ],
+    "ot": [
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "id": 519832,
+   "home": "Houston Rockets",
+   "away": "Los Angeles Lakers",
+   "status": "NS",
+   "score_home": null,
+   "score_away": null,
+   "quarters": {
+    "q1": [
+     null,
+     null
+    ],
+    "q2": [
+     null,
+     null
+    ],
+    "q3": [
+     null,
+     null
+    ],
+    "q4": [
+     null,
+     null
+    ],
+    "ot": [
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "id": 519833,
+   "home": "Milwaukee Bucks",
+   "away": "San Antonio Spurs",
+   "status": "NS",
+   "score_home": null,
+   "score_away": null,
+   "quarters": {
+    "q1": [
+     null,
+     null
+    ],
+    "q2": [
+     null,
+     null
+    ],
+    "q3": [
+     null,
+     null
+    ],
+    "q4": [
+     null,
+     null
+    ],
+    "ot": [
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "id": 519834,
+   "home": "Dallas Mavericks",
+   "away": "Boston Celtics",
+   "status": "NS",
+   "score_home": null,
+   "score_away": null,
+   "quarters": {
+    "q1": [
+     null,
+     null
+    ],
+    "q2": [
+     null,
+     null
+    ],
+    "q3": [
+     null,
+     null
+    ],
+    "q4": [
+     null,
+     null
+    ],
+    "ot": [
+     null,
+     null
+    ]
+   }
+  },
+  {
+   "id": 519835,
+   "home": "Sacramento Kings",
+   "away": "New Orleans Pelicans",
+   "status": "NS",
+   "score_home": null,
+   "score_away": null,
+   "quarters": {
+    "q1": [
+     null,
+     null
+    ],
+    "q2": [
+     null,
+     null
+    ],
+    "q3": [
+     null,
+     null
+    ],
+    "q4": [
+     null,
+     null
+    ],
+    "ot": [
+     null,
+     null
+    ]
+   }
+  }
+ ],
+ "standings": [
+  {
+   "team": "San Antonio Spurs",
+   "group": "Western Conference",
+   "position": 1,
+   "won": 17,
+   "lost": 4,
+   "points_for": 2453,
+   "points_against": 2215,
+   "form": null
+  },
+  {
+   "team": "Los Angeles Lakers",
+   "group": "Western Conference",
+   "position": 2,
+   "won": 16,
+   "lost": 4,
+   "points_for": 2348,
+   "points_against": 2223,
+   "form": null
+  },
+  {
+   "team": "Houston Rockets",
+   "group": "Western Conference",
+   "position": 3,
+   "won": 15,
+   "lost": 5,
+   "points_for": 2373,
+   "points_against": 2181,
+   "form": null
+  },
+  {
+   "team": "Minnesota Timberwolves",
+   "group": "Western Conference",
+   "position": 4,
+   "won": 15,
+   "lost": 6,
+   "points_for": 2433,
+   "points_against": 2222,
+   "form": null
+  },
+  {
+   "team": "Memphis Grizzlies",
+   "group": "Western Conference",
+   "position": 5,
+   "won": 15,
+   "lost": 6,
+   "points_for": 2490,
+   "points_against": 2315,
+   "form": null
+  },
+  {
+   "team": "Portland Trail Blazers",
+   "group": "Western Conference",
+   "position": 6,
+   "won": 14,
+   "lost": 6,
+   "points_for": 2330,
+   "points_against": 2190,
+   "form": null
+  },
+  {
+   "team": "Dallas Mavericks",
+   "group": "Western Conference",
+   "position": 7,
+   "won": 12,
+   "lost": 7,
+   "points_for": 2144,
+   "points_against": 2122,
+   "form": null
+  },
+  {
+   "team": "Denver Nuggets",
+   "group": "Western Conference",
+   "position": 8,
+   "won": 11,
+   "lost": 7,
+   "points_for": 2081,
+   "points_against": 2073,
+   "form": null
+  },
+  {
+   "team": "Golden State Warriors",
+   "group": "Western Conference",
+   "position": 9,
+   "won": 11,
+   "lost": 9,
+   "points_for": 2219,
+   "points_against": 2234,
+   "form": null
+  },
+  {
+   "team": "Oklahoma City Thunder",
+   "group": "Western Conference",
+   "position": 10,
+   "won": 10,
+   "lost": 10,
+   "points_for": 2258,
+   "points_against": 2216,
+   "form": null
+  },
+  {
+   "team": "Phoenix Suns",
+   "group": "Western Conference",
+   "position": 11,
+   "won": 9,
+   "lost": 10,
+   "points_for": 2149,
+   "points_against": 2181,
+   "form": null
+  },
+  {
+   "team": "New Orleans Pelicans",
+   "group": "Western Conference",
+   "position": 12,
+   "won": 6,
+   "lost": 15,
+   "points_for": 2390,
+   "points_against": 2544,
+   "form": null
+  },
+  {
+   "team": "Los Angeles Clippers",
+   "group": "Western Conference",
+   "position": 13,
+   "won": 4,
+   "lost": 15,
+   "points_for": 2075,
+   "points_against": 2205,
+   "form": null
+  },
+  {
+   "team": "Utah Jazz",
+   "group": "Western Conference",
+   "position": 14,
+   "won": 4,
+   "lost": 17,
+   "points_for": 2268,
+   "points_against": 2417,
+   "form": null
+  },
+  {
+   "team": "Sacramento Kings",
+   "group": "Western Conference",
+   "position": 15,
+   "won": 2,
+   "lost": 17,
+   "points_for": 2024,
+   "points_against": 2274,
+   "form": null
+  },
+  {
+   "team": "Philadelphia 76ers",
+   "group": "Eastern Conference",
+   "position": 1,
+   "won": 16,
+   "lost": 5,
+   "points_for": 2390,
+   "points_against": 2364,
+   "form": null
+  },
+  {
+   "team": "Atlanta Hawks",
+   "group": "Eastern Conference",
+   "position": 2,
+   "won": 13,
+   "lost": 6,
+   "points_for": 2203,
+   "points_against": 2125,
+   "form": null
+  },
+  {
+   "team": "Detroit Pistons",
+   "group": "Eastern Conference",
+   "position": 3,
+   "won": 12,
+   "lost": 7,
+   "points_for": 2132,
+   "points_against": 2029,
+   "form": null
+  },
+  {
+   "team": "Miami Heat",
+   "group": "Eastern Conference",
+   "position": 4,
+   "won": 12,
+   "lost": 7,
+   "points_for": 2267,
+   "points_against": 2246,
+   "form": null
+  },
+  {
+   "team": "Boston Celtics",
+   "group": "Eastern Conference",
+   "position": 5,
+   "won": 12,
+   "lost": 8,
+   "points_for": 2213,
+   "points_against": 2065,
+   "form": null
+  },
+  {
+   "team": "New York Knicks",
+   "group": "Eastern Conference",
+   "position": 6,
+   "won": 12,
+   "lost": 8,
+   "points_for": 2186,
+   "points_against": 2097,
+   "form": null
+  },
+  {
+   "team": "Orlando Magic",
+   "group": "Eastern Conference",
+   "position": 7,
+   "won": 9,
+   "lost": 10,
+   "points_for": 2050,
+   "points_against": 2102,
+   "form": null
+  },
+  {
+   "team": "Cleveland Cavaliers",
+   "group": "Eastern Conference",
+   "position": 8,
+   "won": 9,
+   "lost": 11,
+   "points_for": 2349,
+   "points_against": 2347,
+   "form": null
+  },
+  {
+   "team": "Toronto Raptors",
+   "group": "Eastern Conference",
+   "position": 9,
+   "won": 8,
+   "lost": 11,
+   "points_for": 2138,
+   "points_against": 2103,
+   "form": null
+  },
+  {
+   "team": "Chicago Bulls",
+   "group": "Eastern Conference",
+   "position": 10,
+   "won": 7,
+   "lost": 12,
+   "points_for": 2203,
+   "points_against": 2313,
+   "form": null
+  },
+  {
+   "team": "Washington Wizards",
+   "group": "Eastern Conference",
+   "position": 11,
+   "won": 7,
+   "lost": 13,
+   "points_for": 2193,
+   "points_against": 2324,
+   "form": null
+  },
+  {
+   "team": "Indiana Pacers",
+   "group": "Eastern Conference",
+   "position": 12,
+   "won": 6,
+   "lost": 14,
+   "points_for": 2217,
+   "points_against": 2302,
+   "form": null
+  },
+  {
+   "team": "Brooklyn Nets",
+   "group": "Eastern Conference",
+   "position": 13,
+   "won": 5,
+   "lost": 14,
+   "points_for": 2101,
+   "points_against": 2261,
+   "form": null
+  },
+  {
+   "team": "Charlotte Hornets",
+   "group": "Eastern Conference",
+   "position": 14,
+   "won": 4,
+   "lost": 14,
+   "points_for": 1831,
+   "points_against": 1999,
+   "form": null
+  },
+  {
+   "team": "Milwaukee Bucks",
+   "group": "Eastern Conference",
+   "position": 15,
+   "won": 3,
+   "lost": 18,
+   "points_for": 2289,
+   "points_against": 2508,
+   "form": null
+  },
+  {
+   "team": "Philadelphia 76ers",
+   "group": "Atlantic Division",
+   "position": 1,
+   "won": 16,
+   "lost": 5,
+   "points_for": 2390,
+   "points_against": 2364,
+   "form": null
+  },
+  {
+   "team": "Boston Celtics",
+   "group": "Atlantic Division",
+   "position": 2,
+   "won": 12,
+   "lost": 8,
+   "points_for": 2213,
+   "points_against": 2065,
+   "form": null
+  },
+  {
+   "team": "New York Knicks",
+   "group": "Atlantic Division",
+   "position": 3,
+   "won": 12,
+   "lost": 8,
+   "points_for": 2186,
+   "points_against": 2097,
+   "form": null
+  },
+  {
+   "team": "Toronto Raptors",
+   "group": "Atlantic Division",
+   "position": 4,
+   "won": 8,
+   "lost": 11,
+   "points_for": 2138,
+   "points_against": 2103,
+   "form": null
+  },
+  {
+   "team": "Brooklyn Nets",
+   "group": "Atlantic Division",
+   "position": 5,
+   "won": 5,
+   "lost": 14,
+   "points_for": 2101,
+   "points_against": 2261,
+   "form": null
+  },
+  {
+   "team": "Atlanta Hawks",
+   "group": "Southeast Division",
+   "position": 1,
+   "won": 13,
+   "lost": 6,
+   "points_for": 2203,
+   "points_against": 2125,
+   "form": null
+  },
+  {
+   "team": "Miami Heat",
+   "group": "Southeast Division",
+   "position": 2,
+   "won": 12,
+   "lost": 7,
+   "points_for": 2267,
+   "points_against": 2246,
+   "form": null
+  },
+  {
+   "team": "Orlando Magic",
+   "group": "Southeast Division",
+   "position": 3,
+   "won": 9,
+   "lost": 10,
+   "points_for": 2050,
+   "points_against": 2102,
+   "form": null
+  },
+  {
+   "team": "Washington Wizards",
+   "group": "Southeast Division",
+   "position": 4,
+   "won": 7,
+   "lost": 13,
+   "points_for": 2193,
+   "points_against": 2324,
+   "form": null
+  },
+  {
+   "team": "Charlotte Hornets",
+   "group": "Southeast Division",
+   "position": 5,
+   "won": 4,
+   "lost": 14,
+   "points_for": 1831,
+   "points_against": 1999,
+   "form": null
+  },
+  {
+   "team": "Detroit Pistons",
+   "group": "Central Division",
+   "position": 1,
+   "won": 12,
+   "lost": 7,
+   "points_for": 2132,
+   "points_against": 2029,
+   "form": null
+  },
+  {
+   "team": "Cleveland Cavaliers",
+   "group": "Central Division",
+   "position": 2,
+   "won": 9,
+   "lost": 11,
+   "points_for": 2349,
+   "points_against": 2347,
+   "form": null
+  },
+  {
+   "team": "Chicago Bulls",
+   "group": "Central Division",
+   "position": 3,
+   "won": 7,
+   "lost": 12,
+   "points_for": 2203,
+   "points_against": 2313,
+   "form": null
+  },
+  {
+   "team": "Indiana Pacers",
+   "group": "Central Division",
+   "position": 4,
+   "won": 6,
+   "lost": 14,
+   "points_for": 2217,
+   "points_against": 2302,
+   "form": null
+  },
+  {
+   "team": "Milwaukee Bucks",
+   "group": "Central Division",
+   "position": 5,
+   "won": 3,
+   "lost": 18,
+   "points_for": 2289,
+   "points_against": 2508,
+   "form": null
+  },
+  {
+   "team": "Minnesota Timberwolves",
+   "group": "Northwest Division",
+   "position": 1,
+   "won": 15,
+   "lost": 6,
+   "points_for": 2433,
+   "points_against": 2222,
+   "form": null
+  },
+  {
+   "team": "Portland Trail Blazers",
+   "group": "Northwest Division",
+   "position": 2,
+   "won": 14,
+   "lost": 6,
+   "points_for": 2330,
+   "points_against": 2190,
+   "form": null
+  },
+  {
+   "team": "Denver Nuggets",
+   "group": "Northwest Division",
+   "position": 3,
+   "won": 11,
+   "lost": 7,
+   "points_for": 2081,
+   "points_against": 2073,
+   "form": null
+  },
+  {
+   "team": "Oklahoma City Thunder",
+   "group": "Northwest Division",
+   "position": 4,
+   "won": 10,
+   "lost": 10,
+   "points_for": 2258,
+   "points_against": 2216,
+   "form": null
+  },
+  {
+   "team": "Utah Jazz",
+   "group": "Northwest Division",
+   "position": 5,
+   "won": 4,
+   "lost": 17,
+   "points_for": 2268,
+   "points_against": 2417,
+   "form": null
+  },
+  {
+   "team": "Los Angeles Lakers",
+   "group": "Pacific Division",
+   "position": 1,
+   "won": 16,
+   "lost": 4,
+   "points_for": 2348,
+   "points_against": 2223,
+   "form": null
+  },
+  {
+   "team": "Golden State Warriors",
+   "group": "Pacific Division",
+   "position": 2,
+   "won": 11,
+   "lost": 9,
+   "points_for": 2219,
+   "points_against": 2234,
+   "form": null
+  },
+  {
+   "team": "Phoenix Suns",
+   "group": "Pacific Division",
+   "position": 3,
+   "won": 9,
+   "lost": 10,
+   "points_for": 2149,
+   "points_against": 2181,
+   "form": null
+  },
+  {
+   "team": "Los Angeles Clippers",
+   "group": "Pacific Division",
+   "position": 4,
+   "won": 4,
+   "lost": 15,
+   "points_for": 2075,
+   "points_against": 2205,
+   "form": null
+  },
+  {
+   "team": "Sacramento Kings",
+   "group": "Pacific Division",
+   "position": 5,
+   "won": 2,
+   "lost": 17,
+   "points_for": 2024,
+   "points_against": 2274,
+   "form": null
+  },
+  {
+   "team": "San Antonio Spurs",
+   "group": "Southwest Division",
+   "position": 1,
+   "won": 17,
+   "lost": 4,
+   "points_for": 2453,
+   "points_against": 2215,
+   "form": null
+  },
+  {
+   "team": "Houston Rockets",
+   "group": "Southwest Division",
+   "position": 2,
+   "won": 15,
+   "lost": 5,
+   "points_for": 2373,
+   "points_against": 2181,
+   "form": null
+  },
+  {
+   "team": "Memphis Grizzlies",
+   "group": "Southwest Division",
+   "position": 3,
+   "won": 15,
+   "lost": 6,
+   "points_for": 2490,
+   "points_against": 2315,
+   "form": null
+  },
+  {
+   "team": "Dallas Mavericks",
+   "group": "Southwest Division",
+   "position": 4,
+   "won": 12,
+   "lost": 7,
+   "points_for": 2144,
+   "points_against": 2122,
+   "form": null
+  },
+  {
+   "team": "New Orleans Pelicans",
+   "group": "Southwest Division",
+   "position": 5,
+   "won": 6,
+   "lost": 15,
+   "points_for": 2390,
+   "points_against": 2544,
+   "form": null
+  },
+  {
+   "team": "Memphis Grizzlies",
+   "group": "Western Conference",
+   "position": 1,
+   "won": 3,
+   "lost": 1,
+   "points_for": 470,
+   "points_against": 443,
+   "form": null
+  },
+  {
+   "team": "Utah Jazz",
+   "group": "Western Conference",
+   "position": 2,
+   "won": 3,
+   "lost": 1,
+   "points_for": 453,
+   "points_against": 439,
+   "form": null
+  },
+  {
+   "team": "New Orleans Pelicans",
+   "group": "Western Conference",
+   "position": 3,
+   "won": 3,
+   "lost": 1,
+   "points_for": 442,
+   "points_against": 441,
+   "form": null
+  },
+  {
+   "team": "Golden State Warriors",
+   "group": "Western Conference",
+   "position": 4,
+   "won": 4,
+   "lost": 2,
+   "points_for": 683,
+   "points_against": 638,
+   "form": null
+  },
+  {
+   "team": "Houston Rockets",
+   "group": "Western Conference",
+   "position": 5,
+   "won": 2,
+   "lost": 1,
+   "points_for": 366,
+   "points_against": 338,
+   "form": null
+  },
+  {
+   "team": "Portland Trail Blazers",
+   "group": "Western Conference",
+   "position": 6,
+   "won": 2,
+   "lost": 1,
+   "points_for": 351,
+   "points_against": 344,
+   "form": null
+  },
+  {
+   "team": "Los Angeles Clippers",
+   "group": "Western Conference",
+   "position": 7,
+   "won": 2,
+   "lost": 1,
+   "points_for": 332,
+   "points_against": 325,
+   "form": null
+  },
+  {
+   "team": "Denver Nuggets",
+   "group": "Western Conference",
+   "position": 8,
+   "won": 3,
+   "lost": 2,
+   "points_for": 578,
+   "points_against": 571,
+   "form": null
+  },
+  {
+   "team": "Minnesota Timberwolves",
+   "group": "Western Conference",
+   "position": 9,
+   "won": 3,
+   "lost": 3,
+   "points_for": 697,
+   "points_against": 709,
+   "form": null
+  },
+  {
+   "team": "San Antonio Spurs",
+   "group": "Western Conference",
+   "position": 10,
+   "won": 2,
+   "lost": 3,
+   "points_for": 572,
+   "points_against": 544,
+   "form": null
+  },
+  {
+   "team": "Los Angeles Lakers",
+   "group": "Western Conference",
+   "position": 11,
+   "won": 2,
+   "lost": 3,
+   "points_for": 534,
+   "points_against": 559,
+   "form": null
+  },
+  {
+   "team": "Dallas Mavericks",
+   "group": "Western Conference",
+   "position": 12,
+   "won": 1,
+   "lost": 3,
+   "points_for": 457,
+   "points_against": 486,
+   "form": null
+  },
+  {
+   "team": "Phoenix Suns",
+   "group": "Western Conference",
+   "position": 13,
+   "won": 1,
+   "lost": 4,
+   "points_for": 545,
+   "points_against": 573,
+   "form": null
+  },
+  {
+   "team": "Oklahoma City Thunder",
+   "group": "Western Conference",
+   "position": 14,
+   "won": 1,
+   "lost": 4,
+   "points_for": 549,
+   "points_against": 585,
+   "form": null
+  },
+  {
+   "team": "Sacramento Kings",
+   "group": "Western Conference",
+   "position": 15,
+   "won": 0,
+   "lost": 5,
+   "points_for": 514,
+   "points_against": 588,
+   "form": null
+  },
+  {
+   "team": "Boston Celtics",
+   "group": "Eastern Conference",
+   "position": 1,
+   "won": 4,
+   "lost": 0,
+   "points_for": 507,
+   "points_against": 432,
+   "form": null
+  },
+  {
+   "team": "Atlanta Hawks",
+   "group": "Eastern Conference",
+   "position": 2,
+   "won": 4,
+   "lost": 1,
+   "points_for": 613,
+   "points_against": 586,
+   "form": null
+  },
+  {
+   "team": "Brooklyn Nets",
+   "group": "Eastern Conference",
+   "position": 3,
+   "won": 3,
+   "lost": 1,
+   "points_for": 497,
+   "points_against": 464,
+   "form": null
+  },
+  {
+   "team": "Orlando Magic",
+   "group": "Eastern Conference",
+   "position": 4,
+   "won": 3,
+   "lost": 1,
+   "points_for": 495,
+   "points_against": 468,
+   "form": null
+  },
+  {
+   "team": "Detroit Pistons",
+   "group": "Eastern Conference",
+   "position": 5,
+   "won": 3,
+   "lost": 1,
+   "points_for": 474,
+   "points_against": 452,
+   "form": null
+  },
+  {
+   "team": "Chicago Bulls",
+   "group": "Eastern Conference",
+   "position": 6,
+   "won": 3,
+   "lost": 2,
+   "points_for": 610,
+   "points_against": 574,
+   "form": null
+  },
+  {
+   "team": "Miami Heat",
+   "group": "Eastern Conference",
+   "position": 7,
+   "won": 3,
+   "lost": 2,
+   "points_for": 640,
+   "points_against": 612,
+   "form": null
+  },
+  {
+   "team": "Washington Wizards",
+   "group": "Eastern Conference",
+   "position": 8,
+   "won": 2,
+   "lost": 2,
+   "points_for": 453,
+   "points_against": 455,
+   "form": null
+  },
+  {
+   "team": "Toronto Raptors",
+   "group": "Eastern Conference",
+   "position": 9,
+   "won": 2,
+   "lost": 3,
+   "points_for": 612,
+   "points_against": 584,
+   "form": null
+  },
+  {
+   "team": "Milwaukee Bucks",
+   "group": "Eastern Conference",
+   "position": 10,
+   "won": 2,
+   "lost": 3,
+   "points_for": 547,
+   "points_against": 599,
+   "form": null
+  },
+  {
+   "team": "Cleveland Cavaliers",
+   "group": "Eastern Conference",
+   "position": 11,
+   "won": 1,
+   "lost": 2,
+   "points_for": 348,
+   "points_against": 361,
+   "form": null
+  },
+  {
+   "team": "Indiana Pacers",
+   "group": "Eastern Conference",
+   "position": 12,
+   "won": 1,
+   "lost": 3,
+   "points_for": 479,
+   "points_against": 473,
+   "form": null
+  },
+  {
+   "team": "Philadelphia 76ers",
+   "group": "Eastern Conference",
+   "position": 13,
+   "won": 1,
+   "lost": 3,
+   "points_for": 454,
+   "points_against": 480,
+   "form": null
+  },
+  {
+   "team": "Charlotte Hornets",
+   "group": "Eastern Conference",
+   "position": 14,
+   "won": 1,
+   "lost": 3,
+   "points_for": 386,
+   "points_against": 444,
+   "form": null
+  },
+  {
+   "team": "New York Knicks",
+   "group": "Eastern Conference",
+   "position": 15,
+   "won": 1,
+   "lost": 4,
+   "points_for": 530,
+   "points_against": 621,
+   "form": null
+  }
+ ],
+ "team_quarters": {
+  "Atlanta Hawks": {
+   "games": 19,
+   "season": {
+    "q1_for": 26.74,
+    "q1_against": 30.53,
+    "q2_for": 32.11,
+    "q2_against": 27.0
+   },
+   "last_10": {
+    "q1_for": 25.3,
+    "q1_against": 30.7,
+    "q2_for": 32.5,
+    "q2_against": 26.6
+   }
+  },
+  "Boston Celtics": {
+   "games": 20,
+   "season": {
+    "q1_for": 29.45,
+    "q1_against": 23.8,
+    "q2_for": 29.25,
+    "q2_against": 24.75
+   },
+   "last_10": {
+    "q1_for": 28.6,
+    "q1_against": 23.2,
+    "q2_for": 28.5,
+    "q2_against": 24.9
+   }
+  },
+  "Brooklyn Nets": {
+   "games": 19,
+   "season": {
+    "q1_for": 27.32,
+    "q1_against": 28.89,
+    "q2_for": 28.95,
+    "q2_against": 32.47
+   },
+   "last_10": {
+    "q1_for": 28.2,
+    "q1_against": 31.9,
+    "q2_for": 31.2,
+    "q2_against": 33.4
+   }
+  },
+  "Charlotte Hornets": {
+   "games": 18,
+   "season": {
+    "q1_for": 25.72,
+    "q1_against": 26.94,
+    "q2_for": 28.17,
+    "q2_against": 29.17
+   },
+   "last_10": {
+    "q1_for": 25.7,
+    "q1_against": 28.0,
+    "q2_for": 29.1,
+    "q2_against": 29.5
+   }
+  },
+  "Chicago Bulls": {
+   "games": 19,
+   "season": {
+    "q1_for": 27.53,
+    "q1_against": 30.26,
+    "q2_for": 31.11,
+    "q2_against": 30.05
+   },
+   "last_10": {
+    "q1_for": 30.0,
+    "q1_against": 25.4,
+    "q2_for": 31.0,
+    "q2_against": 28.8
+   }
+  },
+  "Cleveland Cavaliers": {
+   "games": 20,
+   "season": {
+    "q1_for": 29.65,
+    "q1_against": 28.15,
+    "q2_for": 28.8,
+    "q2_against": 29.3
+   },
+   "last_10": {
+    "q1_for": 30.3,
+    "q1_against": 29.0,
+    "q2_for": 29.7,
+    "q2_against": 30.3
+   }
+  },
+  "Dallas Mavericks": {
+   "games": 19,
+   "season": {
+    "q1_for": 27.58,
+    "q1_against": 28.68,
+    "q2_for": 27.74,
+    "q2_against": 28.74
+   },
+   "last_10": {
+    "q1_for": 27.0,
+    "q1_against": 29.8,
+    "q2_for": 28.3,
+    "q2_against": 27.1
+   }
+  },
+  "Denver Nuggets": {
+   "games": 18,
+   "season": {
+    "q1_for": 28.56,
+    "q1_against": 27.06,
+    "q2_for": 28.28,
+    "q2_against": 29.72
+   },
+   "last_10": {
+    "q1_for": 27.1,
+    "q1_against": 26.9,
+    "q2_for": 26.9,
+    "q2_against": 29.8
+   }
+  },
+  "Detroit Pistons": {
+   "games": 19,
+   "season": {
+    "q1_for": 26.89,
+    "q1_against": 28.53,
+    "q2_for": 27.47,
+    "q2_against": 25.21
+   },
+   "last_10": {
+    "q1_for": 26.7,
+    "q1_against": 30.0,
+    "q2_for": 29.5,
+    "q2_against": 24.4
+   }
+  },
+  "Golden State Warriors": {
+   "games": 20,
+   "season": {
+    "q1_for": 25.15,
+    "q1_against": 29.95,
+    "q2_for": 27.9,
+    "q2_against": 25.5
+   },
+   "last_10": {
+    "q1_for": 23.3,
+    "q1_against": 30.1,
+    "q2_for": 26.5,
+    "q2_against": 26.0
+   }
+  },
+  "Houston Rockets": {
+   "games": 20,
+   "season": {
+    "q1_for": 29.65,
+    "q1_against": 27.45,
+    "q2_for": 29.0,
+    "q2_against": 23.15
+   },
+   "last_10": {
+    "q1_for": 30.7,
+    "q1_against": 26.4,
+    "q2_for": 28.2,
+    "q2_against": 25.3
+   }
+  },
+  "Indiana Pacers": {
+   "games": 20,
+   "season": {
+    "q1_for": 28.3,
+    "q1_against": 28.85,
+    "q2_for": 25.75,
+    "q2_against": 28.85
+   },
+   "last_10": {
+    "q1_for": 28.2,
+    "q1_against": 27.6,
+    "q2_for": 27.0,
+    "q2_against": 27.2
+   }
+  },
+  "Los Angeles Clippers": {
+   "games": 19,
+   "season": {
+    "q1_for": 26.21,
+    "q1_against": 27.21,
+    "q2_for": 27.95,
+    "q2_against": 27.58
+   },
+   "last_10": {
+    "q1_for": 23.8,
+    "q1_against": 26.7,
+    "q2_for": 27.2,
+    "q2_against": 26.1
+   }
+  },
+  "Los Angeles Lakers": {
+   "games": 20,
+   "season": {
+    "q1_for": 31.3,
+    "q1_against": 25.95,
+    "q2_for": 30.25,
+    "q2_against": 29.0
+   },
+   "last_10": {
+    "q1_for": 31.4,
+    "q1_against": 22.9,
+    "q2_for": 27.2,
+    "q2_against": 28.4
+   }
+  },
+  "Memphis Grizzlies": {
+   "games": 21,
+   "season": {
+    "q1_for": 28.9,
+    "q1_against": 28.67,
+    "q2_for": 29.76,
+    "q2_against": 28.48
+   },
+   "last_10": {
+    "q1_for": 30.9,
+    "q1_against": 28.0,
+    "q2_for": 27.6,
+    "q2_against": 28.7
+   }
+  },
+  "Miami Heat": {
+   "games": 19,
+   "season": {
+    "q1_for": 31.84,
+    "q1_against": 28.68,
+    "q2_for": 29.32,
+    "q2_against": 29.79
+   },
+   "last_10": {
+    "q1_for": 32.7,
+    "q1_against": 26.2,
+    "q2_for": 29.9,
+    "q2_against": 28.0
+   }
+  },
+  "Milwaukee Bucks": {
+   "games": 21,
+   "season": {
+    "q1_for": 25.14,
+    "q1_against": 26.1,
+    "q2_for": 24.62,
+    "q2_against": 32.05
+   },
+   "last_10": {
+    "q1_for": 26.2,
+    "q1_against": 26.4,
+    "q2_for": 24.7,
+    "q2_against": 31.4
+   }
+  },
+  "Minnesota Timberwolves": {
+   "games": 21,
+   "season": {
+    "q1_for": 28.57,
+    "q1_against": 26.48,
+    "q2_for": 28.38,
+    "q2_against": 27.29
+   },
+   "last_10": {
+    "q1_for": 27.5,
+    "q1_against": 26.8,
+    "q2_for": 28.3,
+    "q2_against": 27.4
+   }
+  },
+  "New Orleans Pelicans": {
+   "games": 21,
+   "season": {
+    "q1_for": 28.76,
+    "q1_against": 29.24,
+    "q2_for": 27.62,
+    "q2_against": 28.9
+   },
+   "last_10": {
+    "q1_for": 29.4,
+    "q1_against": 29.4,
+    "q2_for": 27.3,
+    "q2_against": 29.1
+   }
+  },
+  "New York Knicks": {
+   "games": 20,
+   "season": {
+    "q1_for": 27.15,
+    "q1_against": 27.1,
+    "q2_for": 28.2,
+    "q2_against": 25.2
+   },
+   "last_10": {
+    "q1_for": 26.1,
+    "q1_against": 28.2,
+    "q2_for": 28.0,
+    "q2_against": 26.4
+   }
+  },
+  "Oklahoma City Thunder": {
+   "games": 20,
+   "season": {
+    "q1_for": 28.15,
+    "q1_against": 28.05,
+    "q2_for": 27.85,
+    "q2_against": 25.6
+   },
+   "last_10": {
+    "q1_for": 27.0,
+    "q1_against": 29.4,
+    "q2_for": 27.4,
+    "q2_against": 28.4
+   }
+  },
+  "Orlando Magic": {
+   "games": 19,
+   "season": {
+    "q1_for": 27.21,
+    "q1_against": 26.05,
+    "q2_for": 27.32,
+    "q2_against": 29.47
+   },
+   "last_10": {
+    "q1_for": 28.6,
+    "q1_against": 23.8,
+    "q2_for": 27.7,
+    "q2_against": 27.7
+   }
+  },
+  "Philadelphia 76ers": {
+   "games": 21,
+   "season": {
+    "q1_for": 27.38,
+    "q1_against": 29.81,
+    "q2_for": 31.1,
+    "q2_against": 27.86
+   },
+   "last_10": {
+    "q1_for": 28.2,
+    "q1_against": 31.4,
+    "q2_for": 32.5,
+    "q2_against": 28.0
+   }
+  },
+  "Phoenix Suns": {
+   "games": 19,
+   "season": {
+    "q1_for": 28.37,
+    "q1_against": 28.05,
+    "q2_for": 27.95,
+    "q2_against": 29.58
+   },
+   "last_10": {
+    "q1_for": 28.3,
+    "q1_against": 27.2,
+    "q2_for": 29.9,
+    "q2_against": 27.7
+   }
+  },
+  "Portland Trail Blazers": {
+   "games": 20,
+   "season": {
+    "q1_for": 27.95,
+    "q1_against": 26.7,
+    "q2_for": 31.15,
+    "q2_against": 30.1
+   },
+   "last_10": {
+    "q1_for": 28.2,
+    "q1_against": 27.4,
+    "q2_for": 28.6,
+    "q2_against": 28.5
+   }
+  },
+  "Sacramento Kings": {
+   "games": 19,
+   "season": {
+    "q1_for": 26.84,
+    "q1_against": 30.53,
+    "q2_for": 27.84,
+    "q2_against": 32.74
+   },
+   "last_10": {
+    "q1_for": 26.4,
+    "q1_against": 31.3,
+    "q2_for": 26.4,
+    "q2_against": 30.4
+   }
+  },
+  "San Antonio Spurs": {
+   "games": 21,
+   "season": {
+    "q1_for": 29.1,
+    "q1_against": 27.95,
+    "q2_for": 30.57,
+    "q2_against": 26.48
+   },
+   "last_10": {
+    "q1_for": 27.9,
+    "q1_against": 28.5,
+    "q2_for": 28.5,
+    "q2_against": 25.1
+   }
+  },
+  "Toronto Raptors": {
+   "games": 19,
+   "season": {
+    "q1_for": 28.53,
+    "q1_against": 27.42,
+    "q2_for": 27.26,
+    "q2_against": 27.74
+   },
+   "last_10": {
+    "q1_for": 28.1,
+    "q1_against": 25.8,
+    "q2_for": 25.5,
+    "q2_against": 26.9
+   }
+  },
+  "Utah Jazz": {
+   "games": 21,
+   "season": {
+    "q1_for": 27.86,
+    "q1_against": 28.19,
+    "q2_for": 25.29,
+    "q2_against": 30.0
+   },
+   "last_10": {
+    "q1_for": 28.7,
+    "q1_against": 29.3,
+    "q2_for": 24.8,
+    "q2_against": 29.2
+   }
+  },
+  "Washington Wizards": {
+   "games": 20,
+   "season": {
+    "q1_for": 28.15,
+    "q1_against": 29.1,
+    "q2_for": 26.0,
+    "q2_against": 31.5
+   },
+   "last_10": {
+    "q1_for": 29.3,
+    "q1_against": 29.6,
+    "q2_for": 25.0,
+    "q2_against": 32.9
+   }
+  }
+ },
+ "generated_at": "2026-11-30T23:24:28+00:00",
+ "source": "api-sports.io",
+ "api_calls": 12,
+ "errors": []
+}
