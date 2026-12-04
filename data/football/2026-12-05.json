@@ -2,7 +2,7 @@
  "date": "2026-12-05",
  "sport": "football",
  "source": "scorexl.com (Sportmonks + The Odds API)",
- "generated_at": "2026-12-04T08:39:53.974Z",
+ "generated_at": "2026-12-04T22:03:39.500Z",
  "note": "odds_goals: Mais/Menos golos do jogo todo (casas europeias; best = melhor odd, pinnacle = referência justa, onexbet = 1xBet). venue = equipa da casa em casa e visitante fora; overall = todos os jogos. prob = probabilidade de Mais na linha (%), média das duas equipas. metrics: goals, corners, cards (amarelos+vermelhos), shots (remates enquadrados), fouls, offsides; period ft/h1/h2.",
  "fixtures": [
   {
@@ -15973,11 +15973,11 @@
      "cards": [
       {
        "period": "ft",
-       "expected": 4.54,
+       "expected": 4.46,
        "home": {
         "games": 13,
-        "avg_total": 4.69,
-        "for": 2.69,
+        "avg_total": 4.54,
+        "for": 2.54,
         "against": 2
        },
        "away": {
@@ -16013,9 +16013,9 @@
         },
         {
          "line": 6.5,
-         "home_pct": 8,
+         "home_pct": 0,
          "away_pct": 8,
-         "prob": 8
+         "prob": 4
         }
        ]
       },
@@ -16063,11 +16063,11 @@
       },
       {
        "period": "h2",
-       "expected": 2.65,
+       "expected": 2.58,
        "home": {
         "games": 13,
-        "avg_total": 2.62,
-        "for": 1.69,
+        "avg_total": 2.46,
+        "for": 1.54,
         "against": 0.92
        },
        "away": {
@@ -16097,9 +16097,9 @@
         },
         {
          "line": 3.5,
-         "home_pct": 23,
+         "home_pct": 15,
          "away_pct": 46,
-         "prob": 35
+         "prob": 31
         }
        ]
       }
@@ -28158,7 +28158,7 @@
      "cards": [
       {
        "period": "ft",
-       "expected": 3.74,
+       "expected": 3.71,
        "home": {
         "games": 12,
         "avg_total": 3.42,
@@ -28167,8 +28167,8 @@
        },
        "away": {
         "games": 14,
-        "avg_total": 4.07,
-        "for": 1.93,
+        "avg_total": 4,
+        "for": 1.86,
         "against": 2.14
        },
        "lines": [
@@ -43084,12 +43084,12 @@
      "cards": [
       {
        "period": "ft",
-       "expected": 5.75,
+       "expected": 5.58,
        "home": {
         "games": 12,
-        "avg_total": 5.42,
-        "for": 2.25,
-        "against": 3.17
+        "avg_total": 5.08,
+        "for": 2.08,
+        "against": 3
        },
        "away": {
         "games": 12,
@@ -43106,27 +43106,27 @@
         },
         {
          "line": 3.5,
-         "home_pct": 75,
+         "home_pct": 67,
          "away_pct": 83,
-         "prob": 79
+         "prob": 75
         },
         {
          "line": 4.5,
-         "home_pct": 67,
+         "home_pct": 58,
          "away_pct": 75,
-         "prob": 71
+         "prob": 67
         },
         {
          "line": 5.5,
-         "home_pct": 50,
+         "home_pct": 42,
          "away_pct": 58,
-         "prob": 54
+         "prob": 50
         },
         {
          "line": 6.5,
-         "home_pct": 25,
+         "home_pct": 17,
          "away_pct": 58,
-         "prob": 42
+         "prob": 38
         }
        ]
       },
@@ -43174,12 +43174,12 @@
       },
       {
        "period": "h2",
-       "expected": 3.99,
+       "expected": 3.82,
        "home": {
         "games": 12,
-        "avg_total": 3.83,
-        "for": 1.67,
-        "against": 2.17
+        "avg_total": 3.5,
+        "for": 1.5,
+        "against": 2
        },
        "away": {
         "games": 7,
@@ -43196,21 +43196,21 @@
         },
         {
          "line": 1.5,
-         "home_pct": 100,
+         "home_pct": 92,
          "away_pct": 100,
-         "prob": 100
+         "prob": 96
         },
         {
          "line": 2.5,
-         "home_pct": 83,
+         "home_pct": 75,
          "away_pct": 86,
-         "prob": 85
+         "prob": 80
         },
         {
          "line": 3.5,
-         "home_pct": 50,
+         "home_pct": 42,
          "away_pct": 57,
-         "prob": 54
+         "prob": 49
         }
        ]
       }
@@ -43461,6 +43461,66 @@
    }
   }
  ],
- "yesterday_results": [],
+ "yesterday_results": [
+  {
+   "id": 19714567,
+   "competition": "Eredivisie",
+   "kickoff_maputo": "2026-12-04T21:00:00+02:00",
+   "home": "Telstar",
+   "away": "FC Groningen",
+   "full_time": {
+    "goals": {
+     "home": 1,
+     "away": 1,
+     "total": 2
+    },
+    "corners": {
+     "home": 3,
+     "away": 5,
+     "total": 8
+    },
+    "cards": {
+     "home": 2,
+     "away": 2,
+     "total": 4
+    },
+    "shots": {
+     "home": 3,
+     "away": 8,
+     "total": 11
+    },
+    "fouls": {
+     "home": 13,
+     "away": 21,
+     "total": 34
+    },
+    "offsides": {
+     "home": 3,
+     "away": 2,
+     "total": 5
+    }
+   },
+   "first_half": {
+    "goals": {
+     "home": 0,
+     "away": 1,
+     "total": 1
+    },
+    "corners": {
+     "home": 2,
+     "away": 1,
+     "total": 3
+    },
+    "cards": {
+     "home": 1,
+     "away": 1,
+     "total": 2
+    },
+    "shots": null,
+    "fouls": null,
+    "offsides": null
+   }
+  }
+ ],
  "errors": []
 }
