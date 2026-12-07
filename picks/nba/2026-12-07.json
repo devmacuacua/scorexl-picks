@@ -2,7 +2,7 @@
   "date": "2026-12-07",
   "sport": "NBA",
   "profile": "handicap_plus_todos_jogos",
-  "note": "Recolha fresca OK (generated_at 2026-12-07T19:03:20+00:00, 21h03 Maputo). 4 jogos, todos com odds 1xBet e Pinnacle. Palpites: 0 pinnacle_value, 4 todos_jogos (valor 0.967-0.972). Fora do perfil: 0. Sombra: 10 candidatos, melhor valor 0.978. Lesões (relatórios de 06/12 à tarde ET e atualização de 07/12, via Athlon/Heavy/SI): Giannis Antetokounmpo (Heat) e Stephen Curry (Warriors) questionáveis — decisões à hora do jogo; Kawhi Leonard (Raptors) fora; Norman Powell (Bulls) duvidoso. Relatório dos Nets não encontrado. Nota: os palpites de 2026-11-29 a 2026-12-06 não foram gerados/liquidados por estas tarefas (2026-11-29 continua por liquidar).",
+  "note": "Recolha fresca OK (generated_at 2026-12-07T19:47:56+00:00, 21h47 Maputo); odds iguais às da recolha das 21h03. 4 jogos, todos com odds 1xBet e Pinnacle. Palpites: 0 pinnacle_value, 4 todos_jogos (valor 0.967-0.972). Fora do perfil: 0. Sombra: 10 candidatos, melhor valor 0.978. Lesões: Giannis (Heat) questionável; Curry (Warriors) questionável mas esperado de volta com limite de minutos; Kawhi Leonard (Raptors) fora, Barrett e C. White questionáveis; Norman Powell (Bulls) duvidoso/não deve jogar. Relatório dos Nets não encontrado. Os palpites de 2026-11-29 foram liquidados nesta corrida (atraso); de 30/11 a 06/12 não houve palpites.",
   "picks": [
     {
       "match": "Indiana Pacers vs Miami Heat",
@@ -23,7 +23,7 @@
       "valor_pinnacle": 0.967,
       "confidence": "baixa",
       "stake_units": 0.25,
-      "reason": "Regra 'todos os jogos'. Melhor handicap + do jogo contra a Pinnacle: Pinnacle Miami Heat +1.5 1.89 / Indiana Pacers -1.5 1.98 → P_justa 0.512 (odd justa 1.95); 1xBet 1.89 → valor 0.967 (< 1, perda esperada ≈ 3.3%). Odds de 2026-12-07T19:03:20+00:00. Lesões: Heat — Giannis Antetokounmpo QUESTIONÁVEL (dedo do pé esq.), Pelle Larsson questionável; Pacers sem Furphy, Q. Jackson e Sheppard. AVISO: o palpite é no Heat; se Giannis for dado como fora, não apostar (ou confirmar que a linha mexeu e a odd ainda vale)."
+      "reason": "Regra 'todos os jogos'. Melhor handicap + do jogo contra a Pinnacle: Pinnacle Miami Heat +1.5 1.89 / Indiana Pacers -1.5 1.98 → P_justa 0.512 (odd justa 1.95); 1xBet 1.89 → valor 0.967 (< 1, perda esperada ≈ 3.3%). Odds de 2026-12-07T19:47:56+00:00. Lesões: Heat — Giannis Antetokounmpo QUESTIONÁVEL (dedo do pé esq.), Pelle Larsson questionável; Pacers sem Furphy, Q. Jackson e Sheppard. AVISO: o palpite é no Heat; se Giannis for dado como fora, não apostar (ou confirmar que a linha mexeu e a odd ainda vale). Atualização 07/12: Giannis continua questionável (sem novidades); linha da Pinnacle igual à das 21h03."
     },
     {
       "match": "Toronto Raptors vs Charlotte Hornets",
@@ -44,7 +44,7 @@
       "valor_pinnacle": 0.972,
       "confidence": "baixa",
       "stake_units": 0.25,
-      "reason": "Regra 'todos os jogos'. Melhor handicap + do jogo contra a Pinnacle: Pinnacle Charlotte Hornets +5.5 1.98 / Toronto Raptors -5.5 1.91 → P_justa 0.491 (odd justa 2.04); 1xBet 1.98 → valor 0.972 (< 1, perda esperada ≈ 2.8%). Odds de 2026-12-07T19:03:20+00:00. Lesões: Raptors sem Kawhi Leonard e Trayce Jackson-Davis, RJ Barrett questionável; Hornets sem Kon Knueppel, Coby White questionável."
+      "reason": "Regra 'todos os jogos'. Melhor handicap + do jogo contra a Pinnacle: Pinnacle Charlotte Hornets +5.5 1.98 / Toronto Raptors -5.5 1.91 → P_justa 0.491 (odd justa 2.04); 1xBet 1.98 → valor 0.972 (< 1, perda esperada ≈ 2.8%). Odds de 2026-12-07T19:47:56+00:00. Lesões: Raptors sem Kawhi Leonard e Trayce Jackson-Davis, RJ Barrett questionável; Hornets sem Kon Knueppel, Coby White questionável. Atualização 07/12: Raptors — Kawhi Leonard, Trayce Jackson-Davis e (Hornets) Kon Knueppel fora; RJ Barrett e Coby White questionáveis."
     },
     {
       "match": "Chicago Bulls vs Brooklyn Nets",
@@ -65,7 +65,7 @@
       "valor_pinnacle": 0.967,
       "confidence": "baixa",
       "stake_units": 0.25,
-      "reason": "Regra 'todos os jogos'. Melhor handicap + do jogo contra a Pinnacle: Pinnacle Brooklyn Nets +3.5 1.9 / Chicago Bulls -3.5 1.97 → P_justa 0.509 (odd justa 1.96); 1xBet 1.9 → valor 0.967 (< 1, perda esperada ≈ 3.3%). Odds de 2026-12-07T19:03:20+00:00. Lesões: Bulls sem Caleb Wilson, Norman Powell duvidoso; Nets sem informação no relatório consultado."
+      "reason": "Regra 'todos os jogos'. Melhor handicap + do jogo contra a Pinnacle: Pinnacle Brooklyn Nets +3.5 1.9 / Chicago Bulls -3.5 1.97 → P_justa 0.509 (odd justa 1.96); 1xBet 1.9 → valor 0.967 (< 1, perda esperada ≈ 3.3%). Odds de 2026-12-07T19:47:56+00:00. Lesões: Bulls sem Caleb Wilson, Norman Powell duvidoso; Nets sem informação no relatório consultado. Atualização 07/12: Norman Powell (Bulls) duvidoso, treinador disse que não joga; Caleb Wilson fora."
     },
     {
       "match": "New Orleans Pelicans vs Golden State Warriors",
@@ -86,7 +86,7 @@
       "valor_pinnacle": 0.972,
       "confidence": "baixa",
       "stake_units": 0.25,
-      "reason": "Regra 'todos os jogos'. Melhor handicap + do jogo contra a Pinnacle: Pinnacle New Orleans Pelicans +3.5 1.9 / Golden State Warriors -3.5 1.99 → P_justa 0.512 (odd justa 1.95); 1xBet 1.9 → valor 0.972 (< 1, perda esperada ≈ 2.8%). Odds de 2026-12-07T19:03:20+00:00. Lesões: Warriors sem Butler, Moody, Payton II e Porzingis, Stephen Curry questionável (falhou os últimos 9 jogos); Pelicans sem Mathurin e Matkovic (atualização de 07/12 12:30 ET)."
+      "reason": "Regra 'todos os jogos'. Melhor handicap + do jogo contra a Pinnacle: Pinnacle New Orleans Pelicans +3.5 1.9 / Golden State Warriors -3.5 1.99 → P_justa 0.512 (odd justa 1.95); 1xBet 1.9 → valor 0.972 (< 1, perda esperada ≈ 2.8%). Odds de 2026-12-07T19:47:56+00:00. Lesões: Warriors sem Butler, Moody, Payton II e Porzingis, Stephen Curry questionável (falhou os últimos 9 jogos); Pelicans sem Mathurin e Matkovic (atualização de 07/12 12:30 ET). Atualização 07/12: Curry questionável mas esperado de volta (Shams), com limite de minutos; Warriors sem Butler, Moody, Payton II e Porzingis; Mathurin (Pelicans) questionável."
     }
   ],
   "fora_perfil": [],

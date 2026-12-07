@@ -1,15 +1,15 @@
 {
   "sport": "NBA",
   "since": "2026-11-05",
-  "updated": "2026-11-29",
-  "bets": 28,
-  "wins": 18,
-  "losses": 10,
+  "updated": "2026-12-07",
+  "bets": 36,
+  "wins": 23,
+  "losses": 13,
   "pushes": 0,
-  "hit_rate": 0.643,
-  "staked_units": 12.25,
-  "profit_units": 0.846,
-  "roi": 0.069,
+  "hit_rate": 0.639,
+  "staked_units": 14.25,
+  "profit_units": 1.191,
+  "roi": 0.084,
   "by_confidence": {
     "alta": {
       "bets": 0,
@@ -22,9 +22,9 @@
       "profit_units": 0.4935
     },
     "baixa": {
-      "bets": 6,
-      "wins": 4,
-      "profit_units": 0.3525
+      "bets": 14,
+      "wins": 9,
+      "profit_units": 0.6975
     }
   },
   "last_10": [
@@ -32,12 +32,12 @@
     "loss",
     "loss",
     "loss",
-    "win",
     "loss",
     "win",
     "win",
     "win",
-    "loss"
+    "win",
+    "win"
   ],
   "days_processed": [
     "2026-11-05",
@@ -63,13 +63,14 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
   "by_market": {
     "handicap": {
-      "bets": 20,
-      "wins": 14,
-      "profit_units": 1.236
+      "bets": 28,
+      "wins": 19,
+      "profit_units": 1.581
     },
     "moneyline": {
       "bets": 0,
@@ -131,19 +132,19 @@
       "profit_units": -0.0275
     },
     "todos_jogos": {
-      "bets": 4,
-      "wins": 3,
-      "staked_units": 1.0,
-      "profit_units": 0.38
+      "bets": 12,
+      "wins": 8,
+      "staked_units": 3.0,
+      "profit_units": 0.725
     }
   },
   "since_reset_2026_11_25": {
     "from": "2026-11-26",
-    "bets": 4,
-    "wins": 3,
-    "staked_units": 1.0,
-    "profit_units": 0.38,
-    "roi": 0.38
+    "bets": 12,
+    "wins": 8,
+    "staked_units": 3.0,
+    "profit_units": 0.725,
+    "roi": 0.242
   },
   "fora_perfil": {
     "bets": 1,
@@ -155,11 +156,11 @@
   "since_todos_jogos_2026_11_29": {
     "from": "2026-11-28",
     "note": "inclui os 4 palpites de 28/11 (data americana) publicados com a regra nova a 29/11 00h50",
-    "bets": 4,
-    "wins": 3,
-    "staked_units": 1.0,
-    "profit_units": 0.38,
-    "roi": 0.38,
+    "bets": 12,
+    "wins": 8,
+    "staked_units": 3.0,
+    "profit_units": 0.725,
+    "roi": 0.242,
     "by_strategy": {
       "pinnacle_value": {
         "bets": 0,
@@ -169,11 +170,11 @@
         "roi": 0.0
       },
       "todos_jogos": {
-        "bets": 4,
-        "wins": 3,
-        "staked_units": 1.0,
-        "profit_units": 0.38,
-        "roi": 0.38
+        "bets": 12,
+        "wins": 8,
+        "staked_units": 3.0,
+        "profit_units": 0.725,
+        "roi": 0.242
       }
     }
   }
