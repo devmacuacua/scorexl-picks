@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-29",
+  "sport": "football",
+  "results": [
+    {
+      "match": "TSG Hoffenheim vs FC Augsburg",
+      "competition": "Bundesliga",
+      "market": "goals_ft_under",
+      "selection": "Menos de 3.5 golos no jogo",
+      "line": 3.5,
+      "stake_units": 0.5,
+      "odds_ref": 2.12,
+      "confidence": "media",
+      "ruleset": "v2",
+      "status": "loss",
+      "profit_units": -0.5,
+      "odds_source": "real",
+      "odds_used": 2.12,
+      "final_stat": 4,
+      "final_score": "0-4",
+      "halftime_score": "0-4"
+    },
+    {
+      "match": "Valencia vs Osasuna",
+      "competition": "La Liga",
+      "market": "goals_ft_over",
+      "selection": "Mais de 2.5 golos no jogo",
+      "line": 2.5,
+      "stake_units": 0.5,
+      "odds_ref": 2.34,
+      "confidence": "media",
+      "ruleset": "v2",
+      "status": "loss",
+      "profit_units": -0.5,
+      "odds_source": "real",
+      "odds_used": 2.34,
+      "final_stat": 2,
+      "final_score": "1-1",
+      "halftime_score": "0-0"
+    },
+    {
+      "match": "Everton vs Liverpool",
+      "competition": "Premier League",
+      "market": "goals_ft_under",
+      "selection": "Menos de 2.5 golos no jogo",
+      "line": 2.5,
+      "stake_units": 0.5,
+      "odds_ref": 2.46,
+      "confidence": "media",
+      "ruleset": "v2",
+      "status": "win",
+      "profit_units": 0.73,
+      "odds_source": "real",
+      "odds_used": 2.46,
+      "final_stat": 2,
+      "final_score": "1-1",
+      "halftime_score": "1-1"
+    }
+  ],
+  "day": {
+    "bets": 3,
+    "wins": 1,
+    "losses": 2,
+    "pushes": 0,
+    "pending": 0,
+    "profit_units": -0.27
+  }
+}

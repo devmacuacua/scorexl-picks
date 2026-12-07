@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-07",
+  "sport": "football",
+  "note": "Sem dados de hoje: não existe data/football/2026-12-07.json. O workflow scorexl.yml não corre com sucesso desde 04/12 (22h03 UTC): as execuções de 05/12 e 06/12 falharam ('ScoreXL falhou: Connection timed out' ao pedir feed.scorexl.com) e a de hoje às 08h23 não aparece. Disparei-o à mão às 19h04 UTC (21h04 Maputo); passados ~6 min continuava preso em 'Recolher dados', sem ficheiro. Sem odd real da 1xBet não há palpite (regra v2): picks []. Liquidação: picks/football/2026-11-29.json não tinha sido liquidado; liquidado hoje com data/football/2026-11-30.json (1 vitória, 2 derrotas, −0.27 u). Ficheiro novo.",
+  "picks": [],
+  "avoid": []
+}

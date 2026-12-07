@@ -22,19 +22,20 @@
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
-    "2026-11-26"
+    "2026-11-26",
+    "2026-11-29"
   ],
   "totals": {
-    "bets": 21,
-    "wins": 8,
-    "losses": 13,
+    "bets": 24,
+    "wins": 9,
+    "losses": 15,
     "pushes": 0,
     "pending": 1
   },
-  "hit_rate": 0.381,
-  "staked_units": 11.5,
-  "profit_units": -4.115,
-  "roi": -0.358,
+  "hit_rate": 0.375,
+  "staked_units": 13.0,
+  "profit_units": -4.385,
+  "roi": -0.337,
   "by_ruleset": {
     "v1": {
       "bets": 17,
@@ -48,15 +49,15 @@
       "roi": -0.322
     },
     "v2": {
-      "bets": 4,
-      "wins": 1,
-      "losses": 3,
+      "bets": 7,
+      "wins": 2,
+      "losses": 5,
       "pushes": 0,
       "pending": 0,
-      "staked_units": 2.0,
-      "profit_units": -1.06,
-      "hit_rate": 0.25,
-      "roi": -0.53
+      "staked_units": 3.5,
+      "profit_units": -1.33,
+      "hit_rate": 0.286,
+      "roi": -0.38
     }
   },
   "by_confidence": {
@@ -72,15 +73,15 @@
       "roi": -0.145
     },
     "media": {
-      "bets": 19,
-      "wins": 7,
-      "losses": 12,
+      "bets": 22,
+      "wins": 8,
+      "losses": 14,
       "pushes": 0,
       "pending": 1,
-      "staked_units": 9.5,
-      "profit_units": -3.825,
-      "hit_rate": 0.368,
-      "roi": -0.403
+      "staked_units": 11.0,
+      "profit_units": -4.095,
+      "hit_rate": 0.364,
+      "roi": -0.372
     }
   },
   "by_market": {
@@ -129,26 +130,26 @@
       "roi": 0.058
     },
     "goals_ft_over": {
-      "bets": 2,
+      "bets": 3,
       "wins": 1,
-      "losses": 1,
+      "losses": 2,
       "pushes": 0,
       "pending": 0,
-      "staked_units": 1.0,
-      "profit_units": -0.06,
-      "hit_rate": 0.5,
-      "roi": -0.06
+      "staked_units": 1.5,
+      "profit_units": -0.56,
+      "hit_rate": 0.333,
+      "roi": -0.373
     },
     "goals_ft_under": {
-      "bets": 1,
-      "wins": 0,
-      "losses": 1,
+      "bets": 3,
+      "wins": 1,
+      "losses": 2,
       "pushes": 0,
       "pending": 0,
-      "staked_units": 0.5,
-      "profit_units": -0.5,
-      "hit_rate": 0.0,
-      "roi": -1.0
+      "staked_units": 1.5,
+      "profit_units": -0.27,
+      "hit_rate": 0.333,
+      "roi": -0.18
     },
     "goals_over": {
       "bets": 1,
@@ -208,15 +209,15 @@
       "roi": -0.415
     },
     "real": {
-      "bets": 8,
-      "wins": 3,
-      "losses": 5,
+      "bets": 11,
+      "wins": 4,
+      "losses": 7,
       "pushes": 0,
       "pending": 1,
-      "staked_units": 5.0,
-      "profit_units": -1.415,
-      "hit_rate": 0.375,
-      "roi": -0.283
+      "staked_units": 6.5,
+      "profit_units": -1.685,
+      "hit_rate": 0.364,
+      "roi": -0.259
     }
   },
   "pending": [
@@ -228,27 +229,6 @@
     }
   ],
   "last_10": [
-    {
-      "date": "2026-11-22",
-      "match": "Juventus vs Venezia",
-      "market": "corners_over",
-      "status": "loss",
-      "profit_units": -1
-    },
-    {
-      "date": "2026-11-22",
-      "match": "Barcelona vs Villarreal",
-      "market": "cards_over",
-      "status": "win",
-      "profit_units": 0.18
-    },
-    {
-      "date": "2026-11-22",
-      "match": "Racing Santander vs Real Sociedad",
-      "market": "cards_over",
-      "status": "win",
-      "profit_units": 0.195
-    },
     {
       "date": "2026-11-22",
       "match": "Liverpool vs Manchester United",
@@ -297,6 +277,27 @@
       "market": "goals_ft_over",
       "status": "loss",
       "profit_units": -0.5
+    },
+    {
+      "date": "2026-11-29",
+      "match": "TSG Hoffenheim vs FC Augsburg",
+      "market": "goals_ft_under",
+      "status": "loss",
+      "profit_units": -0.5
+    },
+    {
+      "date": "2026-11-29",
+      "match": "Valencia vs Osasuna",
+      "market": "goals_ft_over",
+      "status": "loss",
+      "profit_units": -0.5
+    },
+    {
+      "date": "2026-11-29",
+      "match": "Everton vs Liverpool",
+      "market": "goals_ft_under",
+      "status": "win",
+      "profit_units": 0.73
     }
   ],
   "nota": "v1 = regras até 25/11/2026 (Over 1.ª parte com Poisson, sobreconfiante); v2 = reset de 25/11 (algos/football.md). O ROI justo é o de by_odds_source.real (min_odds subestima o lucro das vitórias)."
