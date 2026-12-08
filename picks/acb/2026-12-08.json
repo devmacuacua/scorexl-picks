@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-08",
+ "sport": "Liga ACB (Espanha)",
+ "league_key": "acb",
+ "note": "Dados frescos (generated_at 2026-12-08T13:33:24+00:00, api-sports, 0 erros). Sem palpites: nenhum jogo passou os filtros (Coruña-Real Madrid sem linha com valor; Valencia 64% < fav_min 65%). Barcelona-Lleida e Baskonia-Obradoiro já com estado FT nos dados. Nada a liquidar (primeiro dia da liga). Sem palpites, revisão de lesões não aplicável.",
+ "picks": [],
+ "avoid": [
+  {
+   "match": "Barcelona vs Forca Lleida",
+   "reason": "estado FT"
+  },
+  {
+   "match": "Baskonia vs Obradoiro CAB",
+   "reason": "estado FT"
+  },
+  {
+   "match": "Leyma Coruna vs Real Madrid",
+   "reason": "sem linha 1.80-2.00 com P×odd ≥ 1.03 (mercado Real Madrid 11.5, combinado 11.7)"
+  },
+  {
+   "match": "Joventut Badalona vs Valencia",
+   "reason": "favorito Valencia 64% < 65%"
+  }
+ ]
+}
