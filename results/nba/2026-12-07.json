@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-07",
+  "sport": "NBA",
+  "results": [
+    {
+      "match": "Indiana Pacers vs Miami Heat",
+      "market": "handicap",
+      "strategy": "todos_jogos",
+      "selection": "Miami Heat +1.5",
+      "final_score": "Indiana Pacers 138-110 Miami Heat",
+      "margin": -28,
+      "total_points": 248,
+      "status": "loss",
+      "stake_units": 0.25,
+      "odds_ref": 1.89,
+      "valor_pinnacle": 0.967,
+      "profit_units": -0.25
+    },
+    {
+      "match": "Toronto Raptors vs Charlotte Hornets",
+      "market": "handicap",
+      "strategy": "todos_jogos",
+      "selection": "Charlotte Hornets +5.5",
+      "final_score": "Toronto Raptors 117-111 Charlotte Hornets",
+      "margin": -6,
+      "total_points": 228,
+      "status": "loss",
+      "stake_units": 0.25,
+      "odds_ref": 1.98,
+      "valor_pinnacle": 0.972,
+      "profit_units": -0.25
+    },
+    {
+      "match": "Chicago Bulls vs Brooklyn Nets",
+      "market": "handicap",
+      "strategy": "todos_jogos",
+      "selection": "Brooklyn Nets +3.5",
+      "final_score": "Chicago Bulls 91-118 Brooklyn Nets",
+      "margin": 27,
+      "total_points": 209,
+      "status": "win",
+      "stake_units": 0.25,
+      "odds_ref": 1.9,
+      "valor_pinnacle": 0.967,
+      "profit_units": 0.225
+    },
+    {
+      "match": "New Orleans Pelicans vs Golden State Warriors",
+      "market": "handicap",
+      "strategy": "todos_jogos",
+      "selection": "New Orleans Pelicans +3.5",
+      "final_score": "New Orleans Pelicans 119-120 Golden State Warriors",
+      "margin": -1,
+      "total_points": 239,
+      "status": "win",
+      "stake_units": 0.25,
+      "odds_ref": 1.9,
+      "valor_pinnacle": 0.972,
+      "profit_units": 0.225
+    }
+  ],
+  "day": {
+    "bets": 4,
+    "wins": 2,
+    "losses": 2,
+    "pushes": 0,
+    "profit_units": -0.05
+  },
+  "fora_perfil": {
+    "results": [],
+    "day": {
+      "bets": 0,
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "profit_units": 0
+    }
+  }
+}

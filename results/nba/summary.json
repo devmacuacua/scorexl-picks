@@ -1,15 +1,15 @@
 {
   "sport": "NBA",
   "since": "2026-11-05",
-  "updated": "2026-12-07",
-  "bets": 36,
-  "wins": 23,
-  "losses": 13,
+  "updated": "2026-12-08",
+  "bets": 40,
+  "wins": 25,
+  "losses": 15,
   "pushes": 0,
-  "hit_rate": 0.639,
-  "staked_units": 14.25,
-  "profit_units": 1.191,
-  "roi": 0.084,
+  "hit_rate": 0.625,
+  "staked_units": 15.25,
+  "profit_units": 1.141,
+  "roi": 0.075,
   "by_confidence": {
     "alta": {
       "bets": 0,
@@ -22,20 +22,20 @@
       "profit_units": 0.4935
     },
     "baixa": {
-      "bets": 14,
-      "wins": 9,
-      "profit_units": 0.6975
+      "bets": 18,
+      "wins": 11,
+      "profit_units": 0.6475
     }
   },
   "last_10": [
-    "win",
-    "loss",
-    "loss",
-    "loss",
     "loss",
     "win",
     "win",
     "win",
+    "win",
+    "win",
+    "loss",
+    "loss",
     "win",
     "win"
   ],
@@ -64,13 +64,14 @@
     "2026-11-26",
     "2026-11-27",
     "2026-11-28",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-12-07"
   ],
   "by_market": {
     "handicap": {
-      "bets": 28,
-      "wins": 19,
-      "profit_units": 1.581
+      "bets": 32,
+      "wins": 21,
+      "profit_units": 1.531
     },
     "moneyline": {
       "bets": 0,
@@ -132,19 +133,19 @@
       "profit_units": -0.0275
     },
     "todos_jogos": {
-      "bets": 12,
-      "wins": 8,
-      "staked_units": 3.0,
-      "profit_units": 0.725
+      "bets": 16,
+      "wins": 10,
+      "staked_units": 4.0,
+      "profit_units": 0.675
     }
   },
   "since_reset_2026_11_25": {
     "from": "2026-11-26",
-    "bets": 12,
-    "wins": 8,
-    "staked_units": 3.0,
-    "profit_units": 0.725,
-    "roi": 0.242
+    "bets": 16,
+    "wins": 10,
+    "staked_units": 4.0,
+    "profit_units": 0.675,
+    "roi": 0.169
   },
   "fora_perfil": {
     "bets": 1,
@@ -156,11 +157,11 @@
   "since_todos_jogos_2026_11_29": {
     "from": "2026-11-28",
     "note": "inclui os 4 palpites de 28/11 (data americana) publicados com a regra nova a 29/11 00h50",
-    "bets": 12,
-    "wins": 8,
-    "staked_units": 3.0,
-    "profit_units": 0.725,
-    "roi": 0.242,
+    "bets": 16,
+    "wins": 10,
+    "staked_units": 4.0,
+    "profit_units": 0.675,
+    "roi": 0.169,
     "by_strategy": {
       "pinnacle_value": {
         "bets": 0,
@@ -170,12 +171,20 @@
         "roi": 0.0
       },
       "todos_jogos": {
-        "bets": 12,
-        "wins": 8,
-        "staked_units": 3.0,
-        "profit_units": 0.725,
-        "roi": 0.242
+        "bets": 16,
+        "wins": 10,
+        "staked_units": 4.0,
+        "profit_units": 0.675,
+        "roi": 0.169
       }
     }
+  },
+  "desempate_2026_12_08": {
+    "trocas": 0,
+    "wins_escolhida": 0,
+    "wins_max_valor": 0,
+    "profit_escolhida": 0,
+    "profit_max_valor": 0,
+    "note": "stake 0.25 em cada linha, odds 1xBet de cada linha"
   }
 }
