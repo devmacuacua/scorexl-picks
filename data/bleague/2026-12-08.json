@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-08",
+ "sport": "B.League (Japão)",
+ "league_key": "bleague",
+ "league_id": 56,
+ "note": "date = data de Maputo; tipoff_maputo em hora de Maputo; odds incluem 1.ª parte quando há",
+ "games": [],
+ "yesterday_results": [
+  {
+   "id": 504823,
+   "date": "2026-12-07",
+   "home": "Yokohama",
+   "away": "Kyoto",
+   "status": "FT",
+   "score_home": 76,
+   "score_away": 93
+  },
+  {
+   "id": 504824,
+   "date": "2026-12-07",
+   "home": "Shinshu",
+   "away": "Chiba",
+   "status": "FT",
+   "score_home": 84,
+   "score_away": 86
+  },
+  {
+   "id": 504825,
+   "date": "2026-12-07",
+   "home": "Hiroshima D.",
+   "away": "Akita",
+   "status": "FT",
+   "score_home": 101,
+   "score_away": 85
+  },
+  {
+   "id": 504826,
+   "date": "2026-12-07",
+   "home": "Kobe",
+   "away": "Ibaraki Robots",
+   "status": "FT",
+   "score_home": 76,
+   "score_away": 105
+  },
+  {
+   "id": 504827,
+   "date": "2026-12-07",
+   "home": "Alvark",
+   "away": "Altiri Chiba",
+   "status": "FT",
+   "score_home": 90,
+   "score_away": 60
+  }
+ ],
+ "standings": [],
+ "season": "2026-2027",
+ "recent_results": [
+  {
+   "id": 504823,
+   "date": "2026-12-07",
+   "home": "Yokohama",
+   "away": "Kyoto",
+   "status": "FT",
+   "score_home": 76,
+   "score_away": 93
+  },
+  {
+   "id": 504824,
+   "date": "2026-12-07",
+   "home": "Shinshu",
+   "away": "Chiba",
+   "status": "FT",
+   "score_home": 84,
+   "score_away": 86
+  },
+  {
+   "id": 504825,
+   "date": "2026-12-07",
+   "home": "Hiroshima D.",
+   "away": "Akita",
+   "status": "FT",
+   "score_home": 101,
+   "score_away": 85
+  },
+  {
+   "id": 504826,
+   "date": "2026-12-07",
+   "home": "Kobe",
+   "away": "Ibaraki Robots",
+   "status": "FT",
+   "score_home": 76,
+   "score_away": 105
+  },
+  {
+   "id": 504827,
+   "date": "2026-12-07",
+   "home": "Alvark",
+   "away": "Altiri Chiba",
+   "status": "FT",
+   "score_home": 90,
+   "score_away": 60
+  },
+  {
+   "id": 504818,
+   "date": "2026-12-06",
+   "home": "Saga",
+   "away": "Shimane",
+   "status": "FT",
+   "score_home": 88,
+   "score_away": 78
+  },
+  {
+   "id": 504817,
+   "date": "2026-12-06",
+   "home": "Osaka",
+   "away": "Diamond Dolphins",
+   "status": "FT",
+   "score_home": 71,
+   "score_away": 83
+  },
+  {
+   "id": 504819,
+   "date": "2026-12-06",
+   "home": "Toyama",
+   "away": "Brave Thunders",
+   "status": "FT",
+   "score_home": 81,
+   "score_away": 74
+  },
+  {
+   "id": 504820,
+   "date": "2026-12-06",
+   "home": "Nagasaki",
+   "away": "Levanga Hokkaido",
+   "status": "FT",
+   "score_home": 91,
+   "score_away": 89
+  },
+  {
+   "id": 504821,
+   "date": "2026-12-06",
+   "home": "Utsunomiya Brex",
+   "away": "NeoPhoenix",
+   "status": "FT",
+   "score_home": 73,
+   "score_away": 80
+  },
+  {
+   "id": 504822,
+   "date": "2026-12-06",
+   "home": "Tokyo Sunrockers",
+   "away": "SeaHorses Mikawa",
+   "status": "FT",
+   "score_home": 94,
+   "score_away": 83
+  },
+  {
+   "id": 504813,
+   "date": "2026-12-05",
+   "home": "Kobe",
+   "away": "Altiri Chiba",
+   "status": "FT",
+   "score_home": 77,
+   "score_away": 74
+  },
+  {
+   "id": 504815,
+   "date": "2026-12-05",
+   "home": "Kyoto",
+   "away": "Hiroshima D.",
+   "status": "FT",
+   "score_home": 92,
+   "score_away": 88
+  },
+  {
+   "id": 504814,
+   "date": "2026-12-05",
+   "home": "Chiba",
+   "away": "Ibaraki Robots",
+   "status": "FT",
+   "score_home": 113,
+   "score_away": 109
+  },
+  {
+   "id": 504816,
+   "date": "2026-12-05",
+   "home": "Gunma",
+   "away": "Shinshu",
+   "status": "FT",
+   "score_home": 95,
+   "score_away": 89
+  }
+ ],
+ "generated_at": "2026-12-08T03:53:44+00:00",
+ "source": "api-sports.io",
+ "api_calls": 5,
+ "errors": []
+}
