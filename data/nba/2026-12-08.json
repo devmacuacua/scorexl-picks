@@ -211,10 +211,10 @@
    "team": "Golden State Warriors",
    "group": "Western Conference",
    "position": 9,
-   "won": 11,
+   "won": 12,
    "lost": 10,
-   "points_for": 2329,
-   "points_against": 2348,
+   "points_for": 2449,
+   "points_against": 2467,
    "form": null
   },
   {
@@ -242,9 +242,9 @@
    "group": "Western Conference",
    "position": 12,
    "won": 7,
-   "lost": 16,
-   "points_for": 2626,
-   "points_against": 2778,
+   "lost": 17,
+   "points_for": 2745,
+   "points_against": 2898,
    "form": null
   },
   {
@@ -288,19 +288,9 @@
    "form": null
   },
   {
-   "team": "Miami Heat",
-   "group": "Eastern Conference",
-   "position": 2,
-   "won": 14,
-   "lost": 7,
-   "points_for": 2497,
-   "points_against": 2467,
-   "form": null
-  },
-  {
    "team": "Boston Celtics",
    "group": "Eastern Conference",
-   "position": 3,
+   "position": 2,
    "won": 15,
    "lost": 8,
    "points_for": 2560,
@@ -310,7 +300,7 @@
   {
    "team": "Detroit Pistons",
    "group": "Eastern Conference",
-   "position": 4,
+   "position": 3,
    "won": 14,
    "lost": 8,
    "points_for": 2444,
@@ -320,11 +310,21 @@
   {
    "team": "Atlanta Hawks",
    "group": "Eastern Conference",
-   "position": 5,
+   "position": 4,
    "won": 14,
    "lost": 8,
    "points_for": 2529,
    "points_against": 2455,
+   "form": null
+  },
+  {
+   "team": "Miami Heat",
+   "group": "Eastern Conference",
+   "position": 5,
+   "won": 14,
+   "lost": 8,
+   "points_for": 2607,
+   "points_against": 2605,
    "form": null
   },
   {
@@ -361,30 +361,30 @@
    "team": "Toronto Raptors",
    "group": "Eastern Conference",
    "position": 9,
-   "won": 8,
+   "won": 9,
    "lost": 13,
-   "points_for": 2361,
-   "points_against": 2342,
-   "form": null
-  },
-  {
-   "team": "Chicago Bulls",
-   "group": "Eastern Conference",
-   "position": 10,
-   "won": 8,
-   "lost": 13,
-   "points_for": 2430,
-   "points_against": 2546,
+   "points_for": 2478,
+   "points_against": 2453,
    "form": null
   },
   {
    "team": "Indiana Pacers",
    "group": "Eastern Conference",
+   "position": 10,
+   "won": 9,
+   "lost": 14,
+   "points_for": 2606,
+   "points_against": 2638,
+   "form": null
+  },
+  {
+   "team": "Chicago Bulls",
+   "group": "Eastern Conference",
    "position": 11,
    "won": 8,
    "lost": 14,
-   "points_for": 2468,
-   "points_against": 2528,
+   "points_for": 2521,
+   "points_against": 2664,
    "form": null
   },
   {
@@ -401,10 +401,10 @@
    "team": "Brooklyn Nets",
    "group": "Eastern Conference",
    "position": 13,
-   "won": 6,
+   "won": 7,
    "lost": 15,
-   "points_for": 2321,
-   "points_against": 2481,
+   "points_for": 2439,
+   "points_against": 2572,
    "form": null
   },
   {
@@ -412,9 +412,9 @@
    "group": "Eastern Conference",
    "position": 14,
    "won": 5,
-   "lost": 15,
-   "points_for": 2045,
-   "points_against": 2207,
+   "lost": 16,
+   "points_for": 2156,
+   "points_against": 2324,
    "form": null
   },
   {
@@ -461,20 +461,20 @@
    "team": "Toronto Raptors",
    "group": "Atlantic Division",
    "position": 4,
-   "won": 8,
+   "won": 9,
    "lost": 13,
-   "points_for": 2361,
-   "points_against": 2342,
+   "points_for": 2478,
+   "points_against": 2453,
    "form": null
   },
   {
    "team": "Brooklyn Nets",
    "group": "Atlantic Division",
    "position": 5,
-   "won": 6,
+   "won": 7,
    "lost": 15,
-   "points_for": 2321,
-   "points_against": 2481,
+   "points_for": 2439,
+   "points_against": 2572,
    "form": null
   },
   {
@@ -482,9 +482,9 @@
    "group": "Southeast Division",
    "position": 1,
    "won": 14,
-   "lost": 7,
-   "points_for": 2497,
-   "points_against": 2467,
+   "lost": 8,
+   "points_for": 2607,
+   "points_against": 2605,
    "form": null
   },
   {
@@ -522,9 +522,9 @@
    "group": "Southeast Division",
    "position": 5,
    "won": 5,
-   "lost": 15,
-   "points_for": 2045,
-   "points_against": 2207,
+   "lost": 16,
+   "points_for": 2156,
+   "points_against": 2324,
    "form": null
   },
   {
@@ -548,23 +548,23 @@
    "form": null
   },
   {
-   "team": "Chicago Bulls",
+   "team": "Indiana Pacers",
    "group": "Central Division",
    "position": 3,
-   "won": 8,
-   "lost": 13,
-   "points_for": 2430,
-   "points_against": 2546,
+   "won": 9,
+   "lost": 14,
+   "points_for": 2606,
+   "points_against": 2638,
    "form": null
   },
   {
-   "team": "Indiana Pacers",
+   "team": "Chicago Bulls",
    "group": "Central Division",
    "position": 4,
    "won": 8,
    "lost": 14,
-   "points_for": 2468,
-   "points_against": 2528,
+   "points_for": 2521,
+   "points_against": 2664,
    "form": null
   },
   {
@@ -641,10 +641,10 @@
    "team": "Golden State Warriors",
    "group": "Pacific Division",
    "position": 2,
-   "won": 11,
+   "won": 12,
    "lost": 10,
-   "points_for": 2329,
-   "points_against": 2348,
+   "points_for": 2449,
+   "points_against": 2467,
    "form": null
   },
   {
@@ -722,9 +722,9 @@
    "group": "Southwest Division",
    "position": 5,
    "won": 7,
-   "lost": 16,
-   "points_for": 2626,
-   "points_against": 2778,
+   "lost": 17,
+   "points_for": 2745,
+   "points_against": 2898,
    "form": null
   },
   {
@@ -1060,12 +1060,12 @@
    }
   },
   "Brooklyn Nets": {
-   "games": 21,
+   "games": 22,
    "season": {
-    "q1_for": 28.43,
-    "q1_against": 28.81,
-    "q2_for": 29.1,
-    "q2_against": 31.62
+    "q1_for": 28.18,
+    "q1_against": 28.73,
+    "q2_for": 28.91,
+    "q2_against": 31.41
    },
    "last_10": {
     "q1_for": 29.5,
@@ -1075,12 +1075,12 @@
    }
   },
   "Charlotte Hornets": {
-   "games": 20,
+   "games": 21,
    "season": {
-    "q1_for": 25.95,
-    "q1_against": 26.85,
-    "q2_for": 28.0,
-    "q2_against": 29.25
+    "q1_for": 26.0,
+    "q1_against": 26.67,
+    "q2_for": 27.95,
+    "q2_against": 29.05
    },
    "last_10": {
     "q1_for": 26.7,
@@ -1090,12 +1090,12 @@
    }
   },
   "Chicago Bulls": {
-   "games": 21,
+   "games": 22,
    "season": {
-    "q1_for": 27.9,
-    "q1_against": 29.86,
-    "q2_for": 31.1,
-    "q2_against": 30.43
+    "q1_for": 27.68,
+    "q1_against": 30.45,
+    "q2_for": 30.64,
+    "q2_against": 30.23
    },
    "last_10": {
     "q1_for": 28.3,
@@ -1165,12 +1165,12 @@
    }
   },
   "Golden State Warriors": {
-   "games": 21,
+   "games": 22,
    "season": {
-    "q1_for": 25.1,
-    "q1_against": 28.71,
-    "q2_for": 28.48,
-    "q2_against": 25.76
+    "q1_for": 25.45,
+    "q1_against": 28.95,
+    "q2_for": 28.05,
+    "q2_against": 26.05
    },
    "last_10": {
     "q1_for": 23.5,
@@ -1195,18 +1195,18 @@
    }
   },
   "Indiana Pacers": {
-   "games": 22,
+   "games": 23,
    "season": {
-    "q1_for": 28.05,
-    "q1_against": 29.36,
-    "q2_for": 27.45,
-    "q2_against": 29.0
+    "q1_for": 28.48,
+    "q1_against": 29.57,
+    "q2_for": 27.04,
+    "q2_against": 29.13
    },
    "last_10": {
     "q1_for": 28.8,
-    "q1_against": 29.8,
+    "q1_against": 30.1,
     "q2_for": 28.1,
-    "q2_against": 29.1
+    "q2_against": 28.8
    }
   },
   "Los Angeles Clippers": {
@@ -1255,12 +1255,12 @@
    }
   },
   "Miami Heat": {
-   "games": 21,
+   "games": 22,
    "season": {
-    "q1_for": 31.71,
-    "q1_against": 28.1,
-    "q2_for": 29.19,
-    "q2_against": 30.62
+    "q1_for": 31.73,
+    "q1_against": 28.36,
+    "q2_for": 29.09,
+    "q2_against": 30.82
    },
    "last_10": {
     "q1_for": 32.8,
@@ -1300,12 +1300,12 @@
    }
   },
   "New Orleans Pelicans": {
-   "games": 23,
+   "games": 24,
    "season": {
-    "q1_for": 28.61,
-    "q1_against": 28.3,
-    "q2_for": 27.61,
-    "q2_against": 29.39
+    "q1_for": 28.71,
+    "q1_against": 28.71,
+    "q2_for": 27.92,
+    "q2_against": 28.92
    },
    "last_10": {
     "q1_for": 30.3,
@@ -1332,15 +1332,15 @@
   "Oklahoma City Thunder": {
    "games": 23,
    "season": {
-    "q1_for": 28.57,
+    "q1_for": 28.7,
     "q1_against": 28.61,
-    "q2_for": 27.17,
+    "q2_for": 27.04,
     "q2_against": 26.09
    },
    "last_10": {
-    "q1_for": 27.8,
+    "q1_for": 28.1,
     "q1_against": 30.4,
-    "q2_for": 27.5,
+    "q2_for": 27.2,
     "q2_against": 28.7
    }
   },
@@ -1435,12 +1435,12 @@
    }
   },
   "Toronto Raptors": {
-   "games": 21,
+   "games": 22,
    "season": {
-    "q1_for": 27.67,
-    "q1_against": 27.71,
-    "q2_for": 27.62,
-    "q2_against": 27.9
+    "q1_for": 28.36,
+    "q1_against": 27.5,
+    "q2_for": 27.55,
+    "q2_against": 27.59
    },
    "last_10": {
     "q1_for": 26.6,
@@ -1480,7 +1480,7 @@
    }
   }
  },
- "generated_at": "2026-12-08T05:01:20+00:00",
+ "generated_at": "2026-12-08T19:47:54+00:00",
  "source": "api-sports.io",
  "api_calls": 4,
  "errors": []
