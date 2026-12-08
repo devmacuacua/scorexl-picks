@@ -107,11 +107,7 @@ A GitHub Action `.github/workflows/apisports.yml` recolhe dados da api-sports.io
 - `data/football/AAAA-MM-DD.json` (até 25/11/2026; desde então vem do ScoreXL, ver acima): jogos do dia (hora de Maputo) nas 5 grandes ligas, Champions, Liga Europa e Conferência, com classificação, previsão, odds (1xBet quando disponível), lesões, médias dos últimos 5 jogos de cada equipa (cantos, remates enquadrados, golos, a favor e contra) e resultados com estatísticas de D-1.
 - `data/nba/AAAA-MM-DD.json`: jogos da data americana D (madrugada de D+1 em Maputo), odds (1xBet em `odds`; Pinnacle/Betfair como referência justa em `odds_sharp`), back-to-back, classificação, médias por quarto (`team_quarters`) e resultados de D-1.
 
-Horários: de 2 em 2 horas, aos 17 minutos (00h17, 02h17, …, 22h17 de Maputo), só NBA (o futebol saiu em 27/11/2026, quando a subscrição API-Football terminou; passa para a Sportmonks). Os horários do GitHub podem atrasar; também corre à mão em Actions → "Dados api-sports" → Run workflow.
-
-### Futebol: Sportmonks (desde 28/11/2026)
-
-O futebol passa da API-Football para a Sportmonks: `scripts/fetch_sportmonks.py` grava `data/football/AAAA-MM-DD.json` no mesmo formato (o `football_model.py` não muda). Workflow `sportmonks.yml` (Actions → "Dados Sportmonks (futebol)"), por agora só à mão. Requer o secret `SPORTMONKS_TOKEN`. Na 1.ª recolha correr com debug=true e confirmar ids das ligas, nomes dos mercados (`markets_seen`) e se a 1xBet vem nas odds (`bookmakers_available`); sem 1xBet não há palpites (regra v2).
+Horários: de 2 em 2 horas, aos 17 minutos (00h17, 02h17, …, 22h17 de Maputo), só NBA (o futebol saiu em 27/11/2026, quando a subscrição API-Football terminou; vem do ScoreXL). Os horários do GitHub podem atrasar; também corre à mão em Actions → "Dados api-sports" → Run workflow.
 
 Requer o secret `APISPORTS_KEY` (Settings → Secrets and variables → Actions). As tarefas de análise usam estes ficheiros como fonte principal.
 
