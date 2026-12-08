@@ -297,6 +297,37 @@ def basket_league(key, d):
     return out
 
 
+def basket_history(key, d, max_odds_calls=220):
+    """Histórico para estudo/backtest: resultados de todas as épocas disponíveis (até 4) e odds de
+    TODAS as casas (Home/Away, Asian Handicap, Over/Under) dos jogos terminados da época atual."""
+    lid, lname = BASKET_LEAGUES[key]
+    out = {"league_key": key, "league_id": lid, "sport": lname, "seasons": {}, "odds": {}}
+    seasons = []
+    for lg in get(BASKET, "leagues", id=lid):
+        for se in lg.get("seasons", []):
+            if (se.get("start") or "") <= d.isoformat():
+                seasons.append((se.get("start") or "", se["season"]))
+    seasons = [s for _, s in sorted(seasons)][-4:]
+    for season in seasons:
+        rows = []
+        for g in get(BASKET, "games", league=lid, season=season, timezone="Africa/Maputo"):
+            rows.append({"id": g["id"], "date": (g.get("date") or "")[:16], "stage": g.get("stage"),
+                         "week": g.get("week"), "status": g["status"]["short"],
+                         "home": g["teams"]["home"]["name"], "away": g["teams"]["away"]["name"],
+                         "score_home": g["scores"]["home"]["total"], "score_away": g["scores"]["away"]["total"],
+                         "venue": (g.get("venue") if isinstance(g.get("venue"), str) else None)})
+        out["seasons"][str(season)] = rows
+    if seasons:
+        cur = out["seasons"][str(seasons[-1])]
+        done = [g for g in cur if g["status"] in ("FT", "AOT")]
+        done.sort(key=lambda g: g["date"], reverse=True)
+        for g in done[:max_odds_calls]:
+            resp = get(BASKET, "odds", game=g["id"])
+            books = resp[0].get("bookmakers", []) if resp else []
+            out["odds"][str(g["id"])] = [slim_bets(b, ["Home/Away", "Asian Handicap", "Over/Under"]) for b in books]
+    return out
+
+
 def leagues_index(_d):
     wanted = ("euro", "nbl", "b league", "b.league", "b1", "cba", "acb", "super lig", "a1", "basket league",
               "aba", "adriatic", "liga endesa")
@@ -484,7 +515,11 @@ def main():
             jobs.append((key, d, lambda day, k=key: basket_league(k, day)))
     if "leagues-index" in only:
         jobs.append(("meta", d, leagues_index))
-    unknown = set(only) - {"football", "nba", "leagues-index"} - set(BASKET_LEAGUES)
+    for key in BASKET_LEAGUES:  # "<liga>-history" -> data/meta/<liga>_history.json (estudo/backtest)
+        if f"{key}-history" in only:
+            jobs.append((f"meta:{key}_history", d, lambda day, k=key: basket_history(k, day)))
+    unknown = set(only) - {"football", "nba", "leagues-index"} - set(BASKET_LEAGUES) \
+        - {f"{k}-history" for k in BASKET_LEAGUES}
     if unknown:
         sys.exit(f"--only desconhecido: {sorted(unknown)}")
 
@@ -500,11 +535,13 @@ def main():
         data["api_calls"] = CALLS["n"] - start
         data["errors"] = ERRORS[:50]
         name = "basketball_leagues" if sport == "meta" else day.isoformat()
+        if sport.startswith("meta:"):
+            sport, name = "meta", sport.split(":", 1)[1]
         path = os.path.join(root, sport, f"{name}.json")
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding="utf-8") as fh:
             json.dump(data, fh, ensure_ascii=False, indent=1)
-        n = len(data.get("games", data.get("fixtures", [])))
+        n = len(data.get("games", data.get("fixtures", data.get("odds", []))))
         print(f"{sport} {day}: {n} jogos, {data['api_calls']} pedidos, {len(data['errors'])} erros -> {path}")
 
 
