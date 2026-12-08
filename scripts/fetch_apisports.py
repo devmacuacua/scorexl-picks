@@ -208,6 +208,9 @@ def nba(d_us):
             "odds": slim_bets(pick_bookmaker(books), ["Home/Away", "Asian Handicap", "Over/Under", "3Way"]),
             "odds_sharp": slim_bets(pick_sharp(books), ["Home/Away", "Asian Handicap", "Over/Under", "3Way"]),
             "bookmakers_available": [b.get("name") for b in books],
+            # todas as casas (consenso do mercado / comparação de linhas no basket_analyze.py)
+            "odds_books": {b.get("name"): (slim_bets(b, ["Home/Away", "Asian Handicap"]) or {}).get("bets")
+                           for b in books},
         })
 
     for group in get(BASKET, "standings", league=NBA_LEAGUE, season=season):
@@ -282,8 +285,18 @@ def basket_league(key, d):
             "odds": slim_bets(pick_bookmaker(books), ["Home/Away", "Asian Handicap", "Over/Under", "3Way"]),
             "odds_sharp": slim_bets(pick_sharp(books), ["Home/Away", "Asian Handicap", "Over/Under"]),
             "bookmakers_available": [b.get("name") for b in books],
+            # todas as casas (consenso do mercado / comparação de linhas no basket_analyze.py)
+            "odds_books": {b.get("name"): (slim_bets(b, ["Home/Away", "Asian Handicap"]) or {}).get("bets")
+                           for b in books},
         })
     if games:
+        # resultados da época (modelo de ratings do basket_analyze.py; 1 pedido)
+        out["season_results"] = [
+            {"id": g["id"], "date": (g.get("date") or "")[:16], "home": g["teams"]["home"]["name"],
+             "away": g["teams"]["away"]["name"], "score_home": g["scores"]["home"]["total"],
+             "score_away": g["scores"]["away"]["total"]}
+            for g in get(BASKET, "games", league=lid, season=season, timezone="Africa/Maputo")
+            if g["status"]["short"] in ("FT", "AOT") and g["scores"]["home"]["total"] is not None]
         for group in get(BASKET, "standings", league=lid, season=season):
             for t in group if isinstance(group, list) else [group]:
                 gp = t["games"]["played"] if "played" in t.get("games", {}) else None
