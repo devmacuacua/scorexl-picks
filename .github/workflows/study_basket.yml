@@ -1,0 +1,43 @@
+name: Estudo liga de basquetebol
+
+on:
+  workflow_dispatch:
+    inputs:
+      league:
+        description: "Chave da liga (ex. acb)"
+        required: true
+      seasons:
+        description: "Épocas por vírgulas (vazio = 2023-2024..2026-2027)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apisports
+  cancel-in-progress: false
+
+jobs:
+  study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recolher
+        env:
+          APISPORTS_KEY: ${{ secrets.APISPORTS_KEY }}
+        run: |
+          ARGS="--league ${{ github.event.inputs.league }}"
+          if [ -n "${{ github.event.inputs.seasons }}" ]; then ARGS="$ARGS --seasons ${{ github.event.inputs.seasons }}"; fi
+          python scripts/study_basket.py $ARGS
+      - name: Publicar
+        run: |
+          git config user.name "scorexl-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/study
+          if git diff --cached --quiet; then echo "Sem alterações"; exit 0; fi
+          git commit -m "Estudo basquetebol ${{ github.event.inputs.league }} $(date +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done

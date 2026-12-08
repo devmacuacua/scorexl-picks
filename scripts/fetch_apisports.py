@@ -280,6 +280,7 @@ def basket_league(key, d):
             "status": g["status"]["short"], "stage": g.get("stage"), "week": g.get("week"),
             "back_to_back": {"home": h in played_yesterday, "away": a in played_yesterday},
             "odds": slim_bets(pick_bookmaker(books), ["Home/Away", "Asian Handicap", "Over/Under", "3Way"]),
+            "odds_sharp": slim_bets(pick_sharp(books), ["Home/Away", "Asian Handicap", "Over/Under"]),
             "bookmakers_available": [b.get("name") for b in books],
         })
     if games:
