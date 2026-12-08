@@ -12,7 +12,7 @@ on:
         description: "Data AAAA-MM-DD (vazio = hoje em Maputo)"
         required: false
       only:
-        description: "Lista por vírgulas: nba, football, basket (todas as ligas), euroleague, eurocup, nbl, bleague, cba, acb, bsl, gbl, aba, leagues-index. Vazio = nba (o futebol vem do ScoreXL: workflow scorexl.yml)"
+        description: "Lista por vírgulas: nba, football, basket (todas as ligas), euroleague, acb, leagues-index. Vazio = nba (o futebol vem do ScoreXL: workflow scorexl.yml)"
         required: false
 
 permissions:

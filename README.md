@@ -117,7 +117,7 @@ Requer o secret `APISPORTS_KEY` (Settings → Secrets and variables → Actions)
 
 ## Outras ligas de basquetebol (fase de teste)
 
-Euroliga, EuroCup, NBL (Austrália), B.League (Japão), CBA (China), Liga ACB (Espanha), Super Ligi (Turquia), Basket League (Grécia) e Liga ABA. Cada liga tem a sua tarefa diária e o seu algoritmo:
+Euroliga e Liga ACB (Espanha). Cada liga tem a sua tarefa diária e o seu algoritmo. As ligas com pouco volume ou mercado fraco (EuroCup, NBL, B.League, CBA, Super Ligi, Basket League Grécia, ABA) saíram a 08/12/2026; os ficheiros delas estão no histórico do git.
 
 - `algos/COMMON.md`: procedimento comum (recolha, liquidação, análise, lesões, publicação)
 - `algos/<liga>.md`: regras, calendário e fontes de lesões de cada liga
@@ -126,7 +126,7 @@ Euroliga, EuroCup, NBL (Austrália), B.League (Japão), CBA (China), Liga ACB (E
 - `scripts/basket_settle.py <liga>`: liquidação em `results/<liga>/` (dia + `summary.json`)
 - Dados: `data/<liga>/AAAA-MM-DD.json` (data de Maputo), recolhidos com Run workflow e `only` = chave da liga (ou `basket` para todas)
 
-Chaves: euroleague, eurocup, nbl, bleague, cba, acb, bsl, gbl, aba. O formato dos palpites e dos resultados é igual ao da NBA, mais os campos `league_key`, `game_id`, `side` e `line`.
+Chaves: euroleague, acb. O formato dos palpites e dos resultados é igual ao da NBA, mais os campos `league_key`, `game_id`, `side` e `line`.
 
 ## NBA: BALLDONTLIE + The Odds API (em teste desde 08/12/2026)
 
