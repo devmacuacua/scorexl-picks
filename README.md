@@ -124,9 +124,9 @@ Euroliga e Liga ACB (Espanha). Cada liga tem a sua tarefa diária e o seu algori
 
 Chaves: euroleague, acb. O formato dos palpites e dos resultados é igual ao da NBA, mais os campos `league_key`, `game_id`, `side` e `line`.
 
-## NBA: BALLDONTLIE + The Odds API (em teste desde 08/12/2026)
+## NBA: BALLDONTLIE + The Odds API (produção desde 08/12/2026)
 
-Substituto previsto da api-sports na NBA. `scripts/fetch_balldontlie.py` (workflow `balldontlie.yml`, de 2 em 2 horas aos 47 minutos, ou Run workflow) grava `data/nba_bdl/AAAA-MM-DD.json` no mesmo formato de `data/nba/`, para comparar durante alguns dias antes de trocar:
+Substituto previsto da api-sports na NBA. `scripts/fetch_balldontlie.py` (workflow `balldontlie.yml`, de 2 em 2 horas aos 47 minutos, ou Run workflow) grava `data/nba/AAAA-MM-DD.json`; substitui a api-sports, cujo workflow ficou só com Run workflow. Sem chave ou com os jogos em falha não grava nada:
 - BALLDONTLIE (`/v1/games`, plano grátis): jogos, resultados de D-1 com parciais, back-to-back; classificação (`standings`, com `computed_from_games: true`) e `team_quarters` calculados a partir dos jogos da época.
 - BALLDONTLIE `/v1/player_injuries` (plano ALL-STAR): lesões em `games[].injuries`. `/v2/odds` (plano GOAT, só casas americanas, sem Pinnacle) em `games[].odds_us`. Sem acesso no plano, ficam em `errors`.
 - The Odds API (região eu): Pinnacle em `odds_sharp`, 1xBet (ou outra casa europeia) em `odds`, convertidas para "Home/Away", "Asian Handicap" (linha da casa) e "Over/Under". Quota restante em `odds_api_quota`.

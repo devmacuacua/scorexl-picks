@@ -6,7 +6,7 @@ Substituto da parte NBA de fetch_apisports.py. Grava no MESMO formato de data/nb
 para correr em paralelo com a api-sports até ser validado.
 
 Uso:
-  BALLDONTLIE_KEY=... [THEODDSAPI_KEY=...] python scripts/fetch_balldontlie.py [--date AAAA-MM-DD] [--out data/nba_bdl]
+  BALLDONTLIE_KEY=... [THEODDSAPI_KEY=...] python scripts/fetch_balldontlie.py [--date AAAA-MM-DD] [--out data/nba]
 
 Fontes:
   BALLDONTLIE (https://api.balldontlie.io, cabeçalho "Authorization: <chave>")
@@ -24,6 +24,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import sys
 import time
 import urllib.error
 import urllib.parse
@@ -232,7 +233,7 @@ def match_odds(events, home, away):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default=dt.datetime.now(MAPUTO).date().isoformat())
-    ap.add_argument("--out", default="data/nba_bdl")
+    ap.add_argument("--out", default="data/nba")
     a = ap.parse_args()
     D = a.date
     d0 = dt.date.fromisoformat(D)
@@ -240,9 +241,11 @@ def main():
     season = d0.year if d0.month >= 9 else d0.year - 1
 
     if not BDL_KEY:
-        ERRORS.append({"source": "balldontlie", "error": "BALLDONTLIE_KEY em falta"})
+        sys.exit("BALLDONTLIE_KEY em falta: nada gravado")
 
-    season_games = (bdl("/nba/v1/games", [("seasons[]", season), ("end_date", D)]) or []) if BDL_KEY else []
+    season_games = bdl("/nba/v1/games", [("seasons[]", season), ("end_date", D)])
+    if season_games is None:
+        sys.exit(f"Jogos da época indisponíveis: nada gravado. Erros: {ERRORS}")
     today = [g for g in season_games if g["date"][:10] == D]
     if BDL_KEY and not today:  # a época pode não trazer jogos futuros: pedir o dia diretamente
         today = bdl("/nba/v1/games", [("dates[]", D)]) or []

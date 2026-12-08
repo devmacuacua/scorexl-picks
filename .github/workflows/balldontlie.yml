@@ -1,6 +1,6 @@
-name: Dados BALLDONTLIE (NBA, teste)
+name: Dados NBA (BALLDONTLIE)
 
-# Em teste, em paralelo com apisports.yml: grava data/nba_bdl/D.json no mesmo formato de data/nba/D.json.
+# Fonte NBA desde 08/12/2026 (substitui a api-sports): grava data/nba/D.json.
 # Secrets: BALLDONTLIE_KEY (obrigatório), THEODDSAPI_KEY (odds Pinnacle; sem ele não há odds).
 on:
   schedule:
@@ -41,5 +41,5 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add data
           if git diff --cached --quiet; then echo "Sem alterações"; exit 0; fi
-          git commit -m "Dados BALLDONTLIE $(TZ=Africa/Maputo date +%F)"
+          git commit -m "Dados NBA BALLDONTLIE $(TZ=Africa/Maputo date +%F)"
           for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done

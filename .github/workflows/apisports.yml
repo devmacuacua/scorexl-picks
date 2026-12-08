@@ -1,11 +1,8 @@
 name: Dados api-sports
 
 on:
-  schedule:
-    # De 2 em 2 horas (minuto 17 para fugir à hora certa, quando o GitHub mais atrasa):
-    # 00h17, 02h17, ..., 22h17 Maputo. Só NBA (~11 pedidos por recolha): o futebol saiu
-    # em 27/11/2026, quando a subscrição API-Football terminou (passa para o ScoreXL: workflow scorexl.yml).
-    - cron: "17 */2 * * *"
+  # Sem horário desde 08/12/2026: a NBA passou para a BALLDONTLIE (balldontlie.yml).
+  # Fica o Run workflow para recolhas pontuais (euroleague, acb, ou nba como recurso).
   workflow_dispatch:
     inputs:
       date:
