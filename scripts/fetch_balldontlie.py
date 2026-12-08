@@ -10,10 +10,10 @@ Uso:
 
 Fontes:
   BALLDONTLIE (https://api.balldontlie.io, cabeçalho "Authorization: <chave>")
-    - /v1/games (plano grátis): jogos de D, resultados de D-1 com parciais, época inteira
+    - /nba/v1/games (plano grátis): jogos de D, resultados de D-1 com parciais, época inteira
       -> classificação, pontos a favor/contra e médias por quarto calculadas aqui.
-    - /v1/player_injuries (ALL-STAR ou superior): lesões. Sem acesso (401) fica em "errors".
-    - /v2/odds (GOAT): odds das casas americanas em "odds_us" (sem Pinnacle). Sem acesso fica em "errors".
+    - /nba/v1/player_injuries (ALL-STAR ou superior): lesões. Sem acesso (401) fica em "errors".
+    - /nba/v2/odds (GOAT): odds das casas americanas em "odds_us" (sem Pinnacle). Sem acesso fica em "errors".
   The Odds API (https://api.the-odds-api.com/v4, se THEODDSAPI_KEY existir)
     - Pinnacle -> "odds_sharp"; 1xBet (ou a primeira casa europeia disponível) -> "odds".
     - Convertido para o formato api-sports: "Home/Away", "Asian Handicap" ("Home X"/"Away X",
@@ -54,8 +54,9 @@ def http_json(url, headers=None):
 
 
 def bdl(path, params=None, paginate=True):
-    """GET à BALLDONTLIE com paginação por cursor; devolve a lista 'data' ou None se falhar."""
-    out, cursor = [], None
+    """GET à BALLDONTLIE com paginação por cursor; devolve a lista 'data' ou None se falhar.
+    Caminhos NBA com prefixo /nba (especificação OpenAPI); num 404 tenta o caminho antigo sem /nba."""
+    out, cursor, fallback = [], None, path.startswith("/nba/")
     while True:
         q = list((params or {}).items()) if isinstance(params, dict) else list(params or [])
         q.append(("per_page", 100))
@@ -72,6 +73,10 @@ def bdl(path, params=None, paginate=True):
                 body, _ = http_json(url, {"Authorization": BDL_KEY})
                 break
             except urllib.error.HTTPError as e:
+                if e.code == 404 and fallback:
+                    path, fallback = path[len("/nba"):], False
+                    url = f"{BDL}{path}?{urllib.parse.urlencode(q)}"
+                    continue
                 if e.code == 429 and attempt < 3:
                     time.sleep(30)
                     continue
@@ -237,10 +242,10 @@ def main():
     if not BDL_KEY:
         ERRORS.append({"source": "balldontlie", "error": "BALLDONTLIE_KEY em falta"})
 
-    season_games = (bdl("/v1/games", [("seasons[]", season), ("end_date", D)]) or []) if BDL_KEY else []
+    season_games = (bdl("/nba/v1/games", [("seasons[]", season), ("end_date", D)]) or []) if BDL_KEY else []
     today = [g for g in season_games if g["date"][:10] == D]
     if BDL_KEY and not today:  # a época pode não trazer jogos futuros: pedir o dia diretamente
-        today = bdl("/v1/games", [("dates[]", D)]) or []
+        today = bdl("/nba/v1/games", [("dates[]", D)]) or []
     yday = [g for g in season_games if g["date"][:10] == prev]
     played_prev = {g[s]["full_name"] for g in yday for s in ("home_team", "visitor_team")}
 
@@ -248,7 +253,7 @@ def main():
 
     injuries = None
     if BDL_KEY:
-        raw = bdl("/v1/player_injuries")
+        raw = bdl("/nba/v1/player_injuries")
         if raw is not None:
             injuries = {}
             for i in raw:
@@ -261,7 +266,7 @@ def main():
 
     odds_us = {}
     if BDL_KEY and today:
-        raw = bdl("/v2/odds", [("dates[]", D)])
+        raw = bdl("/nba/v2/odds", [("dates[]", D)])
         for o in raw or []:
             odds_us.setdefault(o["game_id"], []).append({k: o.get(k) for k in (
                 "vendor", "spread_home_value", "spread_home_odds", "spread_away_value", "spread_away_odds",
