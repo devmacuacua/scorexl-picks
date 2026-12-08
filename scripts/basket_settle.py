@@ -121,7 +121,9 @@ def main():
             s["wins"] += x["status"] == "win"
             s["losses"] += x["status"] == "loss"
             s["pushes"] += x["status"] == "push"
-            for grp, k in (("by_confidence", p.get("confidence", "media")), ("by_market", p["market"])):
+            for grp, k in (("by_confidence", p.get("confidence", "media")), ("by_market", p["market"]),
+                           ("by_strategy", p.get("strategy", "modelo"))):
+                s.setdefault(grp, {})
                 b = s[grp].setdefault(k, {"bets": 0, "wins": 0, "profit_units": 0})
                 b["bets"] += 1
                 b["wins"] += x["status"] == "win"

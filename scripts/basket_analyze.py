@@ -102,6 +102,113 @@ def fmt_line(x):
     return f"{x:+g}"
 
 
+def fair_curve(ah_sharp):
+    """Probabilidade justa da CASA cobrir cada linha da casa (sem margem), a partir da casa de referência."""
+    return {n: (1 / o["home"]) / (1 / o["home"] + 1 / o["away"])
+            for n, o in ah_sharp.items() if "home" in o and "away" in o}
+
+
+def analyze_lean(key, day, data, c, p, write):
+    """Modo "pinnacle_lean" (ACB v2, 08/12/2026; ver algos/<liga>.md).
+    Mercado = linha justa da Pinnacle (sem margem); se faltar, a linha equilibrada da 1xBet sem margem.
+    Modelo = classificação (saldo/jogo regredido + casa). Inclinação = modelo − mercado.
+    Joga-se o lado para onde o modelo inclina (|inclinação| ≥ lean_min), na linha .5 da 1xBet com maior
+    valor = P_justa(Pinnacle) × odd 1xBet, se valor ≥ value_min (+0.02 se a linha for interpolada).
+    valor ≥ value_strong → "valor" (stake_value); senão "inclinacao" (stake_lean)."""
+    st = standings_map(data.get("standings", []))
+    sigma, hca, w = p["sigma"], p["hca"], p["w_market"]
+    cands, avoid, games_out = [], [], []
+    now = dt.datetime.now(MAPUTO)
+    for g in data.get("games", []):
+        h, a = g["home"], g["away"]
+        match = f"{h} vs {a}"
+        tip = dt.datetime.fromisoformat(g["tipoff_maputo"])
+        if g.get("status") != "NS":
+            avoid.append({"match": match, "reason": f"estado {g.get('status')}"}); continue
+        if tip <= now:
+            avoid.append({"match": match, "reason": "já começou"}); continue
+        bets = (g.get("odds") or {}).get("bets") or {}
+        book = (g.get("odds") or {}).get("bookmaker")
+        ah = parse_ah(bets.get("Asian Handicap"))
+        if book != "1xBet" or not ah:
+            avoid.append({"match": match, "reason": "sem Asian Handicap da 1xBet"}); continue
+        sharp = g.get("odds_sharp") or {}
+        fair = fair_curve(parse_ah((sharp.get("bets") or {}).get("Asian Handicap")))
+        ref = sharp.get("bookmaker") if fair else None
+        if not fair:   # sem Pinnacle: 1xBet sem margem
+            fair = fair_curve(ah)
+            ref = "1xBet sem margem"
+        if not fair:
+            avoid.append({"match": match, "reason": "sem linhas completas"}); continue
+        main = min(fair, key=lambda n: abs(fair[n] - 0.5))
+        m_mkt = sigma * phi_inv(fair[main]) - main       # margem justa da casa
+        sh, sa = st.get(h), st.get(a)
+        if not (sh and sa):
+            avoid.append({"match": match, "reason": "sem classificação das duas equipas"}); continue
+        s = min(sh["n"], sa["n"]) / (min(sh["n"], sa["n"]) + p["shrink_k"])
+        m_model = s * (sh["net"] - sa["net"]) + hca
+        lean = m_model - m_mkt
+        M = w * m_mkt + (1 - w) * m_model
+        b2b = g.get("back_to_back") or {}
+        side = "home" if lean > 0 else "away"
+        team = h if side == "home" else a
+        games_out.append({"match": match, "tipoff_maputo": g["tipoff_maputo"], "ref": ref,
+                          "margin_market": round(m_mkt, 1), "margin_model": round(m_model, 1),
+                          "lean": round(lean, 1), "margin_blend": round(M, 1), "shrink": round(s, 2)})
+        if abs(lean) < p["lean_min"]:
+            avoid.append({"match": match, "reason": f"modelo de acordo com o mercado (casa {m_mkt:+.1f} vs modelo {m_model:+.1f}; inclinação {abs(lean):.1f} < {p['lean_min']})"}); continue
+        if b2b.get(side):
+            avoid.append({"match": match, "reason": f"{team} em back-to-back"}); continue
+        best = None
+        for n, o in ah.items():
+            if n % 1 == 0 or side not in o:
+                continue
+            line = n if side == "home" else -n
+            odd = o[side]
+            if not (c["min_odds"] <= odd <= p["max_odds_lean"]):
+                continue
+            if line < 0 and -line > (p["max_line_home"] if side == "home" else p["max_line_away"]):
+                continue
+            interp = n not in fair
+            ph = fair[n] if not interp else phi((m_mkt + n) / sigma)
+            pr = ph if side == "home" else 1 - ph
+            val = pr * odd
+            need = p["value_min"] + (0.02 if interp else 0)
+            if val < need:
+                continue
+            pb = phi(((M if side == "home" else -M) + line) / sigma)
+            key_ = (round(val, 3), line)
+            if best is None or key_ > best[0]:
+                best = (key_, dict(match=match, tipoff_maputo=tip.isoformat(timespec="seconds"), game_id=g["id"],
+                                   bookmaker=book, market="handicap", selection=f"{team} {fmt_line(line)}",
+                                   side=side, line=line, odds_ref=odd, win_prob=round(pr, 3),
+                                   win_prob_blend=round(pb, 3), valor=round(val, 3), interpolada=interp,
+                                   ev=round(val, 3)))
+        if not best:
+            avoid.append({"match": match, "reason": f"{team} (inclinação {lean:+.1f}) sem linha .5 da 1xBet 1.80-{p['max_odds_lean']} com valor ≥ {p['value_min']} vs {ref}"}); continue
+        x = best[1]
+        strong = x["valor"] >= p["value_strong"]
+        x.update(strategy="valor" if strong else "inclinacao",
+                 stake_units=p["stake_value"] if strong else p["stake_lean"], confidence="media" if strong else "baixa",
+                 min_odds=max(c["min_odds"], round((p["value_min"] + (0.02 if x["interpolada"] else 0)) / x["win_prob"] + 0.005, 2)))
+        x["reason"] = (f"Mercado justo ({ref}) casa {m_mkt:+.1f}; modelo {m_model:+.1f} (inclinação {lean:+.1f} para {team}). "
+                       f"P justa {x['win_prob']:.1%} × {x['odds_ref']} = valor {x['valor']}"
+                       f"{' (linha interpolada)' if x['interpolada'] else ''}; P combinada {x['win_prob_blend']:.1%}.")
+        cands.append(x)
+    cands.sort(key=lambda x: (-x["valor"], -abs(x["win_prob_blend"])))
+    picks = cands[:c["max_picks"]]
+    for x in cands[c["max_picks"]:]:
+        avoid.append({"match": x["match"], "reason": f"reserva: {x['selection']} @{x['odds_ref']} valor {x['valor']} (máx. palpites)"})
+    out = {"date": day, "sport": p["name"], "league_key": key, "rules": p.get("rules_version"),
+           "note": f"Rascunho automático (generated_at dos dados {data.get('generated_at')}). Falta rever lesões.",
+           "picks": picks, "avoid": avoid}
+    if write:
+        dst = os.path.join(ROOT, "picks", key, f"{day}.json")
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        json.dump(out, open(dst, "w"), ensure_ascii=False, indent=2)
+    return out, games_out
+
+
 def analyze(key, day, write=False):
     params = json.load(open(os.path.join(ROOT, "algos", "params.json")))
     c, p = params["common"], params[key]
@@ -109,6 +216,8 @@ def analyze(key, day, write=False):
     if not os.path.exists(path):
         sys.exit(f"falta {path}")
     data = json.load(open(path))
+    if p.get("mode") == "pinnacle_lean":
+        return analyze_lean(key, day, data, c, p, write)
     st = standings_map(data.get("standings", []))
     sigma, hca, w = p["sigma"], p["hca"], p["w_market"]
     cands, avoid, games_out = [], [], []

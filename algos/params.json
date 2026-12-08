@@ -1,5 +1,5 @@
 {
-  "_doc": "Parâmetros por liga para scripts/basket_analyze.py. sigma = desvio-padrão da margem final vs linha (pontos); hca = vantagem casa (pts); w_market = peso do mercado na margem/total esperados (resto = modelo pela classificação); shrink_k = jogos de regressão à média (modelo = k_jogos/(k_jogos+shrink_k)); max_line_home/away = linha máxima do favorito em casa/fora; fav_min = prob. mínima do favorito para handicap; ml_ev_min = P×odd mínimo para moneyline (pick'em); overs = Overs ativos; dog_points_min = linha mínima para apostar no azarão com pontos (null = não); stake = unidades por aposta; max_picks = palpites/dia.",
+  "_doc": "Parâmetros por liga para scripts/basket_analyze.py. sigma = desvio-padrão da margem final vs linha (pontos); hca = vantagem casa (pts); w_market = peso do mercado na margem/total esperados (resto = modelo pela classificação); shrink_k = jogos de regressão à média (modelo = k_jogos/(k_jogos+shrink_k)); max_line_home/away = linha máxima do favorito em casa/fora; fav_min = prob. mínima do favorito para handicap; ml_ev_min = P×odd mínimo para moneyline (pick'em); overs = Overs ativos; dog_points_min = linha mínima para apostar no azarão com pontos (null = não); stake = unidades por aposta; max_picks = palpites/dia. mode \"pinnacle_lean\" (ACB v2): mercado = Pinnacle sem margem; lean_min = inclinação mínima modelo−mercado (pts); value_min/value_strong = P_justa×odd 1xBet mínimo (inclinacao) / para \"valor\"; max_odds_lean; stake_lean/stake_value.",
   "common": {
     "min_odds": 1.8,
     "max_odds": 2.0,
@@ -29,12 +29,20 @@
     "hca": 4.0,
     "avg_total": 176,
     "w_market": 0.75,
-    "shrink_k": 7,
+    "shrink_k": 5,
     "max_line_home": 8.5,
     "max_line_away": 4.5,
     "fav_min": 0.65,
     "ml_ev_min": 1.05,
     "overs": false,
-    "dog_points_min": null
+    "dog_points_min": null,
+    "rules_version": "v2 (08/12/2026)",
+    "mode": "pinnacle_lean",
+    "lean_min": 2.0,
+    "value_min": 0.97,
+    "value_strong": 1.02,
+    "max_odds_lean": 2.05,
+    "stake_lean": 0.25,
+    "stake_value": 0.5
   }
 }
