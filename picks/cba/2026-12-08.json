@@ -1,0 +1,13 @@
+{
+ "date": "2026-12-08",
+ "sport": "CBA (China)",
+ "league_key": "cba",
+ "note": "Dados api-sports generated_at 2026-12-08T06:13:56+00:00 (recolha fresca). 1 jogo hoje; nenhum passou os filtros (Shandong 58% < 68%), por isso sem palpites e sem verificação de lesões necessária. Sem apostas anteriores por liquidar.",
+ "picks": [],
+ "avoid": [
+  {
+   "match": "Shandong vs Zhejiang Guangsha",
+   "reason": "favorito Shandong 58% < 68%"
+  }
+ ]
+}
