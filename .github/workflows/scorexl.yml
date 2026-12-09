@@ -1,9 +1,13 @@
 name: Dados futebol (ScoreXL)
 
+# Desde 09/12/2026 os dados vêm do engine do scorexl-backend (scripts/fetch_backend.py):
+# Sportmonks primeiro, football-data + The Odds API para o que faltar, e só o backend gasta
+# créditos da The Odds API. fonte=scorexl (à mão) volta ao caminho antigo:
+# fetch_scorexl.py + fetch_free_football.py.
 on:
   schedule:
-    # 08h23 e 16h23 de Maputo. As odds vêm da cache do site (renovada no máximo de
-    # 18 em 18 h por liga), por isso a segunda recolha quase não gasta créditos.
+    # 08h23 e 16h23 de Maputo. As odds ficam na cache do backend (18 h por liga),
+    # por isso a segunda recolha quase não gasta créditos.
     - cron: "23 6 * * *"
     - cron: "23 14 * * *"
   workflow_dispatch:
@@ -15,6 +19,10 @@ on:
         description: "Quantos dias a partir da data (1 = só esse dia)"
         required: false
         default: "2"
+      fonte:
+        description: "backend (engine do scorexl-backend) ou scorexl (caminho antigo)"
+        required: false
+        default: "backend"
 
 permissions:
   contents: write
@@ -32,7 +40,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Recolher dados
+      - name: Recolher dados (scorexl-backend)
+        if: github.event.inputs.fonte != 'scorexl'
+        env:
+          PICKS_ODDS_SECRET: ${{ secrets.PICKS_ODDS_SECRET }}
+        run: |
+          ARGS="--days ${{ github.event.inputs.days || '2' }}"
+          if [ -n "${{ github.event.inputs.date }}" ]; then ARGS="$ARGS --date ${{ github.event.inputs.date }}"; fi
+          python scripts/fetch_backend.py $ARGS
+      - name: Recolher dados (ScoreXL, caminho antigo)
+        if: github.event.inputs.fonte == 'scorexl'
         id: scorexl
         # Sem a Sportmonks paga, o ScoreXL só tem algumas ligas; se falhar, o passo seguinte continua.
         continue-on-error: true
@@ -42,9 +59,9 @@ jobs:
           ARGS="--days ${{ github.event.inputs.days || '2' }}"
           if [ -n "${{ github.event.inputs.date }}" ]; then ARGS="$ARGS --date ${{ github.event.inputs.date }}"; fi
           python scripts/fetch_scorexl.py $ARGS
-      - name: Completar com football-data + The Odds API
-        # Só às 08h23 e à mão: o plano grátis da The Odds API tem 500 créditos/mês (cerca de 8 por execução em dias de jogo).
-        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '23 6 * * *'
+      - name: Completar com football-data + The Odds API (caminho antigo)
+        # Só com fonte=scorexl: o plano grátis da The Odds API tem 500 créditos/mês.
+        if: github.event.inputs.fonte == 'scorexl'
         # Grandes ligas sem Sportmonks: estatísticas do football-data.co.uk, jogos/odds/resultados da The Odds API.
         # Junta-se ao ficheiro do ScoreXL (as ligas que o ScoreXL já trouxer ficam como estão).
         env:
@@ -59,5 +76,5 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add data/football
           if git diff --cached --quiet; then echo "Sem alterações"; exit 0; fi
-          git commit -m "Dados futebol ScoreXL $(TZ=Africa/Maputo date +%F)"
+          git commit -m "Dados futebol $(TZ=Africa/Maputo date +%F)"
           for i in 1 2 3; do git pull --rebase origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep 5; done
