@@ -73,6 +73,8 @@ FD_ALIAS = {
     "For Sittard": "Fortuna Sittard", "Nijmegen": "NEC Nijmegen", "Zwolle": "PEC Zwolle",
     "Hearts": "Heart of Midlothian",
 }
+# nomes da The Odds API que a comparação automática não apanha → nome no football-data
+ODDS_ALIAS = {"Vitória SC": "Guimaraes", "Vitoria SC": "Guimaraes"}
 STOP = {"fc", "afc", "cf", "sc", "ac", "as", "ssc", "ud", "cd", "rc", "rcd", "sv", "vfb", "vfl", "tsg", "fsv", "bv",
         "club", "calcio", "de", "sl", "sad", "bc", "ogc", "losc", "us", "sk", "fk", "1", "05", "04", "1899", "1846",
         "1910", "1907", "1913", "football", "the", "and"}
@@ -103,6 +105,8 @@ def match_teams(odds_names, fd_names):
     """Liga cada nome da The Odds API a um do football-data (melhor par primeiro, sem repetir). None se < 0.6."""
     pairs = []
     for o in odds_names:
+        if ODDS_ALIAS.get(o) in fd_names:
+            pairs.append((2.0, o, ODDS_ALIAS[o]))
         for f in fd_names:
             pairs.append((max(similarity(o, f), similarity(o, FD_ALIAS.get(f, f))), o, f))
     pairs.sort(reverse=True)
@@ -395,6 +399,11 @@ def merge(path, day, fixtures, results):
             old = {}
     keep_fx = [f for f in old.get("fixtures", []) if f.get("origin") != "free"]
     keep_res = [y for y in old.get("yesterday_results", []) if y.get("origin") != "free"]
+    # Por liga, fica a fonte com mais jogos com odd da 1xBet (empate → ScoreXL, que tem números mais completos).
+    with_1x = lambda fs, lid: sum(1 for f in fs if f.get("league_id") == lid and any(o.get("onexbet") for o in f.get("odds_goals") or []))
+    ours = {f["league_id"] for f in fixtures}
+    swap = {lid for lid in ours if with_1x(fixtures, lid) > with_1x(keep_fx, lid)}
+    keep_fx = [f for f in keep_fx if f.get("league_id") not in swap]
     sx_leagues = {f.get("league_id") for f in keep_fx}
     add_fx = [f for f in fixtures if f["league_id"] not in sx_leagues]
     # Os resultados entram sempre (a liquidação procura pelo nome das equipas; um jogo nosso de uma liga
