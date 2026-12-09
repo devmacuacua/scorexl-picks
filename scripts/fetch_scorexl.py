@@ -32,7 +32,9 @@ def keep_free(path: Path, data: dict) -> None:
     """Mantém os jogos e resultados que o fetch_free_football.py acrescentou (origin=free).
 
     A recolha das 16h23 só corre o ScoreXL; sem isto, apagava as ligas grátis do ficheiro.
-    Numa liga que o ScoreXL traga agora, ficam os jogos do ScoreXL.
+    Mesma regra do merge() do fetch_free_football.py: em cada liga fica a fonte com mais jogos
+    com odd da 1xBet (empate → ScoreXL). O ScoreXL devolve ligas sem odds (ex.: Premier League),
+    e essas não podem tirar o lugar aos jogos grátis que têm odd.
     """
     if not path.exists():
         return
@@ -40,12 +42,19 @@ def keep_free(path: Path, data: dict) -> None:
         old = json.loads(path.read_text())
     except Exception:
         return
-    sx_leagues = {f.get("league_id") for f in data.get("fixtures", [])}
-    free_fx = [f for f in old.get("fixtures", []) if f.get("origin") == "free" and f.get("league_id") not in sx_leagues]
+    sx_fx = data.get("fixtures", [])
+    free_all = [f for f in old.get("fixtures", []) if f.get("origin") == "free"]
+    with_1x = lambda fs, lid: sum(1 for f in fs if f.get("league_id") == lid
+                                  and any(o.get("onexbet") for o in f.get("odds_goals") or []))
+    free_leagues = {f.get("league_id") for f in free_all}
+    swap = {lid for lid in free_leagues if with_1x(free_all, lid) > with_1x(sx_fx, lid)}
+    sx_fx = [f for f in sx_fx if f.get("league_id") not in swap]
+    sx_leagues = {f.get("league_id") for f in sx_fx}
+    free_fx = [f for f in free_all if f.get("league_id") not in sx_leagues]
     free_res = [y for y in old.get("yesterday_results", []) if y.get("origin") == "free"]
     if not free_fx and not free_res:
         return
-    data["fixtures"] = sorted(data.get("fixtures", []) + free_fx, key=lambda f: f.get("kickoff_maputo") or "")
+    data["fixtures"] = sorted(sx_fx + free_fx, key=lambda f: f.get("kickoff_maputo") or "")
     data["yesterday_results"] = data.get("yesterday_results", []) + free_res
     for k in ("generated_at_free", "free_api_calls", "odds_api_quota"):
         if k in old:
