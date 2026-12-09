@@ -103,7 +103,7 @@ Requer o secret `PICKS_ODDS_SECRET` (igual ao do `.env` do servidor). As odds v�
 ### Complemento sem Sportmonks (desde 09/12/2026)
 
 Sem a subscrição paga da Sportmonks, o ScoreXL só tem a Escócia e a Dinamarca. O mesmo workflow corre depois `scripts/fetch_free_football.py`, que acrescenta ao `data/football/D.json`, **no mesmo formato**, as ligas que o ScoreXL não trouxe: Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Liga Portugal, Eredivisie e Premiership escocesa (jogos com `"origin": "free"`).
-- Jogos e odds de golos (1xBet = `onexbet`, Pinnacle): The Odds API (secret `THEODDSAPI_KEY`, o mesmo da NBA). Cerca de 3 créditos por liga e execução.
+- Jogos e odds de golos (1xBet = `onexbet`, Pinnacle): The Odds API (secret `THEODDSAPI_KEY`, o mesmo da NBA). `/events` é grátis; `/odds` (1 crédito) só nas ligas com jogos nos dias pedidos; `/scores` (2 créditos) só nas ligas com palpites por liquidar.
 - Números da época por equipa (`overall`/`venue`, só campeonato): CSVs grátis do football-data.co.uk.
 - Resultados para liquidar: The Odds API `/scores` (golos) + football-data (cantos, intervalo, cartões).
 - Sem provas europeias (o football-data não as tem). O `football_model.py` e as regras v2 não mudam.

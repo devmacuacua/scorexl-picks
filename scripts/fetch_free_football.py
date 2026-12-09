@@ -259,10 +259,29 @@ def maputo(iso):
     return dt.datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(MAPUTO)
 
 
+def comps_to_settle(first):
+    """Provas com palpites dos últimos 3 dias ainda por liquidar: só nessas se gastam créditos em /scores."""
+    comps = set()
+    for i in range(1, 4):
+        d = (first - dt.timedelta(days=i)).isoformat()
+        rp, pp = ROOT / "results" / "football" / f"{d}.json", ROOT / "picks" / "football" / f"{d}.json"
+        try:
+            if rp.exists():
+                comps |= {r.get("competition") for r in json.loads(rp.read_text()).get("results", []) if r.get("status") == "pending"}
+            elif pp.exists():
+                comps |= {p.get("competition") for p in json.loads(pp.read_text()).get("picks", [])}
+        except Exception:
+            pass
+    return comps
+
+
 def collect(days):
-    """Para cada liga: jogos (odds), resultados (scores) e o CSV. Devolve {code: {...}}."""
+    """Para cada liga: jogos (odds), resultados (scores) e o CSV. Devolve {code: {...}}.
+    Créditos: /events é grátis; /odds (1 crédito) só para ligas com jogos nos dias pedidos;
+    /scores (2 créditos) só para ligas com palpites por liquidar."""
     out = {}
     first = days[0]
+    settle = comps_to_settle(first)
     for code, (sport, comp, lid) in LEAGUES.items():
         L = {"events": [], "scores": [], "fd": [], "map": {}}
         try:
@@ -271,15 +290,24 @@ def collect(days):
             ERRORS.append(f"football-data {code}: {e}")
         if ODDS_KEY:
             try:
-                CALLS["odds"] += 1
-                L["events"] = odds_api(f"/sports/{sport}/odds", regions="eu", markets="totals", oddsFormat="decimal")
+                CALLS["events"] = CALLS.get("events", 0) + 1
+                evs = odds_api(f"/sports/{sport}/events")
+                busy = any(maputo(e["commence_time"]).date() in days for e in evs)
             except Exception as e:
-                ERRORS.append(f"the-odds-api odds {sport}: {e}")
-            try:
-                CALLS["scores"] += 1
-                L["scores"] = odds_api(f"/sports/{sport}/scores", daysFrom=3)
-            except Exception as e:
-                ERRORS.append(f"the-odds-api scores {sport}: {e}")
+                ERRORS.append(f"the-odds-api events {sport}: {e}")
+                busy = True
+            if busy:
+                try:
+                    CALLS["odds"] += 1
+                    L["events"] = odds_api(f"/sports/{sport}/odds", regions="eu", markets="totals", oddsFormat="decimal")
+                except Exception as e:
+                    ERRORS.append(f"the-odds-api odds {sport}: {e}")
+            if comp in settle:
+                try:
+                    CALLS["scores"] += 1
+                    L["scores"] = odds_api(f"/sports/{sport}/scores", daysFrom=3)
+                except Exception as e:
+                    ERRORS.append(f"the-odds-api scores {sport}: {e}")
         names = {x for ev in L["events"] + L["scores"] for x in (ev.get("home_team"), ev.get("away_team")) if x}
         fd_names = {x for r in L["fd"] for x in (r["home"], r["away"])}
         L["map"] = match_teams(sorted(names), sorted(fd_names)) if fd_names else {}
