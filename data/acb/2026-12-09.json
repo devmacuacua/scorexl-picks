@@ -1,0 +1,4105 @@
+{
+ "date": "2026-12-09",
+ "sport": "Liga ACB (Espanha)",
+ "league_key": "acb",
+ "league_id": 117,
+ "note": "date = data de Maputo; tipoff_maputo em hora de Maputo; odds incluem 1.ª parte quando há",
+ "games": [
+  {
+   "id": 513084,
+   "home": "MoraBanc Andorra",
+   "away": "Basket Zaragoza",
+   "tipoff_maputo": "2026-12-09T21:00+02:00",
+   "status": "NS",
+   "stage": null,
+   "week": "11",
+   "back_to_back": {
+    "home": false,
+    "away": false
+   },
+   "odds": {
+    "bookmaker": "1xBet",
+    "bets": {
+     "3Way Result": [
+      {
+       "value": "Home",
+       "odd": "2.79"
+      },
+      {
+       "value": "Draw",
+       "odd": "15.50"
+      },
+      {
+       "value": "Away",
+       "odd": "1.61"
+      }
+     ],
+     "Home/Away": [
+      {
+       "value": "Home",
+       "odd": "2.55"
+      },
+      {
+       "value": "Away",
+       "odd": "1.54"
+      }
+     ],
+     "2nd Half 3Way Result": [
+      {
+       "value": "Home",
+       "odd": "2.21"
+      },
+      {
+       "value": "Draw",
+       "odd": "17.00"
+      },
+      {
+       "value": "Away",
+       "odd": "1.73"
+      }
+     ],
+     "Asian Handicap": [
+      {
+       "value": "Home -1",
+       "odd": "2.55"
+      },
+      {
+       "value": "Away -1",
+       "odd": "1.41"
+      },
+      {
+       "value": "Home -3",
+       "odd": "2.74"
+      },
+      {
+       "value": "Away -3",
+       "odd": "1.35"
+      },
+      {
+       "value": "Home -2",
+       "odd": "2.78"
+      },
+      {
+       "value": "Away -2",
+       "odd": "1.34"
+      },
+      {
+       "value": "Home +1",
+       "odd": "2.27"
+      },
+      {
+       "value": "Away +1",
+       "odd": "1.53"
+      },
+      {
+       "value": "Home +2",
+       "odd": "2.16"
+      },
+      {
+       "value": "Away +2",
+       "odd": "1.61"
+      },
+      {
+       "value": "Home -1.5",
+       "odd": "2.59"
+      },
+      {
+       "value": "Away -1.5",
+       "odd": "1.39"
+      },
+      {
+       "value": "Home +3",
+       "odd": "2.03"
+      },
+      {
+       "value": "Away +3",
+       "odd": "1.73"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "2.23"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.56"
+      },
+      {
+       "value": "Home -2.5",
+       "odd": "2.59"
+      },
+      {
+       "value": "Away -2.5",
+       "odd": "1.39"
+      },
+      {
+       "value": "Home +2.5",
+       "odd": "2.07"
+      },
+      {
+       "value": "Away +2.5",
+       "odd": "1.68"
+      },
+      {
+       "value": "Home -3.5",
+       "odd": "2.53"
+      },
+      {
+       "value": "Away -3.5",
+       "odd": "1.41"
+      },
+      {
+       "value": "Home +4",
+       "odd": "1.88"
+      },
+      {
+       "value": "Away +4",
+       "odd": "1.85"
+      },
+      {
+       "value": "Home +3.5",
+       "odd": "1.96"
+      },
+      {
+       "value": "Away +3.5",
+       "odd": "1.80"
+      },
+      {
+       "value": "Home +4.5",
+       "odd": "1.88"
+      },
+      {
+       "value": "Away +4.5",
+       "odd": "1.96"
+      },
+      {
+       "value": "Home +5.5",
+       "odd": "1.69"
+      },
+      {
+       "value": "Away +5.5",
+       "odd": "2.01"
+      },
+      {
+       "value": "Home +6.5",
+       "odd": "1.58"
+      },
+      {
+       "value": "Away +6.5",
+       "odd": "2.13"
+      },
+      {
+       "value": "Home +7.5",
+       "odd": "1.50"
+      },
+      {
+       "value": "Away +7.5",
+       "odd": "2.28"
+      },
+      {
+       "value": "Home +5",
+       "odd": "1.75"
+      },
+      {
+       "value": "Away +5",
+       "odd": "1.95"
+      },
+      {
+       "value": "Home +6",
+       "odd": "1.63"
+      },
+      {
+       "value": "Away +6",
+       "odd": "2.08"
+      },
+      {
+       "value": "Home +7",
+       "odd": "1.53"
+      },
+      {
+       "value": "Away +7",
+       "odd": "2.21"
+      },
+      {
+       "value": "Home +8.5",
+       "odd": "1.35"
+      },
+      {
+       "value": "Away +8.5",
+       "odd": "2.77"
+      }
+     ],
+     "Over/Under": [
+      {
+       "value": "Over 177.5",
+       "odd": "1.46"
+      },
+      {
+       "value": "Under 177.5",
+       "odd": "2.40"
+      },
+      {
+       "value": "Over 178.5",
+       "odd": "1.57"
+      },
+      {
+       "value": "Under 178.5",
+       "odd": "2.14"
+      },
+      {
+       "value": "Over 179.5",
+       "odd": "1.65"
+      },
+      {
+       "value": "Under 179.5",
+       "odd": "2.04"
+      },
+      {
+       "value": "Over 182.5",
+       "odd": "1.92"
+      },
+      {
+       "value": "Under 182.5",
+       "odd": "1.92"
+      },
+      {
+       "value": "Over 183.5",
+       "odd": "1.96"
+      },
+      {
+       "value": "Under 183.5",
+       "odd": "1.78"
+      },
+      {
+       "value": "Over 184.5",
+       "odd": "2.02"
+      },
+      {
+       "value": "Under 184.5",
+       "odd": "1.70"
+      },
+      {
+       "value": "Over 187.5",
+       "odd": "2.40"
+      },
+      {
+       "value": "Under 187.5",
+       "odd": "1.46"
+      },
+      {
+       "value": "Over 180.5",
+       "odd": "1.72"
+      },
+      {
+       "value": "Under 180.5",
+       "odd": "1.99"
+      },
+      {
+       "value": "Over 185.5",
+       "odd": "2.09"
+      },
+      {
+       "value": "Under 185.5",
+       "odd": "1.62"
+      },
+      {
+       "value": "Over 179",
+       "odd": "1.60"
+      },
+      {
+       "value": "Under 179",
+       "odd": "2.10"
+      },
+      {
+       "value": "Over 180",
+       "odd": "1.68"
+      },
+      {
+       "value": "Under 180",
+       "odd": "2.02"
+      },
+      {
+       "value": "Over 181",
+       "odd": "1.77"
+      },
+      {
+       "value": "Under 181",
+       "odd": "1.95"
+      },
+      {
+       "value": "Over 181.5",
+       "odd": "1.81"
+      },
+      {
+       "value": "Under 181.5",
+       "odd": "1.93"
+      },
+      {
+       "value": "Over 186.5",
+       "odd": "2.15"
+      },
+      {
+       "value": "Under 186.5",
+       "odd": "1.56"
+      },
+      {
+       "value": "Over 182",
+       "odd": "1.86"
+      },
+      {
+       "value": "Under 182",
+       "odd": "1.89"
+      },
+      {
+       "value": "Over 183",
+       "odd": "1.93"
+      },
+      {
+       "value": "Under 183",
+       "odd": "1.83"
+      },
+      {
+       "value": "Over 184",
+       "odd": "1.99"
+      },
+      {
+       "value": "Under 184",
+       "odd": "1.74"
+      },
+      {
+       "value": "Over 185",
+       "odd": "2.05"
+      },
+      {
+       "value": "Under 185",
+       "odd": "1.66"
+      },
+      {
+       "value": "Over 186",
+       "odd": "2.13"
+      },
+      {
+       "value": "Under 186",
+       "odd": "1.58"
+      }
+     ],
+     "Over/Under 1st Half": [
+      {
+       "value": "Over 89.5",
+       "odd": "1.88"
+      },
+      {
+       "value": "Under 89.5",
+       "odd": "1.71"
+      },
+      {
+       "value": "Over 87.5",
+       "odd": "1.81"
+      },
+      {
+       "value": "Under 87.5",
+       "odd": "1.93"
+      },
+      {
+       "value": "Over 88.5",
+       "odd": "1.87"
+      },
+      {
+       "value": "Under 88.5",
+       "odd": "1.87"
+      },
+      {
+       "value": "Over 88",
+       "odd": "1.82"
+      },
+      {
+       "value": "Under 88",
+       "odd": "1.92"
+      },
+      {
+       "value": "Over 89",
+       "odd": "1.92"
+      },
+      {
+       "value": "Under 89",
+       "odd": "1.82"
+      }
+     ],
+     "Over/Under 2nd Half": [
+      {
+       "value": "Over 92.5",
+       "odd": "1.86"
+      },
+      {
+       "value": "Under 92.5",
+       "odd": "1.88"
+      },
+      {
+       "value": "Over 93.5",
+       "odd": "1.90"
+      },
+      {
+       "value": "Under 93.5",
+       "odd": "1.84"
+      },
+      {
+       "value": "Over 93",
+       "odd": "1.91"
+      },
+      {
+       "value": "Under 93",
+       "odd": "1.83"
+      },
+      {
+       "value": "Over 92",
+       "odd": "1.80"
+      },
+      {
+       "value": "Under 92",
+       "odd": "1.95"
+      }
+     ],
+     "1st Half 3Way Result": [
+      {
+       "value": "Home",
+       "odd": "2.36"
+      },
+      {
+       "value": "Draw",
+       "odd": "16.00"
+      },
+      {
+       "value": "Away",
+       "odd": "1.65"
+      }
+     ],
+     "Asian Handicap First Half": [
+      {
+       "value": "Home +0",
+       "odd": "2.02"
+      },
+      {
+       "value": "Away +0",
+       "odd": "1.74"
+      },
+      {
+       "value": "Home +1",
+       "odd": "1.96"
+      },
+      {
+       "value": "Away +1",
+       "odd": "1.79"
+      },
+      {
+       "value": "Home +2",
+       "odd": "1.88"
+      },
+      {
+       "value": "Away +2",
+       "odd": "1.86"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.96"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.79"
+      },
+      {
+       "value": "Home +2.5",
+       "odd": "1.82"
+      },
+      {
+       "value": "Away +2.5",
+       "odd": "1.92"
+      }
+     ],
+     "Asian Handicap 2nd Qtr": [
+      {
+       "value": "Home/Draw",
+       "odd": "2.06"
+      },
+      {
+       "value": "Draw/Away",
+       "odd": "1.50"
+      }
+     ],
+     "Asian Handicap 3rd Qtr": [
+      {
+       "value": "Home/Draw",
+       "odd": "1.95"
+      },
+      {
+       "value": "Draw/Away",
+       "odd": "1.57"
+      }
+     ],
+     "Asian Handicap 4th Qtr": [
+      {
+       "value": "Home -1",
+       "odd": "2.16"
+      },
+      {
+       "value": "Away -1",
+       "odd": "1.65"
+      },
+      {
+       "value": "Home +0",
+       "odd": "1.98"
+      },
+      {
+       "value": "Away +0",
+       "odd": "1.77"
+      },
+      {
+       "value": "Home +1",
+       "odd": "1.82"
+      },
+      {
+       "value": "Away +1",
+       "odd": "1.92"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.75"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "2.01"
+      }
+     ],
+     "3Way Result - 1st Qtr": [
+      {
+       "value": "Home",
+       "odd": "2.18"
+      },
+      {
+       "value": "Draw",
+       "odd": "14.00"
+      },
+      {
+       "value": "Away",
+       "odd": "1.78"
+      }
+     ],
+     "3Way Result - 2nd Qtr": [
+      {
+       "value": "Home",
+       "odd": "2.22"
+      },
+      {
+       "value": "Draw",
+       "odd": "14.00"
+      },
+      {
+       "value": "Away",
+       "odd": "1.76"
+      }
+     ],
+     "3Way Result - 3rd Qtr": [
+      {
+       "value": "Home",
+       "odd": "2.19"
+      },
+      {
+       "value": "Draw",
+       "odd": "13.70"
+      },
+      {
+       "value": "Away",
+       "odd": "1.78"
+      }
+     ],
+     "Over/Under 1st Qtr": [
+      {
+       "value": "Over 44.5",
+       "odd": "1.88"
+      },
+      {
+       "value": "Under 44.5",
+       "odd": "1.86"
+      },
+      {
+       "value": "Over 43.5",
+       "odd": "1.62"
+      },
+      {
+       "value": "Under 43.5",
+       "odd": "2.00"
+      },
+      {
+       "value": "Over 44",
+       "odd": "1.81"
+      },
+      {
+       "value": "Under 44",
+       "odd": "1.93"
+      },
+      {
+       "value": "Over 45",
+       "odd": "1.96"
+      },
+      {
+       "value": "Under 45",
+       "odd": "1.79"
+      },
+      {
+       "value": "Over 45.5",
+       "odd": "1.95"
+      },
+      {
+       "value": "Under 45.5",
+       "odd": "1.65"
+      }
+     ],
+     "Over/Under 2nd Qtr": [
+      {
+       "value": "Over 44.5",
+       "odd": "1.98"
+      },
+      {
+       "value": "Under 44.5",
+       "odd": "1.77"
+      },
+      {
+       "value": "Over 42.5",
+       "odd": "1.76"
+      },
+      {
+       "value": "Under 42.5",
+       "odd": "2.00"
+      },
+      {
+       "value": "Over 43",
+       "odd": "1.81"
+      },
+      {
+       "value": "Under 43",
+       "odd": "1.93"
+      },
+      {
+       "value": "Over 43.5",
+       "odd": "1.83"
+      },
+      {
+       "value": "Under 43.5",
+       "odd": "1.91"
+      },
+      {
+       "value": "Over 44",
+       "odd": "1.90"
+      },
+      {
+       "value": "Under 44",
+       "odd": "1.84"
+      }
+     ],
+     "Over/Under 3rd Qtr": [
+      {
+       "value": "Over 45.5",
+       "odd": "1.78"
+      },
+      {
+       "value": "Under 45.5",
+       "odd": "1.97"
+      },
+      {
+       "value": "Over 46",
+       "odd": "1.83"
+      },
+      {
+       "value": "Under 46",
+       "odd": "1.91"
+      },
+      {
+       "value": "Over 46.5",
+       "odd": "1.90"
+      },
+      {
+       "value": "Under 46.5",
+       "odd": "1.84"
+      },
+      {
+       "value": "Over 47",
+       "odd": "2.00"
+      },
+      {
+       "value": "Under 47",
+       "odd": "1.76"
+      }
+     ],
+     "Over/Under 4th Qtr": [
+      {
+       "value": "Over 45.5",
+       "odd": "1.78"
+      },
+      {
+       "value": "Under 45.5",
+       "odd": "1.97"
+      },
+      {
+       "value": "Over 46",
+       "odd": "1.85"
+      },
+      {
+       "value": "Under 46",
+       "odd": "1.89"
+      },
+      {
+       "value": "Over 46.5",
+       "odd": "1.91"
+      },
+      {
+       "value": "Under 46.5",
+       "odd": "1.83"
+      },
+      {
+       "value": "Over 47",
+       "odd": "1.96"
+      },
+      {
+       "value": "Under 47",
+       "odd": "1.79"
+      }
+     ],
+     "Asian Handicap 1st Qtr": [
+      {
+       "value": "Home +0",
+       "odd": "2.06"
+      },
+      {
+       "value": "Away +0",
+       "odd": "1.71"
+      },
+      {
+       "value": "Home +1",
+       "odd": "1.87"
+      },
+      {
+       "value": "Away +1",
+       "odd": "1.87"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.78"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.97"
+      }
+     ],
+     "Asian Handicap (2nd Half)": [
+      {
+       "value": "Home +0",
+       "odd": "2.02"
+      },
+      {
+       "value": "Away +0",
+       "odd": "1.74"
+      },
+      {
+       "value": "Home +1",
+       "odd": "1.94"
+      },
+      {
+       "value": "Away +1",
+       "odd": "1.81"
+      },
+      {
+       "value": "Home +2",
+       "odd": "1.83"
+      },
+      {
+       "value": "Away +2",
+       "odd": "1.91"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.89"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.85"
+      }
+     ]
+    }
+   },
+   "odds_sharp": {
+    "bookmaker": "Betfair",
+    "bets": {
+     "Home/Away": [
+      {
+       "value": "Home",
+       "odd": "2.55"
+      },
+      {
+       "value": "Away",
+       "odd": "1.50"
+      }
+     ],
+     "Asian Handicap": [
+      {
+       "value": "Home +2.5",
+       "odd": "2.00"
+      },
+      {
+       "value": "Away +2.5",
+       "odd": "1.73"
+      },
+      {
+       "value": "Home +3.5",
+       "odd": "2.00"
+      },
+      {
+       "value": "Away +3.5",
+       "odd": "1.73"
+      },
+      {
+       "value": "Home +4.5",
+       "odd": "1.73"
+      },
+      {
+       "value": "Away +4.5",
+       "odd": "2.00"
+      }
+     ],
+     "Over/Under 1st Half": [
+      {
+       "value": "Over 88.5",
+       "odd": "1.91"
+      },
+      {
+       "value": "Under 88.5",
+       "odd": "1.80"
+      }
+     ],
+     "Asian Handicap First Half": [
+      {
+       "value": "Home +0.5",
+       "odd": "1.91"
+      },
+      {
+       "value": "Away +0.5",
+       "odd": "1.80"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.91"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.80"
+      }
+     ],
+     "Asian Handicap 1st Qtr": [
+      {
+       "value": "Home +0.5",
+       "odd": "2.00"
+      },
+      {
+       "value": "Away +0.5",
+       "odd": "1.73"
+      }
+     ]
+    }
+   },
+   "bookmakers_available": [
+    "Marathon Bet",
+    "1xBet",
+    "Betano",
+    "WilliamHill",
+    "Bet365",
+    "Betfair",
+    "BetVictor",
+    "SBO"
+   ],
+   "odds_books": {
+    "Marathon Bet": {
+     "Home/Away": [
+      {
+       "value": "Home",
+       "odd": "2.52"
+      },
+      {
+       "value": "Away",
+       "odd": "1.52"
+      }
+     ],
+     "Asian Handicap": [
+      {
+       "value": "Home -1",
+       "odd": "2.55"
+      },
+      {
+       "value": "Away -1",
+       "odd": "1.41"
+      },
+      {
+       "value": "Home -3",
+       "odd": "2.74"
+      },
+      {
+       "value": "Away -3",
+       "odd": "1.28"
+      },
+      {
+       "value": "Home -2",
+       "odd": "2.78"
+      },
+      {
+       "value": "Away -2",
+       "odd": "1.34"
+      },
+      {
+       "value": "Home +1",
+       "odd": "2.27"
+      },
+      {
+       "value": "Away +1",
+       "odd": "1.53"
+      },
+      {
+       "value": "Home +2",
+       "odd": "2.16"
+      },
+      {
+       "value": "Away +2",
+       "odd": "1.61"
+      },
+      {
+       "value": "Home -1.5",
+       "odd": "2.59"
+      },
+      {
+       "value": "Away -1.5",
+       "odd": "1.39"
+      },
+      {
+       "value": "Away -4",
+       "odd": "1.24"
+      },
+      {
+       "value": "Home +3",
+       "odd": "2.03"
+      },
+      {
+       "value": "Away +3",
+       "odd": "1.73"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "2.23"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.56"
+      },
+      {
+       "value": "Home -2.5",
+       "odd": "2.59"
+      },
+      {
+       "value": "Away -2.5",
+       "odd": "1.32"
+      },
+      {
+       "value": "Home +2.5",
+       "odd": "2.07"
+      },
+      {
+       "value": "Away +2.5",
+       "odd": "1.68"
+      },
+      {
+       "value": "Away -3.5",
+       "odd": "1.27"
+      },
+      {
+       "value": "Home +4",
+       "odd": "1.88"
+      },
+      {
+       "value": "Away +4",
+       "odd": "1.85"
+      },
+      {
+       "value": "Away -5",
+       "odd": "1.19"
+      },
+      {
+       "value": "Away -6",
+       "odd": "1.16"
+      },
+      {
+       "value": "Away -4.5",
+       "odd": "1.22"
+      },
+      {
+       "value": "Away -5.5",
+       "odd": "1.18"
+      },
+      {
+       "value": "Home +3.5",
+       "odd": "1.96"
+      },
+      {
+       "value": "Away +3.5",
+       "odd": "1.80"
+      },
+      {
+       "value": "Home +4.5",
+       "odd": "1.82"
+      },
+      {
+       "value": "Away +4.5",
+       "odd": "1.89"
+      },
+      {
+       "value": "Home +5.5",
+       "odd": "1.69"
+      },
+      {
+       "value": "Away +5.5",
+       "odd": "2.01"
+      },
+      {
+       "value": "Away -6.5",
+       "odd": "1.19"
+      },
+      {
+       "value": "Away -7",
+       "odd": "1.16"
+      },
+      {
+       "value": "Home +6.5",
+       "odd": "1.58"
+      },
+      {
+       "value": "Away +6.5",
+       "odd": "2.13"
+      },
+      {
+       "value": "Home +7.5",
+       "odd": "1.50"
+      },
+      {
+       "value": "Away +7.5",
+       "odd": "2.28"
+      },
+      {
+       "value": "Home +10.5",
+       "odd": "1.31"
+      },
+      {
+       "value": "Home +5",
+       "odd": "1.75"
+      },
+      {
+       "value": "Away +5",
+       "odd": "1.95"
+      },
+      {
+       "value": "Home +6",
+       "odd": "1.63"
+      },
+      {
+       "value": "Away +6",
+       "odd": "2.08"
+      },
+      {
+       "value": "Home +7",
+       "odd": "1.53"
+      },
+      {
+       "value": "Away +7",
+       "odd": "2.21"
+      },
+      {
+       "value": "Home +8",
+       "odd": "1.45"
+      },
+      {
+       "value": "Home +8.5",
+       "odd": "1.43"
+      },
+      {
+       "value": "Home +9",
+       "odd": "1.39"
+      },
+      {
+       "value": "Home +9.5",
+       "odd": "1.36"
+      },
+      {
+       "value": "Home +10",
+       "odd": "1.33"
+      },
+      {
+       "value": "Home +11",
+       "odd": "1.27"
+      },
+      {
+       "value": "Home +11.5",
+       "odd": "1.26"
+      }
+     ],
+     "Asian Handicap First Half": [
+      {
+       "value": "Home +0",
+       "odd": "2.02"
+      },
+      {
+       "value": "Away +0",
+       "odd": "1.74"
+      },
+      {
+       "value": "Home +1",
+       "odd": "1.96"
+      },
+      {
+       "value": "Away +1",
+       "odd": "1.79"
+      },
+      {
+       "value": "Home +2",
+       "odd": "1.88"
+      },
+      {
+       "value": "Away +2",
+       "odd": "1.86"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.96"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.79"
+      },
+      {
+       "value": "Home +2.5",
+       "odd": "1.82"
+      },
+      {
+       "value": "Away +2.5",
+       "odd": "1.92"
+      }
+     ],
+     "Asian Handicap 2nd Qtr": [
+      {
+       "value": "Home/Draw",
+       "odd": "2.06"
+      },
+      {
+       "value": "Draw/Away",
+       "odd": "1.50"
+      }
+     ],
+     "Asian Handicap 3rd Qtr": [
+      {
+       "value": "Home/Draw",
+       "odd": "1.95"
+      },
+      {
+       "value": "Draw/Away",
+       "odd": "1.57"
+      }
+     ],
+     "Asian Handicap 4th Qtr": [
+      {
+       "value": "Home -1",
+       "odd": "2.16"
+      },
+      {
+       "value": "Away -1",
+       "odd": "1.65"
+      },
+      {
+       "value": "Home +0",
+       "odd": "1.98"
+      },
+      {
+       "value": "Away +0",
+       "odd": "1.77"
+      },
+      {
+       "value": "Home +1",
+       "odd": "1.82"
+      },
+      {
+       "value": "Away +1",
+       "odd": "1.92"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.75"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "2.01"
+      }
+     ],
+     "Asian Handicap 1st Qtr": [
+      {
+       "value": "Home +0",
+       "odd": "2.06"
+      },
+      {
+       "value": "Away +0",
+       "odd": "1.71"
+      },
+      {
+       "value": "Home +1",
+       "odd": "1.87"
+      },
+      {
+       "value": "Away +1",
+       "odd": "1.87"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.78"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.97"
+      }
+     ],
+     "Asian Handicap (2nd Half)": [
+      {
+       "value": "Home +0",
+       "odd": "2.02"
+      },
+      {
+       "value": "Away +0",
+       "odd": "1.74"
+      },
+      {
+       "value": "Home +1",
+       "odd": "1.94"
+      },
+      {
+       "value": "Away +1",
+       "odd": "1.81"
+      },
+      {
+       "value": "Home +2",
+       "odd": "1.83"
+      },
+      {
+       "value": "Away +2",
+       "odd": "1.91"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.89"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.85"
+      }
+     ]
+    },
+    "1xBet": {
+     "Home/Away": [
+      {
+       "value": "Home",
+       "odd": "2.55"
+      },
+      {
+       "value": "Away",
+       "odd": "1.54"
+      }
+     ],
+     "Asian Handicap": [
+      {
+       "value": "Home -1",
+       "odd": "2.55"
+      },
+      {
+       "value": "Away -1",
+       "odd": "1.41"
+      },
+      {
+       "value": "Home -3",
+       "odd": "2.74"
+      },
+      {
+       "value": "Away -3",
+       "odd": "1.35"
+      },
+      {
+       "value": "Home -2",
+       "odd": "2.78"
+      },
+      {
+       "value": "Away -2",
+       "odd": "1.34"
+      },
+      {
+       "value": "Home +1",
+       "odd": "2.27"
+      },
+      {
+       "value": "Away +1",
+       "odd": "1.53"
+      },
+      {
+       "value": "Home +2",
+       "odd": "2.16"
+      },
+      {
+       "value": "Away +2",
+       "odd": "1.61"
+      },
+      {
+       "value": "Home -1.5",
+       "odd": "2.59"
+      },
+      {
+       "value": "Away -1.5",
+       "odd": "1.39"
+      },
+      {
+       "value": "Home +3",
+       "odd": "2.03"
+      },
+      {
+       "value": "Away +3",
+       "odd": "1.73"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "2.23"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.56"
+      },
+      {
+       "value": "Home -2.5",
+       "odd": "2.59"
+      },
+      {
+       "value": "Away -2.5",
+       "odd": "1.39"
+      },
+      {
+       "value": "Home +2.5",
+       "odd": "2.07"
+      },
+      {
+       "value": "Away +2.5",
+       "odd": "1.68"
+      },
+      {
+       "value": "Home -3.5",
+       "odd": "2.53"
+      },
+      {
+       "value": "Away -3.5",
+       "odd": "1.41"
+      },
+      {
+       "value": "Home +4",
+       "odd": "1.88"
+      },
+      {
+       "value": "Away +4",
+       "odd": "1.85"
+      },
+      {
+       "value": "Home +3.5",
+       "odd": "1.96"
+      },
+      {
+       "value": "Away +3.5",
+       "odd": "1.80"
+      },
+      {
+       "value": "Home +4.5",
+       "odd": "1.88"
+      },
+      {
+       "value": "Away +4.5",
+       "odd": "1.96"
+      },
+      {
+       "value": "Home +5.5",
+       "odd": "1.69"
+      },
+      {
+       "value": "Away +5.5",
+       "odd": "2.01"
+      },
+      {
+       "value": "Home +6.5",
+       "odd": "1.58"
+      },
+      {
+       "value": "Away +6.5",
+       "odd": "2.13"
+      },
+      {
+       "value": "Home +7.5",
+       "odd": "1.50"
+      },
+      {
+       "value": "Away +7.5",
+       "odd": "2.28"
+      },
+      {
+       "value": "Home +5",
+       "odd": "1.75"
+      },
+      {
+       "value": "Away +5",
+       "odd": "1.95"
+      },
+      {
+       "value": "Home +6",
+       "odd": "1.63"
+      },
+      {
+       "value": "Away +6",
+       "odd": "2.08"
+      },
+      {
+       "value": "Home +7",
+       "odd": "1.53"
+      },
+      {
+       "value": "Away +7",
+       "odd": "2.21"
+      },
+      {
+       "value": "Home +8.5",
+       "odd": "1.35"
+      },
+      {
+       "value": "Away +8.5",
+       "odd": "2.77"
+      }
+     ],
+     "Asian Handicap First Half": [
+      {
+       "value": "Home +0",
+       "odd": "2.02"
+      },
+      {
+       "value": "Away +0",
+       "odd": "1.74"
+      },
+      {
+       "value": "Home +1",
+       "odd": "1.96"
+      },
+      {
+       "value": "Away +1",
+       "odd": "1.79"
+      },
+      {
+       "value": "Home +2",
+       "odd": "1.88"
+      },
+      {
+       "value": "Away +2",
+       "odd": "1.86"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.96"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.79"
+      },
+      {
+       "value": "Home +2.5",
+       "odd": "1.82"
+      },
+      {
+       "value": "Away +2.5",
+       "odd": "1.92"
+      }
+     ],
+     "Asian Handicap 2nd Qtr": [
+      {
+       "value": "Home/Draw",
+       "odd": "2.06"
+      },
+      {
+       "value": "Draw/Away",
+       "odd": "1.50"
+      }
+     ],
+     "Asian Handicap 3rd Qtr": [
+      {
+       "value": "Home/Draw",
+       "odd": "1.95"
+      },
+      {
+       "value": "Draw/Away",
+       "odd": "1.57"
+      }
+     ],
+     "Asian Handicap 4th Qtr": [
+      {
+       "value": "Home -1",
+       "odd": "2.16"
+      },
+      {
+       "value": "Away -1",
+       "odd": "1.65"
+      },
+      {
+       "value": "Home +0",
+       "odd": "1.98"
+      },
+      {
+       "value": "Away +0",
+       "odd": "1.77"
+      },
+      {
+       "value": "Home +1",
+       "odd": "1.82"
+      },
+      {
+       "value": "Away +1",
+       "odd": "1.92"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.75"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "2.01"
+      }
+     ],
+     "Asian Handicap 1st Qtr": [
+      {
+       "value": "Home +0",
+       "odd": "2.06"
+      },
+      {
+       "value": "Away +0",
+       "odd": "1.71"
+      },
+      {
+       "value": "Home +1",
+       "odd": "1.87"
+      },
+      {
+       "value": "Away +1",
+       "odd": "1.87"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.78"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.97"
+      }
+     ],
+     "Asian Handicap (2nd Half)": [
+      {
+       "value": "Home +0",
+       "odd": "2.02"
+      },
+      {
+       "value": "Away +0",
+       "odd": "1.74"
+      },
+      {
+       "value": "Home +1",
+       "odd": "1.94"
+      },
+      {
+       "value": "Away +1",
+       "odd": "1.81"
+      },
+      {
+       "value": "Home +2",
+       "odd": "1.83"
+      },
+      {
+       "value": "Away +2",
+       "odd": "1.91"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.89"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.85"
+      }
+     ]
+    },
+    "Betano": {
+     "Home/Away": [
+      {
+       "value": "Home",
+       "odd": "2.42"
+      },
+      {
+       "value": "Away",
+       "odd": "1.55"
+      }
+     ],
+     "Asian Handicap": [
+      {
+       "value": "Home -1.5",
+       "odd": "2.57"
+      },
+      {
+       "value": "Away -1.5",
+       "odd": "1.47"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "2.20"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.62"
+      },
+      {
+       "value": "Home -2.5",
+       "odd": "2.75"
+      },
+      {
+       "value": "Away -2.5",
+       "odd": "1.39"
+      },
+      {
+       "value": "Home +2.5",
+       "odd": "2.07"
+      },
+      {
+       "value": "Away +2.5",
+       "odd": "1.70"
+      },
+      {
+       "value": "Home -3.5",
+       "odd": "3.00"
+      },
+      {
+       "value": "Away -3.5",
+       "odd": "1.33"
+      },
+      {
+       "value": "Home -4.5",
+       "odd": "3.25"
+      },
+      {
+       "value": "Away -4.5",
+       "odd": "1.28"
+      },
+      {
+       "value": "Home -5.5",
+       "odd": "3.55"
+      },
+      {
+       "value": "Away -5.5",
+       "odd": "1.24"
+      },
+      {
+       "value": "Home +3.5",
+       "odd": "1.93"
+      },
+      {
+       "value": "Away +3.5",
+       "odd": "1.82"
+      },
+      {
+       "value": "Home +4.5",
+       "odd": "1.80"
+      },
+      {
+       "value": "Away +4.5",
+       "odd": "1.93"
+      },
+      {
+       "value": "Home +5.5",
+       "odd": "1.70"
+      },
+      {
+       "value": "Away +5.5",
+       "odd": "2.07"
+      },
+      {
+       "value": "Home -6.5",
+       "odd": "3.90"
+      },
+      {
+       "value": "Away -6.5",
+       "odd": "1.21"
+      },
+      {
+       "value": "Home -9.5",
+       "odd": "4.60"
+      },
+      {
+       "value": "Away -9.5",
+       "odd": "1.15"
+      },
+      {
+       "value": "Home -8.5",
+       "odd": "4.20"
+      },
+      {
+       "value": "Away -8.5",
+       "odd": "1.18"
+      },
+      {
+       "value": "Home -7.5",
+       "odd": "4.25"
+      },
+      {
+       "value": "Away -7.5",
+       "odd": "1.18"
+      },
+      {
+       "value": "Home +6.5",
+       "odd": "1.62"
+      },
+      {
+       "value": "Away +6.5",
+       "odd": "2.22"
+      },
+      {
+       "value": "Home +7.5",
+       "odd": "1.52"
+      },
+      {
+       "value": "Away +7.5",
+       "odd": "2.35"
+      },
+      {
+       "value": "Home +10.5",
+       "odd": "1.33"
+      },
+      {
+       "value": "Away +10.5",
+       "odd": "3.00"
+      },
+      {
+       "value": "Home +8.5",
+       "odd": "1.45"
+      },
+      {
+       "value": "Away +8.5",
+       "odd": "2.55"
+      },
+      {
+       "value": "Home +9.5",
+       "odd": "1.39"
+      },
+      {
+       "value": "Away +9.5",
+       "odd": "2.75"
+      },
+      {
+       "value": "Home +11.5",
+       "odd": "1.29"
+      },
+      {
+       "value": "Away +11.5",
+       "odd": "3.25"
+      },
+      {
+       "value": "Home +12.5",
+       "odd": "1.25"
+      },
+      {
+       "value": "Away +12.5",
+       "odd": "3.50"
+      },
+      {
+       "value": "Home +13.5",
+       "odd": "1.21"
+      },
+      {
+       "value": "Away +13.5",
+       "odd": "3.85"
+      },
+      {
+       "value": "Home +14.5",
+       "odd": "1.18"
+      },
+      {
+       "value": "Away +14.5",
+       "odd": "4.20"
+      }
+     ],
+     "Asian Handicap First Half": [
+      {
+       "value": "Home -1.5",
+       "odd": "2.47"
+      },
+      {
+       "value": "Away -1.5",
+       "odd": "1.45"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.93"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.78"
+      },
+      {
+       "value": "Home -2.5",
+       "odd": "2.62"
+      },
+      {
+       "value": "Away -2.5",
+       "odd": "1.40"
+      },
+      {
+       "value": "Home +2.5",
+       "odd": "1.78"
+      },
+      {
+       "value": "Away +2.5",
+       "odd": "1.93"
+      },
+      {
+       "value": "Home -3.5",
+       "odd": "2.80"
+      },
+      {
+       "value": "Away -3.5",
+       "odd": "1.40"
+      },
+      {
+       "value": "Home +3.5",
+       "odd": "1.67"
+      },
+      {
+       "value": "Away +3.5",
+       "odd": "2.07"
+      },
+      {
+       "value": "Home +4.5",
+       "odd": "1.55"
+      },
+      {
+       "value": "Away +4.5",
+       "odd": "2.22"
+      },
+      {
+       "value": "Home +5.5",
+       "odd": "1.45"
+      },
+      {
+       "value": "Away +5.5",
+       "odd": "2.45"
+      },
+      {
+       "value": "Home +6.5",
+       "odd": "1.38"
+      },
+      {
+       "value": "Away +6.5",
+       "odd": "2.72"
+      }
+     ],
+     "Asian Handicap 4th Qtr": [
+      {
+       "value": "Home +1.5",
+       "odd": "1.75"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "2.05"
+      }
+     ],
+     "Asian Handicap 1st Qtr": [
+      {
+       "value": "Home -1.5",
+       "odd": "2.50"
+      },
+      {
+       "value": "Away -1.5",
+       "odd": "1.47"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.78"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.93"
+      },
+      {
+       "value": "Home -2.5",
+       "odd": "2.67"
+      },
+      {
+       "value": "Away -2.5",
+       "odd": "1.39"
+      },
+      {
+       "value": "Home +2.5",
+       "odd": "1.62"
+      },
+      {
+       "value": "Away +2.5",
+       "odd": "2.15"
+      },
+      {
+       "value": "Home +3.5",
+       "odd": "1.47"
+      },
+      {
+       "value": "Away +3.5",
+       "odd": "2.40"
+      },
+      {
+       "value": "Home +4.5",
+       "odd": "1.38"
+      },
+      {
+       "value": "Away +4.5",
+       "odd": "2.72"
+      }
+     ],
+     "Asian Handicap (2nd Half)": [
+      {
+       "value": "Home +1.5",
+       "odd": "1.88"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.85"
+      }
+     ],
+     "Home/Away - 1st Half": [
+      {
+       "value": "Home",
+       "odd": "2.25"
+      },
+      {
+       "value": "Away",
+       "odd": "1.60"
+      }
+     ],
+     "Home/Away - 2nd Half": [
+      {
+       "value": "Home",
+       "odd": "2.18"
+      },
+      {
+       "value": "Away",
+       "odd": "1.67"
+      }
+     ],
+     "Home/Away - 1st Qtr": [
+      {
+       "value": "Home",
+       "odd": "2.12"
+      },
+      {
+       "value": "Away",
+       "odd": "1.67"
+      }
+     ],
+     "Home/Away - 2nd Qtr": [
+      {
+       "value": "Home",
+       "odd": "2.12"
+      },
+      {
+       "value": "Away",
+       "odd": "1.70"
+      }
+     ],
+     "Home/Away - 3rd Qtr": [
+      {
+       "value": "Home",
+       "odd": "2.07"
+      },
+      {
+       "value": "Away",
+       "odd": "1.72"
+      }
+     ],
+     "Home/Away - 4th Qtr": [
+      {
+       "value": "Home",
+       "odd": "2.05"
+      },
+      {
+       "value": "Away",
+       "odd": "1.75"
+      }
+     ]
+    },
+    "WilliamHill": {
+     "Home/Away": [
+      {
+       "value": "Home",
+       "odd": "2.48"
+      },
+      {
+       "value": "Away",
+       "odd": "1.57"
+      }
+     ]
+    },
+    "Bet365": {
+     "Home/Away": [
+      {
+       "value": "Home",
+       "odd": "2.50"
+      },
+      {
+       "value": "Away",
+       "odd": "1.52"
+      }
+     ],
+     "Asian Handicap": [
+      {
+       "value": "Home -1",
+       "odd": "2.60"
+      },
+      {
+       "value": "Away -1",
+       "odd": "1.45"
+      },
+      {
+       "value": "Home -3",
+       "odd": "3.15"
+      },
+      {
+       "value": "Away -3",
+       "odd": "1.33"
+      },
+      {
+       "value": "Home -2",
+       "odd": "2.85"
+      },
+      {
+       "value": "Away -2",
+       "odd": "1.38"
+      },
+      {
+       "value": "Home +1",
+       "odd": "2.35"
+      },
+      {
+       "value": "Away +1",
+       "odd": "1.54"
+      },
+      {
+       "value": "Home +2",
+       "odd": "2.15"
+      },
+      {
+       "value": "Away +2",
+       "odd": "1.62"
+      },
+      {
+       "value": "Home -1.5",
+       "odd": "2.70"
+      },
+      {
+       "value": "Away -1.5",
+       "odd": "1.43"
+      },
+      {
+       "value": "Home -4",
+       "odd": "3.45"
+      },
+      {
+       "value": "Away -4",
+       "odd": "1.27"
+      },
+      {
+       "value": "Home +3",
+       "odd": "2.00"
+      },
+      {
+       "value": "Away +3",
+       "odd": "1.71"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "2.22"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.58"
+      },
+      {
+       "value": "Home -2.5",
+       "odd": "2.90"
+      },
+      {
+       "value": "Away -2.5",
+       "odd": "1.37"
+      },
+      {
+       "value": "Home +2.5",
+       "odd": "2.05"
+      },
+      {
+       "value": "Away +2.5",
+       "odd": "1.68"
+      },
+      {
+       "value": "Home -3.5",
+       "odd": "3.25"
+      },
+      {
+       "value": "Away -3.5",
+       "odd": "1.31"
+      },
+      {
+       "value": "Home +4",
+       "odd": "1.86"
+      },
+      {
+       "value": "Away +4",
+       "odd": "1.86"
+      },
+      {
+       "value": "Home -5",
+       "odd": "3.30"
+      },
+      {
+       "value": "Away -5",
+       "odd": "1.30"
+      },
+      {
+       "value": "Home -4.5",
+       "odd": "3.10"
+      },
+      {
+       "value": "Away -4.5",
+       "odd": "1.34"
+      },
+      {
+       "value": "Home -5.5",
+       "odd": "3.35"
+      },
+      {
+       "value": "Away -5.5",
+       "odd": "1.29"
+      },
+      {
+       "value": "Home +3.5",
+       "odd": "1.90"
+      },
+      {
+       "value": "Away +3.5",
+       "odd": "1.80"
+      },
+      {
+       "value": "Home +4.5",
+       "odd": "1.80"
+      },
+      {
+       "value": "Away +4.5",
+       "odd": "1.90"
+      },
+      {
+       "value": "Home +5.5",
+       "odd": "1.68"
+      },
+      {
+       "value": "Away +5.5",
+       "odd": "2.05"
+      },
+      {
+       "value": "Home -6.5",
+       "odd": "4.40"
+      },
+      {
+       "value": "Away -6.5",
+       "odd": "1.18"
+      },
+      {
+       "value": "Home -22.5",
+       "odd": "15.00"
+      },
+      {
+       "value": "Away -22.5",
+       "odd": "1.01"
+      },
+      {
+       "value": "Home -20.5",
+       "odd": "13.00"
+      },
+      {
+       "value": "Away -20.5",
+       "odd": "1.01"
+      },
+      {
+       "value": "Home -17.5",
+       "odd": "9.50"
+      },
+      {
+       "value": "Away -17.5",
+       "odd": "1.03"
+      },
+      {
+       "value": "Home -15.5",
+       "odd": "9.00"
+      },
+      {
+       "value": "Away -15.5",
+       "odd": "1.04"
+      },
+      {
+       "value": "Home -12.5",
+       "odd": "6.75"
+      },
+      {
+       "value": "Away -12.5",
+       "odd": "1.09"
+      },
+      {
+       "value": "Home -10.5",
+       "odd": "6.50"
+      },
+      {
+       "value": "Away -10.5",
+       "odd": "1.10"
+      },
+      {
+       "value": "Home -7.5",
+       "odd": "4.20"
+      },
+      {
+       "value": "Away -7.5",
+       "odd": "1.20"
+      },
+      {
+       "value": "Home +6.5",
+       "odd": "1.58"
+      },
+      {
+       "value": "Away +6.5",
+       "odd": "2.22"
+      },
+      {
+       "value": "Home +7.5",
+       "odd": "1.52"
+      },
+      {
+       "value": "Away +7.5",
+       "odd": "2.40"
+      },
+      {
+       "value": "Home +10.5",
+       "odd": "1.33"
+      },
+      {
+       "value": "Away +10.5",
+       "odd": "3.10"
+      },
+      {
+       "value": "Home +5",
+       "odd": "1.74"
+      },
+      {
+       "value": "Away +5",
+       "odd": "1.95"
+      },
+      {
+       "value": "Home +6",
+       "odd": "1.62"
+      },
+      {
+       "value": "Away +6",
+       "odd": "2.15"
+      },
+      {
+       "value": "Home +7",
+       "odd": "1.54"
+      },
+      {
+       "value": "Away +7",
+       "odd": "2.35"
+      },
+      {
+       "value": "Home +8",
+       "odd": "1.47"
+      },
+      {
+       "value": "Away +8",
+       "odd": "2.55"
+      },
+      {
+       "value": "Home +8.5",
+       "odd": "1.44"
+      },
+      {
+       "value": "Away +8.5",
+       "odd": "2.62"
+      },
+      {
+       "value": "Home +9",
+       "odd": "1.40"
+      },
+      {
+       "value": "Away +9",
+       "odd": "2.75"
+      },
+      {
+       "value": "Home +9.5",
+       "odd": "1.38"
+      },
+      {
+       "value": "Away +9.5",
+       "odd": "2.80"
+      },
+      {
+       "value": "Home +10",
+       "odd": "1.34"
+      },
+      {
+       "value": "Away +10",
+       "odd": "3.05"
+      },
+      {
+       "value": "Home +11",
+       "odd": "1.29"
+      },
+      {
+       "value": "Away +11",
+       "odd": "3.30"
+      },
+      {
+       "value": "Home +11.5",
+       "odd": "1.28"
+      },
+      {
+       "value": "Away +11.5",
+       "odd": "3.35"
+      },
+      {
+       "value": "Home +12",
+       "odd": "1.25"
+      },
+      {
+       "value": "Away +12",
+       "odd": "3.65"
+      },
+      {
+       "value": "Home +12.5",
+       "odd": "1.18"
+      },
+      {
+       "value": "Away +12.5",
+       "odd": "4.40"
+      },
+      {
+       "value": "Home +14.5",
+       "odd": "1.18"
+      },
+      {
+       "value": "Away +14.5",
+       "odd": "4.40"
+      },
+      {
+       "value": "Home +17.5",
+       "odd": "1.08"
+      },
+      {
+       "value": "Away +17.5",
+       "odd": "7.00"
+      },
+      {
+       "value": "Home +19.5",
+       "odd": "1.07"
+      },
+      {
+       "value": "Away +19.5",
+       "odd": "7.25"
+      },
+      {
+       "value": "Home +22.5",
+       "odd": "1.03"
+      },
+      {
+       "value": "Away +22.5",
+       "odd": "9.75"
+      },
+      {
+       "value": "Home +24.5",
+       "odd": "1.02"
+      },
+      {
+       "value": "Away +24.5",
+       "odd": "10.00"
+      },
+      {
+       "value": "Home +27.5",
+       "odd": "1.01"
+      },
+      {
+       "value": "Away +27.5",
+       "odd": "15.00"
+      }
+     ],
+     "Asian Handicap First Half": [
+      {
+       "value": "Home -0.5",
+       "odd": "2.35"
+      },
+      {
+       "value": "Away -0.5",
+       "odd": "1.54"
+      },
+      {
+       "value": "Home +0.5",
+       "odd": "1.95"
+      },
+      {
+       "value": "Away +0.5",
+       "odd": "1.80"
+      },
+      {
+       "value": "Home -1.5",
+       "odd": "2.40"
+      },
+      {
+       "value": "Away -1.5",
+       "odd": "1.52"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.95"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.80"
+      },
+      {
+       "value": "Home -2.5",
+       "odd": "2.85"
+      },
+      {
+       "value": "Away -2.5",
+       "odd": "1.37"
+      },
+      {
+       "value": "Home +2.5",
+       "odd": "1.66"
+      },
+      {
+       "value": "Away +2.5",
+       "odd": "2.10"
+      },
+      {
+       "value": "Home -3.5",
+       "odd": "2.90"
+      },
+      {
+       "value": "Away -3.5",
+       "odd": "1.36"
+      },
+      {
+       "value": "Home -4.5",
+       "odd": "3.70"
+      },
+      {
+       "value": "Away -4.5",
+       "odd": "1.25"
+      },
+      {
+       "value": "Home -5.5",
+       "odd": "3.70"
+      },
+      {
+       "value": "Away -5.5",
+       "odd": "1.25"
+      },
+      {
+       "value": "Home +3.5",
+       "odd": "1.66"
+      },
+      {
+       "value": "Away +3.5",
+       "odd": "2.10"
+      },
+      {
+       "value": "Home +4.5",
+       "odd": "1.47"
+      },
+      {
+       "value": "Away +4.5",
+       "odd": "2.55"
+      },
+      {
+       "value": "Home +5.5",
+       "odd": "1.45"
+      },
+      {
+       "value": "Away +5.5",
+       "odd": "2.60"
+      },
+      {
+       "value": "Home -6.5",
+       "odd": "4.50"
+      },
+      {
+       "value": "Away -6.5",
+       "odd": "1.16"
+      },
+      {
+       "value": "Home -9.5",
+       "odd": "6.25"
+      },
+      {
+       "value": "Away -9.5",
+       "odd": "1.10"
+      },
+      {
+       "value": "Home -8.5",
+       "odd": "6.25"
+      },
+      {
+       "value": "Away -8.5",
+       "odd": "1.10"
+      },
+      {
+       "value": "Home -7.5",
+       "odd": "4.50"
+      },
+      {
+       "value": "Away -7.5",
+       "odd": "1.16"
+      },
+      {
+       "value": "Home +6.5",
+       "odd": "1.32"
+      },
+      {
+       "value": "Away +6.5",
+       "odd": "3.15"
+      },
+      {
+       "value": "Home +7.5",
+       "odd": "1.31"
+      },
+      {
+       "value": "Away +7.5",
+       "odd": "3.20"
+      },
+      {
+       "value": "Home +10.5",
+       "odd": "1.14"
+      },
+      {
+       "value": "Away +10.5",
+       "odd": "5.00"
+      },
+      {
+       "value": "Home +8.5",
+       "odd": "1.22"
+      },
+      {
+       "value": "Away +8.5",
+       "odd": "3.90"
+      },
+      {
+       "value": "Home +9.5",
+       "odd": "1.22"
+      },
+      {
+       "value": "Away +9.5",
+       "odd": "3.90"
+      },
+      {
+       "value": "Home +11.5",
+       "odd": "1.13"
+      },
+      {
+       "value": "Away +11.5",
+       "odd": "5.25"
+      }
+     ],
+     "Asian Handicap 2nd Qtr": [
+      {
+       "value": "Home/Draw",
+       "odd": "1.86"
+      },
+      {
+       "value": "Home/Away",
+       "odd": "1.03"
+      },
+      {
+       "value": "Draw/Away",
+       "odd": "1.62"
+      }
+     ],
+     "Asian Handicap 1st Qtr": [
+      {
+       "value": "Home +0.5",
+       "odd": "1.95"
+      },
+      {
+       "value": "Away +0.5",
+       "odd": "1.74"
+      },
+      {
+       "value": "Home -1.5",
+       "odd": "2.60"
+      },
+      {
+       "value": "Away -1.5",
+       "odd": "1.45"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.80"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.86"
+      },
+      {
+       "value": "Home -3.5",
+       "odd": "3.35"
+      },
+      {
+       "value": "Away -3.5",
+       "odd": "1.28"
+      },
+      {
+       "value": "Home -5.5",
+       "odd": "4.50"
+      },
+      {
+       "value": "Away -5.5",
+       "odd": "1.16"
+      },
+      {
+       "value": "Home +4.5",
+       "odd": "1.38"
+      },
+      {
+       "value": "Away +4.5",
+       "odd": "2.80"
+      },
+      {
+       "value": "Home +6.5",
+       "odd": "1.23"
+      },
+      {
+       "value": "Away +6.5",
+       "odd": "3.75"
+      }
+     ],
+     "Home/Away - 1st Half": [
+      {
+       "value": "Home",
+       "odd": "2.30"
+      },
+      {
+       "value": "Away",
+       "odd": "1.60"
+      }
+     ],
+     "Home/Away - 1st Qtr": [
+      {
+       "value": "Home",
+       "odd": "2.15"
+      },
+      {
+       "value": "Away",
+       "odd": "1.68"
+      }
+     ]
+    },
+    "Betfair": {
+     "Home/Away": [
+      {
+       "value": "Home",
+       "odd": "2.55"
+      },
+      {
+       "value": "Away",
+       "odd": "1.50"
+      }
+     ],
+     "Asian Handicap": [
+      {
+       "value": "Home +2.5",
+       "odd": "2.00"
+      },
+      {
+       "value": "Away +2.5",
+       "odd": "1.73"
+      },
+      {
+       "value": "Home +3.5",
+       "odd": "2.00"
+      },
+      {
+       "value": "Away +3.5",
+       "odd": "1.73"
+      },
+      {
+       "value": "Home +4.5",
+       "odd": "1.73"
+      },
+      {
+       "value": "Away +4.5",
+       "odd": "2.00"
+      }
+     ],
+     "Asian Handicap First Half": [
+      {
+       "value": "Home +0.5",
+       "odd": "1.91"
+      },
+      {
+       "value": "Away +0.5",
+       "odd": "1.80"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.91"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.80"
+      }
+     ],
+     "Asian Handicap 1st Qtr": [
+      {
+       "value": "Home +0.5",
+       "odd": "2.00"
+      },
+      {
+       "value": "Away +0.5",
+       "odd": "1.73"
+      }
+     ]
+    },
+    "BetVictor": {
+     "Home/Away": [
+      {
+       "value": "Home",
+       "odd": "2.38"
+      },
+      {
+       "value": "Away",
+       "odd": "1.50"
+      }
+     ],
+     "Asian Handicap": [
+      {
+       "value": "Home +2.5",
+       "odd": "1.83"
+      },
+      {
+       "value": "Away +2.5",
+       "odd": "1.91"
+      },
+      {
+       "value": "Home +3.5",
+       "odd": "1.91"
+      },
+      {
+       "value": "Away +3.5",
+       "odd": "1.80"
+      },
+      {
+       "value": "Home +4.5",
+       "odd": "1.80"
+      },
+      {
+       "value": "Away +4.5",
+       "odd": "1.93"
+      }
+     ],
+     "Asian Handicap First Half": [
+      {
+       "value": "Home +0.5",
+       "odd": "1.95"
+      },
+      {
+       "value": "Away +0.5",
+       "odd": "1.80"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.95"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.80"
+      }
+     ],
+     "Asian Handicap 1st Qtr": [
+      {
+       "value": "Home +0.5",
+       "odd": "1.98"
+      },
+      {
+       "value": "Away +0.5",
+       "odd": "1.80"
+      }
+     ],
+     "Home/Away - 1st Half": [
+      {
+       "value": "Home",
+       "odd": "2.20"
+      },
+      {
+       "value": "Away",
+       "odd": "1.62"
+      }
+     ],
+     "Home/Away - 1st Qtr": [
+      {
+       "value": "Home",
+       "odd": "2.00"
+      },
+      {
+       "value": "Away",
+       "odd": "1.65"
+      }
+     ]
+    },
+    "SBO": {
+     "Home/Away": [
+      {
+       "value": "Home",
+       "odd": "2.33"
+      },
+      {
+       "value": "Away",
+       "odd": "1.52"
+      }
+     ],
+     "Asian Handicap": [
+      {
+       "value": "Home +2",
+       "odd": "1.88"
+      },
+      {
+       "value": "Away +2",
+       "odd": "1.81"
+      },
+      {
+       "value": "Home +3",
+       "odd": "1.93"
+      },
+      {
+       "value": "Away +3",
+       "odd": "1.78"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.93"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.78"
+      },
+      {
+       "value": "Home +2.5",
+       "odd": "1.81"
+      },
+      {
+       "value": "Away +2.5",
+       "odd": "1.88"
+      },
+      {
+       "value": "Home +4",
+       "odd": "1.88"
+      },
+      {
+       "value": "Away +4",
+       "odd": "1.81"
+      },
+      {
+       "value": "Home +3.5",
+       "odd": "1.96"
+      },
+      {
+       "value": "Away +3.5",
+       "odd": "1.75"
+      },
+      {
+       "value": "Home +4.5",
+       "odd": "1.81"
+      },
+      {
+       "value": "Away +4.5",
+       "odd": "1.88"
+      },
+      {
+       "value": "Home +5",
+       "odd": "1.78"
+      },
+      {
+       "value": "Away +5",
+       "odd": "1.93"
+      }
+     ],
+     "Asian Handicap First Half": [
+      {
+       "value": "Home +0.5",
+       "odd": "1.93"
+      },
+      {
+       "value": "Away +0.5",
+       "odd": "1.78"
+      },
+      {
+       "value": "Home +1",
+       "odd": "1.96"
+      },
+      {
+       "value": "Away +1",
+       "odd": "1.75"
+      },
+      {
+       "value": "Home +2",
+       "odd": "1.88"
+      },
+      {
+       "value": "Away +2",
+       "odd": "1.81"
+      },
+      {
+       "value": "Home +1.5",
+       "odd": "1.96"
+      },
+      {
+       "value": "Away +1.5",
+       "odd": "1.75"
+      },
+      {
+       "value": "Home +2.5",
+       "odd": "1.81"
+      },
+      {
+       "value": "Away +2.5",
+       "odd": "1.88"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "yesterday_results": [
+  {
+   "id": 513080,
+   "date": "2026-12-08",
+   "home": "Barcelona",
+   "away": "Forca Lleida",
+   "status": "FT",
+   "score_home": 105,
+   "score_away": 75
+  },
+  {
+   "id": 513081,
+   "date": "2026-12-08",
+   "home": "Baskonia",
+   "away": "Obradoiro CAB",
+   "status": "FT",
+   "score_home": 86,
+   "score_away": 77
+  },
+  {
+   "id": 513082,
+   "date": "2026-12-08",
+   "home": "Leyma Coruna",
+   "away": "Real Madrid",
+   "status": "FT",
+   "score_home": 83,
+   "score_away": 104
+  },
+  {
+   "id": 513083,
+   "date": "2026-12-08",
+   "home": "Joventut Badalona",
+   "away": "Valencia",
+   "status": "FT",
+   "score_home": 92,
+   "score_away": 84
+  }
+ ],
+ "standings": [
+  {
+   "team": "Real Madrid",
+   "group": null,
+   "stage": "ACB - Regular Season",
+   "position": 1,
+   "played": 11,
+   "won": 11,
+   "lost": 0,
+   "points_for": 1153,
+   "points_against": 930,
+   "form": null
+  },
+  {
+   "team": "Valencia",
+   "group": null,
+   "stage": "ACB - Regular Season",
+   "position": 2,
+   "played": 11,
+   "won": 8,
+   "lost": 3,
+   "points_for": 1119,
+   "points_against": 1003,
+   "form": null
+  },
+  {
+   "team": "Tenerife",
+   "group": null,
+   "stage": "ACB - Regular Season",
+   "position": 3,
+   "played": 10,
+   "won": 8,
+   "lost": 2,
+   "points_for": 883,
+   "points_against": 797,
+   "form": null
+  },
+  {
+   "team": "Baskonia",
+   "group": null,
+   "stage": "ACB - Regular Season",
+   "position": 4,
+   "played": 11,
+   "won": 7,
+   "lost": 4,
+   "points_for": 1014,
+   "points_against": 946,
+   "form": null
+  },
+  {
+   "team": "Barcelona",
+   "group": null,
+   "stage": "ACB - Regular Season",
+   "position": 5,
+   "played": 11,
+   "won": 7,
+   "lost": 4,
+   "points_for": 1060,
+   "points_against": 1004,
+   "form": null
+  },
+  {
+   "team": "Breogan",
+   "group": null,
+   "stage": "ACB - Regular Season",
+   "position": 6,
+   "played": 10,
+   "won": 6,
+   "lost": 4,
+   "points_for": 1049,
+   "points_against": 1024,
+   "form": null
+  },
+  {
+   "team": "Basket Zaragoza",
+   "group": null,
+   "stage": "ACB - Regular Season",
+   "position": 7,
+   "played": 10,
+   "won": 6,
+   "lost": 4,
+   "points_for": 910,
+   "points_against": 885,
+   "form": null
+  },
+  {
+   "team": "Bilbao",
+   "group": null,
+   "stage": "ACB - Regular Season",
+   "position": 8,
+   "played": 10,
+   "won": 6,
+   "lost": 4,
+   "points_for": 920,
+   "points_against": 914,
+   "form": null
+  },
+  {
+   "team": "Unicaja",
+   "group": null,
+   "stage": "ACB - Regular Season",
+   "position": 9,
+   "played": 10,
+   "won": 5,
+   "lost": 5,
+   "points_for": 884,
+   "points_against": 845,
+   "form": null
+  },
+  {
+   "team": "Basquet Girona",
+   "group": null,
+   "stage": "ACB - Regular Season",
+   "position": 10,
+   "played": 10,
+   "won": 5,
+   "lost": 5,
+   "points_for": 877,
+   "points_against": 938,
+   "form": null
+  },
+  {
+   "team": "Joventut Badalona",
+   "group": null,
+   "stage": "ACB - Regular Season",
+   "position": 11,
+   "played": 11,
+   "won": 4,
+   "lost": 7,
+   "points_for": 982,
+   "points_against": 984,
+   "form": null
+  },
+  {
+   "team": "Murcia",
+   "group": null,
+   "stage": "ACB - Regular Season",
+   "position": 12,
+   "played": 10,
+   "won": 4,
+   "lost": 6,
+   "points_for": 884,
+   "points_against": 902,
+   "form": null
+  },
+  {
+   "team": "Manresa",
+   "group": null,
+   "stage": "ACB - Regular Season",
+   "position": 13,
+   "played": 10,
+   "won": 4,
+   "lost": 6,
+   "points_for": 898,
+   "points_against": 977,
+   "form": null
+  },
+  {
+   "team": "Obradoiro CAB",
+   "group": null,
+   "stage": "ACB - Regular Season",
+   "position": 14,
+   "played": 11,
+   "won": 4,
+   "lost": 7,
+   "points_for": 985,
+   "points_against": 1067,
+   "form": null
+  },
+  {
+   "team": "Leyma Coruna",
+   "group": null,
+   "stage": "ACB - Regular Season",
+   "position": 15,
+   "played": 11,
+   "won": 4,
+   "lost": 7,
+   "points_for": 1019,
+   "points_against": 1118,
+   "form": null
+  },
+  {
+   "team": "San Pablo Burgos",
+   "group": null,
+   "stage": "ACB - Regular Season",
+   "position": 16,
+   "played": 10,
+   "won": 3,
+   "lost": 7,
+   "points_for": 888,
+   "points_against": 916,
+   "form": null
+  },
+  {
+   "team": "MoraBanc Andorra",
+   "group": null,
+   "stage": "ACB - Regular Season",
+   "position": 17,
+   "played": 10,
+   "won": 1,
+   "lost": 9,
+   "points_for": 855,
+   "points_against": 978,
+   "form": null
+  },
+  {
+   "team": "Forca Lleida",
+   "group": null,
+   "stage": "ACB - Regular Season",
+   "position": 18,
+   "played": 11,
+   "won": 1,
+   "lost": 10,
+   "points_for": 995,
+   "points_against": 1147,
+   "form": null
+  }
+ ],
+ "season": "2026-2027",
+ "recent_results": [
+  {
+   "id": 513080,
+   "date": "2026-12-08",
+   "home": "Barcelona",
+   "away": "Forca Lleida",
+   "status": "FT",
+   "score_home": 105,
+   "score_away": 75
+  },
+  {
+   "id": 513081,
+   "date": "2026-12-08",
+   "home": "Baskonia",
+   "away": "Obradoiro CAB",
+   "status": "FT",
+   "score_home": 86,
+   "score_away": 77
+  },
+  {
+   "id": 513082,
+   "date": "2026-12-08",
+   "home": "Leyma Coruna",
+   "away": "Real Madrid",
+   "status": "FT",
+   "score_home": 83,
+   "score_away": 104
+  },
+  {
+   "id": 513083,
+   "date": "2026-12-08",
+   "home": "Joventut Badalona",
+   "away": "Valencia",
+   "status": "FT",
+   "score_home": 92,
+   "score_away": 84
+  },
+  {
+   "id": 513074,
+   "date": "2026-12-06",
+   "home": "Manresa",
+   "away": "Leyma Coruna",
+   "status": "FT",
+   "score_home": 104,
+   "score_away": 83
+  },
+  {
+   "id": 513075,
+   "date": "2026-12-06",
+   "home": "Basquet Girona",
+   "away": "Barcelona",
+   "status": "FT",
+   "score_home": 91,
+   "score_away": 84
+  },
+  {
+   "id": 513076,
+   "date": "2026-12-06",
+   "home": "Real Madrid",
+   "away": "MoraBanc Andorra",
+   "status": "FT",
+   "score_home": 116,
+   "score_away": 78
+  },
+  {
+   "id": 513077,
+   "date": "2026-12-06",
+   "home": "San Pablo Burgos",
+   "away": "Joventut Badalona",
+   "status": "FT",
+   "score_home": 86,
+   "score_away": 78
+  },
+  {
+   "id": 513078,
+   "date": "2026-12-06",
+   "home": "Baskonia",
+   "away": "Murcia",
+   "status": "FT",
+   "score_home": 99,
+   "score_away": 97
+  },
+  {
+   "id": 513079,
+   "date": "2026-12-06",
+   "home": "Unicaja",
+   "away": "Valencia",
+   "status": "FT",
+   "score_home": 87,
+   "score_away": 101
+  }
+ ],
+ "season_results": [
+  {
+   "id": 512990,
+   "date": "2026-09-26T18:00",
+   "home": "Bilbao",
+   "away": "Manresa",
+   "score_home": 107,
+   "score_away": 92
+  },
+  {
+   "id": 512991,
+   "date": "2026-09-26T19:30",
+   "home": "MoraBanc Andorra",
+   "away": "Obradoiro CAB",
+   "score_home": 85,
+   "score_away": 90
+  },
+  {
+   "id": 512992,
+   "date": "2026-09-26T21:00",
+   "home": "Barcelona",
+   "away": "Leyma Coruna",
+   "score_home": 119,
+   "score_away": 101
+  },
+  {
+   "id": 512993,
+   "date": "2026-09-27T12:00",
+   "home": "Breogan",
+   "away": "Joventut Badalona",
+   "score_home": 110,
+   "score_away": 104
+  },
+  {
+   "id": 512994,
+   "date": "2026-09-27T12:30",
+   "home": "San Pablo Burgos",
+   "away": "Baskonia",
+   "score_home": 97,
+   "score_away": 98
+  },
+  {
+   "id": 512995,
+   "date": "2026-09-27T13:00",
+   "home": "Tenerife",
+   "away": "Basket Zaragoza",
+   "score_home": 80,
+   "score_away": 81
+  },
+  {
+   "id": 512996,
+   "date": "2026-09-27T17:00",
+   "home": "Basquet Girona",
+   "away": "Murcia",
+   "score_home": 84,
+   "score_away": 77
+  },
+  {
+   "id": 512997,
+   "date": "2026-09-27T18:00",
+   "home": "Valencia",
+   "away": "Forca Lleida",
+   "score_home": 100,
+   "score_away": 105
+  },
+  {
+   "id": 512998,
+   "date": "2026-09-27T19:00",
+   "home": "Real Madrid",
+   "away": "Unicaja",
+   "score_home": 89,
+   "score_away": 87
+  },
+  {
+   "id": 513000,
+   "date": "2026-10-03T19:30",
+   "home": "Unicaja",
+   "away": "Tenerife",
+   "score_home": 75,
+   "score_away": 80
+  },
+  {
+   "id": 513001,
+   "date": "2026-10-03T21:00",
+   "home": "Manresa",
+   "away": "Breogan",
+   "score_home": 95,
+   "score_away": 101
+  },
+  {
+   "id": 513002,
+   "date": "2026-10-04T12:00",
+   "home": "Forca Lleida",
+   "away": "San Pablo Burgos",
+   "score_home": 81,
+   "score_away": 94
+  },
+  {
+   "id": 513003,
+   "date": "2026-10-04T12:00",
+   "home": "Leyma Coruna",
+   "away": "Bilbao",
+   "score_home": 104,
+   "score_away": 101
+  },
+  {
+   "id": 513004,
+   "date": "2026-10-04T12:30",
+   "home": "Obradoiro CAB",
+   "away": "Real Madrid",
+   "score_home": 107,
+   "score_away": 114
+  },
+  {
+   "id": 513005,
+   "date": "2026-10-04T17:00",
+   "home": "Basket Zaragoza",
+   "away": "Valencia",
+   "score_home": 82,
+   "score_away": 97
+  },
+  {
+   "id": 513006,
+   "date": "2026-10-04T19:00",
+   "home": "Baskonia",
+   "away": "Basquet Girona",
+   "score_home": 118,
+   "score_away": 78
+  },
+  {
+   "id": 513007,
+   "date": "2026-10-04T19:00",
+   "home": "Murcia",
+   "away": "Barcelona",
+   "score_home": 100,
+   "score_away": 94
+  },
+  {
+   "id": 513008,
+   "date": "2026-10-10T18:00",
+   "home": "Leyma Coruna",
+   "away": "Basket Zaragoza",
+   "score_home": 71,
+   "score_away": 92
+  },
+  {
+   "id": 513009,
+   "date": "2026-10-10T19:30",
+   "home": "Unicaja",
+   "away": "MoraBanc Andorra",
+   "score_home": 92,
+   "score_away": 84
+  },
+  {
+   "id": 513010,
+   "date": "2026-10-10T21:00",
+   "home": "Breogan",
+   "away": "Basquet Girona",
+   "score_home": 115,
+   "score_away": 92
+  },
+  {
+   "id": 513011,
+   "date": "2026-10-11T12:00",
+   "home": "Obradoiro CAB",
+   "away": "Forca Lleida",
+   "score_home": 91,
+   "score_away": 89
+  },
+  {
+   "id": 513012,
+   "date": "2026-10-11T12:00",
+   "home": "Real Madrid",
+   "away": "Manresa",
+   "score_home": 120,
+   "score_away": 83
+  },
+  {
+   "id": 513013,
+   "date": "2026-10-11T12:30",
+   "home": "Murcia",
+   "away": "Tenerife",
+   "score_home": 77,
+   "score_away": 90
+  },
+  {
+   "id": 513014,
+   "date": "2026-10-11T17:00",
+   "home": "Baskonia",
+   "away": "Joventut Badalona",
+   "score_home": 93,
+   "score_away": 73
+  },
+  {
+   "id": 513015,
+   "date": "2026-10-11T18:00",
+   "home": "Bilbao",
+   "away": "San Pablo Burgos",
+   "score_home": 96,
+   "score_away": 87
+  },
+  {
+   "id": 513016,
+   "date": "2026-10-11T19:00",
+   "home": "Barcelona",
+   "away": "Valencia",
+   "score_home": 89,
+   "score_away": 86
+  },
+  {
+   "id": 512999,
+   "date": "2026-10-14T20:00",
+   "home": "Joventut Badalona",
+   "away": "MoraBanc Andorra",
+   "score_home": 96,
+   "score_away": 75
+  },
+  {
+   "id": 513017,
+   "date": "2026-10-17T18:00",
+   "home": "Manresa",
+   "away": "Unicaja",
+   "score_home": 72,
+   "score_away": 84
+  },
+  {
+   "id": 513018,
+   "date": "2026-10-17T19:30",
+   "home": "MoraBanc Andorra",
+   "away": "Breogan",
+   "score_home": 108,
+   "score_away": 102
+  },
+  {
+   "id": 513019,
+   "date": "2026-10-17T21:00",
+   "home": "San Pablo Burgos",
+   "away": "Obradoiro CAB",
+   "score_home": 72,
+   "score_away": 79
+  },
+  {
+   "id": 513020,
+   "date": "2026-10-18T12:00",
+   "home": "Basket Zaragoza",
+   "away": "Forca Lleida",
+   "score_home": 109,
+   "score_away": 98
+  },
+  {
+   "id": 513021,
+   "date": "2026-10-18T12:00",
+   "home": "Basquet Girona",
+   "away": "Leyma Coruna",
+   "score_home": 110,
+   "score_away": 90
+  },
+  {
+   "id": 513022,
+   "date": "2026-10-18T12:30",
+   "home": "Real Madrid",
+   "away": "Bilbao",
+   "score_home": 119,
+   "score_away": 84
+  },
+  {
+   "id": 513023,
+   "date": "2026-10-18T17:00",
+   "home": "Valencia",
+   "away": "Murcia",
+   "score_home": 116,
+   "score_away": 93
+  },
+  {
+   "id": 513024,
+   "date": "2026-10-18T18:00",
+   "home": "Tenerife",
+   "away": "Baskonia",
+   "score_home": 82,
+   "score_away": 77
+  },
+  {
+   "id": 513025,
+   "date": "2026-10-18T19:00",
+   "home": "Joventut Badalona",
+   "away": "Barcelona",
+   "score_home": 113,
+   "score_away": 89
+  },
+  {
+   "id": 513026,
+   "date": "2026-10-24T18:00",
+   "home": "Manresa",
+   "away": "San Pablo Burgos",
+   "score_home": 81,
+   "score_away": 99
+  },
+  {
+   "id": 513028,
+   "date": "2026-10-24T19:30",
+   "home": "Murcia",
+   "away": "Leyma Coruna",
+   "score_home": 88,
+   "score_away": 81
+  },
+  {
+   "id": 513029,
+   "date": "2026-10-24T21:00",
+   "home": "Barcelona",
+   "away": "Basket Zaragoza",
+   "score_home": 99,
+   "score_away": 81
+  },
+  {
+   "id": 513027,
+   "date": "2026-10-25T13:00",
+   "home": "Basquet Girona",
+   "away": "Joventut Badalona",
+   "score_home": 101,
+   "score_away": 87
+  },
+  {
+   "id": 513030,
+   "date": "2026-10-25T13:00",
+   "home": "Bilbao",
+   "away": "MoraBanc Andorra",
+   "score_home": 88,
+   "score_away": 76
+  },
+  {
+   "id": 513031,
+   "date": "2026-10-25T14:00",
+   "home": "Tenerife",
+   "away": "Obradoiro CAB",
+   "score_home": 106,
+   "score_away": 76
+  },
+  {
+   "id": 513032,
+   "date": "2026-10-25T18:00",
+   "home": "Valencia",
+   "away": "Baskonia",
+   "score_home": 84,
+   "score_away": 75
+  },
+  {
+   "id": 513033,
+   "date": "2026-10-25T19:00",
+   "home": "Breogan",
+   "away": "Unicaja",
+   "score_home": 90,
+   "score_away": 103
+  },
+  {
+   "id": 513034,
+   "date": "2026-10-25T20:00",
+   "home": "Forca Lleida",
+   "away": "Real Madrid",
+   "score_home": 86,
+   "score_away": 122
+  },
+  {
+   "id": 513035,
+   "date": "2026-10-31T19:00",
+   "home": "Basket Zaragoza",
+   "away": "Basquet Girona",
+   "score_home": 107,
+   "score_away": 78
+  },
+  {
+   "id": 513036,
+   "date": "2026-10-31T20:30",
+   "home": "Murcia",
+   "away": "Forca Lleida",
+   "score_home": 125,
+   "score_away": 98
+  },
+  {
+   "id": 513037,
+   "date": "2026-10-31T22:00",
+   "home": "Leyma Coruna",
+   "away": "Tenerife",
+   "score_home": 93,
+   "score_away": 89
+  },
+  {
+   "id": 513038,
+   "date": "2026-11-01T13:00",
+   "home": "Joventut Badalona",
+   "away": "Bilbao",
+   "score_home": 78,
+   "score_away": 81
+  },
+  {
+   "id": 513039,
+   "date": "2026-11-01T13:00",
+   "home": "Obradoiro CAB",
+   "away": "Breogan",
+   "score_home": 90,
+   "score_away": 110
+  },
+  {
+   "id": 513040,
+   "date": "2026-11-01T13:30",
+   "home": "Real Madrid",
+   "away": "San Pablo Burgos",
+   "score_home": 90,
+   "score_away": 79
+  },
+  {
+   "id": 513041,
+   "date": "2026-11-01T18:00",
+   "home": "Baskonia",
+   "away": "Manresa",
+   "score_home": 106,
+   "score_away": 83
+  },
+  {
+   "id": 513042,
+   "date": "2026-11-01T19:00",
+   "home": "MoraBanc Andorra",
+   "away": "Valencia",
+   "score_home": 79,
+   "score_away": 111
+  },
+  {
+   "id": 513043,
+   "date": "2026-11-01T20:00",
+   "home": "Unicaja",
+   "away": "Barcelona",
+   "score_home": 89,
+   "score_away": 92
+  },
+  {
+   "id": 513044,
+   "date": "2026-11-07T19:00",
+   "home": "Manresa",
+   "away": "Obradoiro CAB",
+   "score_home": 100,
+   "score_away": 99
+  },
+  {
+   "id": 513045,
+   "date": "2026-11-07T20:30",
+   "home": "Basquet Girona",
+   "away": "Bilbao",
+   "score_home": 92,
+   "score_away": 87
+  },
+  {
+   "id": 513046,
+   "date": "2026-11-07T22:00",
+   "home": "Forca Lleida",
+   "away": "Baskonia",
+   "score_home": 93,
+   "score_away": 98
+  },
+  {
+   "id": 513047,
+   "date": "2026-11-08T13:00",
+   "home": "Barcelona",
+   "away": "Breogan",
+   "score_home": 99,
+   "score_away": 91
+  },
+  {
+   "id": 513048,
+   "date": "2026-11-08T13:30",
+   "home": "San Pablo Burgos",
+   "away": "Valencia",
+   "score_home": 93,
+   "score_away": 100
+  },
+  {
+   "id": 513049,
+   "date": "2026-11-08T14:00",
+   "home": "Tenerife",
+   "away": "Joventut Badalona",
+   "score_home": 80,
+   "score_away": 74
+  },
+  {
+   "id": 513050,
+   "date": "2026-11-08T18:00",
+   "home": "Basket Zaragoza",
+   "away": "Unicaja",
+   "score_home": 96,
+   "score_away": 91
+  },
+  {
+   "id": 513051,
+   "date": "2026-11-08T19:00",
+   "home": "Leyma Coruna",
+   "away": "MoraBanc Andorra",
+   "score_home": 103,
+   "score_away": 100
+  },
+  {
+   "id": 513052,
+   "date": "2026-11-08T20:00",
+   "home": "Real Madrid",
+   "away": "Murcia",
+   "score_home": 90,
+   "score_away": 71
+  },
+  {
+   "id": 513053,
+   "date": "2026-11-14T19:00",
+   "home": "Breogan",
+   "away": "San Pablo Burgos",
+   "score_home": 119,
+   "score_away": 110
+  },
+  {
+   "id": 513054,
+   "date": "2026-11-14T20:30",
+   "home": "MoraBanc Andorra",
+   "away": "Tenerife",
+   "score_home": 84,
+   "score_away": 90
+  },
+  {
+   "id": 513055,
+   "date": "2026-11-14T22:00",
+   "home": "Joventut Badalona",
+   "away": "Basket Zaragoza",
+   "score_home": 99,
+   "score_away": 94
+  },
+  {
+   "id": 513056,
+   "date": "2026-11-15T13:00",
+   "home": "Forca Lleida",
+   "away": "Manresa",
+   "score_home": 92,
+   "score_away": 98
+  },
+  {
+   "id": 513057,
+   "date": "2026-11-15T13:00",
+   "home": "Valencia",
+   "away": "Leyma Coruna",
+   "score_home": 111,
+   "score_away": 97
+  },
+  {
+   "id": 513058,
+   "date": "2026-11-15T13:30",
+   "home": "Unicaja",
+   "away": "Basquet Girona",
+   "score_home": 82,
+   "score_away": 70
+  },
+  {
+   "id": 513059,
+   "date": "2026-11-15T18:00",
+   "home": "Barcelona",
+   "away": "Obradoiro CAB",
+   "score_home": 108,
+   "score_away": 83
+  },
+  {
+   "id": 513060,
+   "date": "2026-11-15T19:00",
+   "home": "Bilbao",
+   "away": "Murcia",
+   "score_home": 76,
+   "score_away": 84
+  },
+  {
+   "id": 513061,
+   "date": "2026-11-15T20:00",
+   "home": "Baskonia",
+   "away": "Real Madrid",
+   "score_home": 84,
+   "score_away": 98
+  },
+  {
+   "id": 513062,
+   "date": "2026-11-21T19:00",
+   "home": "San Pablo Burgos",
+   "away": "Unicaja",
+   "score_home": 71,
+   "score_away": 94
+  },
+  {
+   "id": 513063,
+   "date": "2026-11-21T20:30",
+   "home": "Manresa",
+   "away": "MoraBanc Andorra",
+   "score_home": 90,
+   "score_away": 86
+  },
+  {
+   "id": 513064,
+   "date": "2026-11-21T22:00",
+   "home": "Murcia",
+   "away": "Basket Zaragoza",
+   "score_home": 72,
+   "score_away": 74
+  },
+  {
+   "id": 513065,
+   "date": "2026-11-22T13:00",
+   "home": "Obradoiro CAB",
+   "away": "Basquet Girona",
+   "score_home": 91,
+   "score_away": 81
+  },
+  {
+   "id": 513066,
+   "date": "2026-11-22T13:00",
+   "home": "Bilbao",
+   "away": "Baskonia",
+   "score_home": 84,
+   "score_away": 80
+  },
+  {
+   "id": 513067,
+   "date": "2026-11-22T13:30",
+   "home": "Leyma Coruna",
+   "away": "Forca Lleida",
+   "score_home": 113,
+   "score_away": 100
+  },
+  {
+   "id": 513068,
+   "date": "2026-11-22T18:00",
+   "home": "Valencia",
+   "away": "Breogan",
+   "score_home": 129,
+   "score_away": 111
+  },
+  {
+   "id": 513069,
+   "date": "2026-11-22T19:00",
+   "home": "Tenerife",
+   "away": "Barcelona",
+   "score_home": 94,
+   "score_away": 82
+  },
+  {
+   "id": 513070,
+   "date": "2026-11-22T20:00",
+   "home": "Real Madrid",
+   "away": "Joventut Badalona",
+   "score_home": 91,
+   "score_away": 88
+  },
+  {
+   "id": 513071,
+   "date": "2026-12-05T19:00",
+   "home": "Forca Lleida",
+   "away": "Tenerife",
+   "score_home": 78,
+   "score_away": 92
+  },
+  {
+   "id": 513072,
+   "date": "2026-12-05T20:30",
+   "home": "Obradoiro CAB",
+   "away": "Bilbao",
+   "score_home": 102,
+   "score_away": 116
+  },
+  {
+   "id": 513073,
+   "date": "2026-12-05T22:00",
+   "home": "Basket Zaragoza",
+   "away": "Breogan",
+   "score_home": 94,
+   "score_away": 100
+  },
+  {
+   "id": 513074,
+   "date": "2026-12-06T13:00",
+   "home": "Manresa",
+   "away": "Leyma Coruna",
+   "score_home": 104,
+   "score_away": 83
+  },
+  {
+   "id": 513075,
+   "date": "2026-12-06T13:00",
+   "home": "Basquet Girona",
+   "away": "Barcelona",
+   "score_home": 91,
+   "score_away": 84
+  },
+  {
+   "id": 513076,
+   "date": "2026-12-06T13:30",
+   "home": "Real Madrid",
+   "away": "MoraBanc Andorra",
+   "score_home": 116,
+   "score_away": 78
+  },
+  {
+   "id": 513077,
+   "date": "2026-12-06T18:00",
+   "home": "San Pablo Burgos",
+   "away": "Joventut Badalona",
+   "score_home": 86,
+   "score_away": 78
+  },
+  {
+   "id": 513078,
+   "date": "2026-12-06T19:00",
+   "home": "Baskonia",
+   "away": "Murcia",
+   "score_home": 99,
+   "score_away": 97
+  },
+  {
+   "id": 513079,
+   "date": "2026-12-06T20:00",
+   "home": "Unicaja",
+   "away": "Valencia",
+   "score_home": 87,
+   "score_away": 101
+  },
+  {
+   "id": 513080,
+   "date": "2026-12-08T13:00",
+   "home": "Barcelona",
+   "away": "Forca Lleida",
+   "score_home": 105,
+   "score_away": 75
+  },
+  {
+   "id": 513081,
+   "date": "2026-12-08T13:00",
+   "home": "Baskonia",
+   "away": "Obradoiro CAB",
+   "score_home": 86,
+   "score_away": 77
+  },
+  {
+   "id": 513082,
+   "date": "2026-12-08T18:00",
+   "home": "Leyma Coruna",
+   "away": "Real Madrid",
+   "score_home": 83,
+   "score_away": 104
+  },
+  {
+   "id": 513083,
+   "date": "2026-12-08T20:00",
+   "home": "Joventut Badalona",
+   "away": "Valencia",
+   "score_home": 92,
+   "score_away": 84
+  }
+ ],
+ "generated_at": "2026-12-09T09:17:57+00:00",
+ "source": "api-sports.io",
+ "api_calls": 8,
+ "errors": []
+}
