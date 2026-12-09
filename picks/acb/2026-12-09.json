@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-09",
+ "sport": "Liga ACB (Espanha)",
+ "league_key": "acb",
+ "rules": "v2 (08/12/2026)",
+ "note": "Dados generated_at 2026-12-09T09:17:57+00:00 (recolha fresca). 1 jogo (Andorra vs Zaragoza, 21:00 Maputo); modelo inclina para Zaragoza (-2.3) mas sem linha .5 da 1xBet 1.80-2.05 com valor ≥ 0.97 (ref. Betfair). Sem palpites, revisão de lesões não necessária. Liquidação 08/12: 0 apostas.",
+ "picks": [],
+ "avoid": [
+  {
+   "match": "MoraBanc Andorra vs Basket Zaragoza",
+   "reason": "Basket Zaragoza (inclinação -2.3) sem linha .5 da 1xBet 1.80-2.05 com valor ≥ 0.97 vs Betfair"
+  }
+ ]
+}
