@@ -4,7 +4,8 @@ on:
   schedule:
     # 08h23 e 16h23 de Maputo. As odds vêm da cache do site (renovada no máximo de
     # 18 em 18 h por liga), por isso a segunda recolha quase não gasta créditos.
-    - cron: "23 6,14 * * *"
+    - cron: "23 6 * * *"
+    - cron: "23 14 * * *"
   workflow_dispatch:
     inputs:
       date:
@@ -42,6 +43,8 @@ jobs:
           if [ -n "${{ github.event.inputs.date }}" ]; then ARGS="$ARGS --date ${{ github.event.inputs.date }}"; fi
           python scripts/fetch_scorexl.py $ARGS
       - name: Completar com football-data + The Odds API
+        # Só às 08h23 e à mão: o plano grátis da The Odds API tem 500 créditos/mês (cerca de 8 por execução em dias de jogo).
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '23 6 * * *'
         # Grandes ligas sem Sportmonks: estatísticas do football-data.co.uk, jogos/odds/resultados da The Odds API.
         # Junta-se ao ficheiro do ScoreXL (as ligas que o ScoreXL já trouxer ficam como estão).
         env:
