@@ -3,8 +3,7 @@ name: Dados NBA (BALLDONTLIE)
 # Fonte NBA desde 08/12/2026 (substitui a api-sports): grava data/nba/D.json.
 # Secrets: BALLDONTLIE_KEY (obrigatório), THEODDSAPI_KEY (odds Pinnacle; sem ele não há odds).
 on:
-  schedule:
-    - cron: "47 */2 * * *"
+  # Desligado a 09/12/2026: o scorexl-backend (módulo engine) recolhe estes dados. Só à mão.
   workflow_dispatch:
     inputs:
       date:

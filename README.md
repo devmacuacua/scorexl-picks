@@ -1,3 +1,8 @@
+> **Descontinuado (09/12/2026).** Os palpites de futebol, NBA, Euroliga e ACB são feitos, liquidados e publicados
+> pelo `scorexl-backend` (módulo engine, `/engine/api/v1/...`). Este repositório fica como arquivo: os workflows já
+> não correm sozinhos e as tarefas agendadas que escreviam aqui foram retiradas. Os ficheiros `picks/` e `results/`
+> ficam como histórico.
+
 # scorexl-picks
 
 Feed diário de palpites gerado automaticamente para o ScoreXL.
