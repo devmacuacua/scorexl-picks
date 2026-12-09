@@ -100,6 +100,14 @@ A GitHub Action `.github/workflows/scorexl.yml` (08h23 e 16h23 de Maputo, ou Run
 
 Requer o secret `PICKS_ODDS_SECRET` (igual ao do `.env` do servidor). As odds vêm da cache do site, por isso não gastam a quota da The Odds API além do que o site já gasta.
 
+### Complemento sem Sportmonks (desde 09/12/2026)
+
+Sem a subscrição paga da Sportmonks, o ScoreXL só tem a Escócia e a Dinamarca. O mesmo workflow corre depois `scripts/fetch_free_football.py`, que acrescenta ao `data/football/D.json`, **no mesmo formato**, as ligas que o ScoreXL não trouxe: Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Liga Portugal, Eredivisie e Premiership escocesa (jogos com `"origin": "free"`).
+- Jogos e odds de golos (1xBet = `onexbet`, Pinnacle): The Odds API (secret `THEODDSAPI_KEY`, o mesmo da NBA). Cerca de 3 créditos por liga e execução.
+- Números da época por equipa (`overall`/`venue`, só campeonato): CSVs grátis do football-data.co.uk.
+- Resultados para liquidar: The Odds API `/scores` (golos) + football-data (cantos, intervalo, cartões).
+- Sem provas europeias (o football-data não as tem). O `football_model.py` e as regras v2 não mudam.
+
 ## Dados brutos (api-sports.io) — só NBA e basquetebol
 
 A GitHub Action `.github/workflows/apisports.yml` recolhe dados da api-sports.io e grava-os em `data/`:

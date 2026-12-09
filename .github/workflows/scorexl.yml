@@ -32,12 +32,24 @@ jobs:
         with:
           python-version: "3.12"
       - name: Recolher dados
+        id: scorexl
+        # Sem a Sportmonks paga, o ScoreXL só tem algumas ligas; se falhar, o passo seguinte continua.
+        continue-on-error: true
         env:
           PICKS_ODDS_SECRET: ${{ secrets.PICKS_ODDS_SECRET }}
         run: |
           ARGS="--days ${{ github.event.inputs.days || '2' }}"
           if [ -n "${{ github.event.inputs.date }}" ]; then ARGS="$ARGS --date ${{ github.event.inputs.date }}"; fi
           python scripts/fetch_scorexl.py $ARGS
+      - name: Completar com football-data + The Odds API
+        # Grandes ligas sem Sportmonks: estatísticas do football-data.co.uk, jogos/odds/resultados da The Odds API.
+        # Junta-se ao ficheiro do ScoreXL (as ligas que o ScoreXL já trouxer ficam como estão).
+        env:
+          THEODDSAPI_KEY: ${{ secrets.THEODDSAPI_KEY }}
+        run: |
+          ARGS="--days ${{ github.event.inputs.days || '2' }}"
+          if [ -n "${{ github.event.inputs.date }}" ]; then ARGS="$ARGS --date ${{ github.event.inputs.date }}"; fi
+          python scripts/fetch_free_football.py $ARGS
       - name: Publicar
         run: |
           git config user.name "scorexl-bot"
@@ -45,4 +57,4 @@ jobs:
           git add data/football
           if git diff --cached --quiet; then echo "Sem alterações"; exit 0; fi
           git commit -m "Dados futebol ScoreXL $(TZ=Africa/Maputo date +%F)"
-          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
+          for i in 1 2 3; do git pull --rebase origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }} && break; sleep 5; done
