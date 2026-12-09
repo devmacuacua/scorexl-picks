@@ -28,6 +28,35 @@ ROOT = Path(__file__).resolve().parent.parent
 MAPUTO = dt.timezone(dt.timedelta(hours=2))
 
 
+def keep_free(path: Path, data: dict) -> None:
+    """Mantém os jogos e resultados que o fetch_free_football.py acrescentou (origin=free).
+
+    A recolha das 16h23 só corre o ScoreXL; sem isto, apagava as ligas grátis do ficheiro.
+    Numa liga que o ScoreXL traga agora, ficam os jogos do ScoreXL.
+    """
+    if not path.exists():
+        return
+    try:
+        old = json.loads(path.read_text())
+    except Exception:
+        return
+    sx_leagues = {f.get("league_id") for f in data.get("fixtures", [])}
+    free_fx = [f for f in old.get("fixtures", []) if f.get("origin") == "free" and f.get("league_id") not in sx_leagues]
+    free_res = [y for y in old.get("yesterday_results", []) if y.get("origin") == "free"]
+    if not free_fx and not free_res:
+        return
+    data["fixtures"] = sorted(data.get("fixtures", []) + free_fx, key=lambda f: f.get("kickoff_maputo") or "")
+    data["yesterday_results"] = data.get("yesterday_results", []) + free_res
+    for k in ("generated_at_free", "free_api_calls", "odds_api_quota"):
+        if k in old:
+            data[k] = old[k]
+    if "origin=free" in (old.get("note") or "") and "origin=free" not in (data.get("note") or ""):
+        data["note"] = old["note"]
+    if "the-odds-api" in (old.get("source") or ""):
+        data["source"] = old["source"]
+    data["errors"] = data.get("errors", []) + [e for e in old.get("errors", []) if str(e).startswith("[free]")]
+
+
 def fetch(date: str) -> dict:
     req = urllib.request.Request(
         f"{URL}?date={date}",
@@ -71,6 +100,7 @@ def main() -> None:
             if old.get("fixtures"):
                 print(f"{path.relative_to(ROOT)}: o ScoreXL devolveu 0 jogos; mantém-se o ficheiro anterior ({len(old['fixtures'])} jogos)")
                 continue
+        keep_free(path, data)
         path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
         with_odds = sum(1 for f in data["fixtures"] if f["odds_goals"])
         print(f"{path.relative_to(ROOT)}: {len(data['fixtures'])} jogos ({with_odds} com odds), "

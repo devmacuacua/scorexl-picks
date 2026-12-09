@@ -299,7 +299,7 @@ def backtest(per_market=False):
     model = json.load(open(MODEL))
     st = {}
     for f in glob.glob(os.path.join(ROOT, "data", "study", "*.json")):
-        st.update(json.load(open(f))["fixtures"])
+        st.update(json.load(open(f)).get("fixtures", {}))
     res = {}
     files = sorted(glob.glob(os.path.join(ROOT, "data", "football", "*.json")))
     for f in files:
@@ -367,7 +367,7 @@ def settle(d):
             pass
     st = {}
     for f in glob.glob(os.path.join(ROOT, "data", "study", "*.json")):
-        st.update(json.load(open(f))["fixtures"])
+        st.update(json.load(open(f)).get("fixtures", {}))
     pdir, rdir = os.path.join(ROOT, "picks", "football"), os.path.join(ROOT, "results", "football")
 
     def grade_pick(p, y):
