@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-09",
+  "sport": "football",
+  "note": "Sem dados de hoje: não existe data/football/2026-12-09.json. O workflow scorexl.yml falha desde 05/12 ('ScoreXL falhou: Connection timed out' ao pedir feed.scorexl.com; última falha 08/12 20h58 Maputo) e a execução agendada das 08h23 de hoje não apareceu. Disparei-o à mão às 08h54 Maputo; 4 min depois continuava em curso, sem ficheiro. Sem odd real da 1xBet não há palpite (regra v2): picks []. Liquidação de 08/12: sem palpites a liquidar (summary reconstruído). Nota técnica: o settle rebentou com KeyError 'fixtures' por causa do novo data/study/basket_acb.json (formato de basquetebol); corri-o com esse ficheiro temporariamente fora da pasta, sem alterar scripts nem dados. Ficheiro novo.",
+  "picks": [],
+  "avoid": []
+}
