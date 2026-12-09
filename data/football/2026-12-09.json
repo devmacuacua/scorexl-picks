@@ -1,10 +1,1310 @@
 {
  "date": "2026-12-09",
  "sport": "football",
- "source": "scorexl.com (Sportmonks + The Odds API)",
- "generated_at": "2026-12-09T12:31:45.318Z",
- "note": "odds_goals: Mais/Menos golos do jogo todo (casas europeias; best = melhor odd, pinnacle = referência justa, onexbet = 1xBet). venue = equipa da casa em casa e visitante fora; overall = todos os jogos. prob = probabilidade de Mais na linha (%), média das duas equipas. metrics: goals, corners, cards (amarelos+vermelhos), shots (remates enquadrados), fouls, offsides; period ft/h1/h2.",
+ "source": "scorexl.com (Sportmonks + The Odds API) + football-data.co.uk + the-odds-api (formato scorexl)",
+ "generated_at": "2026-12-09T12:51:54.647Z",
+ "generated_at_free": "2026-12-09T12:52:04+00:00",
+ "note": "odds_goals: Mais/Menos golos do jogo todo (casas europeias; best = melhor odd, pinnacle = referência justa, onexbet = 1xBet). venue = equipa da casa em casa e visitante fora; overall = todos os jogos. prob = probabilidade de Mais na linha (%), média das duas equipas. metrics: goals, corners, cards (amarelos+vermelhos), shots (remates enquadrados), fouls, offsides; period ft/h1/h2. Jogos com origin=free: football-data.co.uk (números da época, só campeonato) + The Odds API (odds e resultados).",
  "fixtures": [],
- "yesterday_results": [],
- "errors": []
+ "yesterday_results": [
+  {
+   "id": null,
+   "competition": "Premier League",
+   "league_id": 8,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Everton",
+   "away": "Fulham",
+   "full_time": {
+    "goals": {
+     "home": 2,
+     "away": 2,
+     "total": 4
+    },
+    "corners": {
+     "home": 11,
+     "away": 5,
+     "total": 16
+    },
+    "cards": {
+     "home": 1,
+     "away": 2,
+     "total": 3
+    },
+    "shots": {
+     "home": 6,
+     "away": 6,
+     "total": 12
+    },
+    "fouls": {
+     "home": 5,
+     "away": 12,
+     "total": 17
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 1,
+     "away": 1,
+     "total": 2
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Premier League",
+   "league_id": 8,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Newcastle",
+   "away": "Sunderland",
+   "full_time": {
+    "goals": {
+     "home": 0,
+     "away": 1,
+     "total": 1
+    },
+    "corners": {
+     "home": 16,
+     "away": 0,
+     "total": 16
+    },
+    "cards": {
+     "home": 4,
+     "away": 3,
+     "total": 7
+    },
+    "shots": {
+     "home": 4,
+     "away": 3,
+     "total": 7
+    },
+    "fouls": {
+     "home": 13,
+     "away": 16,
+     "total": 29
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 0,
+     "away": 1,
+     "total": 1
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Premier League",
+   "league_id": 8,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Tottenham",
+   "away": "Arsenal",
+   "full_time": {
+    "goals": {
+     "home": 1,
+     "away": 1,
+     "total": 2
+    },
+    "corners": {
+     "home": 3,
+     "away": 3,
+     "total": 6
+    },
+    "cards": {
+     "home": 2,
+     "away": 1,
+     "total": 3
+    },
+    "shots": {
+     "home": 4,
+     "away": 4,
+     "total": 8
+    },
+    "fouls": {
+     "home": 16,
+     "away": 12,
+     "total": 28
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 1,
+     "away": 0,
+     "total": 1
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "La Liga",
+   "league_id": 564,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Osasuna",
+   "away": "Elche",
+   "full_time": {
+    "goals": {
+     "home": 2,
+     "away": 0,
+     "total": 2
+    },
+    "corners": {
+     "home": 1,
+     "away": 11,
+     "total": 12
+    },
+    "cards": {
+     "home": 1,
+     "away": 1,
+     "total": 2
+    },
+    "shots": {
+     "home": 4,
+     "away": 4,
+     "total": 8
+    },
+    "fouls": {
+     "home": 15,
+     "away": 12,
+     "total": 27
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 1,
+     "away": 0,
+     "total": 1
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "La Liga",
+   "league_id": 564,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Ath Bilbao",
+   "away": "Real Madrid",
+   "full_time": {
+    "goals": {
+     "home": 1,
+     "away": 1,
+     "total": 2
+    },
+    "corners": {
+     "home": 8,
+     "away": 4,
+     "total": 12
+    },
+    "cards": {
+     "home": 6,
+     "away": 3,
+     "total": 9
+    },
+    "shots": {
+     "home": 5,
+     "away": 3,
+     "total": 8
+    },
+    "fouls": {
+     "home": 27,
+     "away": 8,
+     "total": 35
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 0,
+     "away": 0,
+     "total": 0
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "La Liga",
+   "league_id": 564,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Getafe",
+   "away": "Valencia",
+   "full_time": {
+    "goals": {
+     "home": 0,
+     "away": 3,
+     "total": 3
+    },
+    "corners": {
+     "home": 6,
+     "away": 1,
+     "total": 7
+    },
+    "cards": {
+     "home": 5,
+     "away": 1,
+     "total": 6
+    },
+    "shots": {
+     "home": 4,
+     "away": 3,
+     "total": 7
+    },
+    "fouls": {
+     "home": 14,
+     "away": 15,
+     "total": 29
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 0,
+     "away": 0,
+     "total": 0
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "La Liga",
+   "league_id": 564,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Ath Madrid",
+   "away": "Betis",
+   "full_time": {
+    "goals": {
+     "home": 5,
+     "away": 6,
+     "total": 11
+    },
+    "corners": {
+     "home": 8,
+     "away": 3,
+     "total": 11
+    },
+    "cards": {
+     "home": 0,
+     "away": 2,
+     "total": 2
+    },
+    "shots": {
+     "home": 7,
+     "away": 9,
+     "total": 16
+    },
+    "fouls": {
+     "home": 12,
+     "away": 6,
+     "total": 18
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 2,
+     "away": 1,
+     "total": 3
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "La Liga",
+   "league_id": 564,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-07T12:00:00+02:00",
+   "home": "Sevilla",
+   "away": "Malaga",
+   "full_time": {
+    "goals": {
+     "home": 6,
+     "away": 1,
+     "total": 7
+    },
+    "corners": {
+     "home": 5,
+     "away": 4,
+     "total": 9
+    },
+    "cards": {
+     "home": 2,
+     "away": 3,
+     "total": 5
+    },
+    "shots": {
+     "home": 9,
+     "away": 1,
+     "total": 10
+    },
+    "fouls": {
+     "home": 18,
+     "away": 11,
+     "total": 29
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 2,
+     "away": 1,
+     "total": 3
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Serie A",
+   "league_id": 384,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Genoa",
+   "away": "Torino",
+   "full_time": {
+    "goals": {
+     "home": 2,
+     "away": 2,
+     "total": 4
+    },
+    "corners": {
+     "home": 5,
+     "away": 2,
+     "total": 7
+    },
+    "cards": {
+     "home": 1,
+     "away": 3,
+     "total": 4
+    },
+    "shots": {
+     "home": 3,
+     "away": 4,
+     "total": 7
+    },
+    "fouls": {
+     "home": 13,
+     "away": 12,
+     "total": 25
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 1,
+     "away": 1,
+     "total": 2
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Serie A",
+   "league_id": 384,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Lazio",
+   "away": "Atalanta",
+   "full_time": {
+    "goals": {
+     "home": 2,
+     "away": 2,
+     "total": 4
+    },
+    "corners": {
+     "home": 8,
+     "away": 3,
+     "total": 11
+    },
+    "cards": {
+     "home": 2,
+     "away": 4,
+     "total": 6
+    },
+    "shots": {
+     "home": 5,
+     "away": 8,
+     "total": 13
+    },
+    "fouls": {
+     "home": 9,
+     "away": 13,
+     "total": 22
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 1,
+     "away": 2,
+     "total": 3
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Serie A",
+   "league_id": 384,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Juventus",
+   "away": "Udinese",
+   "full_time": {
+    "goals": {
+     "home": 4,
+     "away": 0,
+     "total": 4
+    },
+    "corners": {
+     "home": 10,
+     "away": 0,
+     "total": 10
+    },
+    "cards": {
+     "home": 0,
+     "away": 2,
+     "total": 2
+    },
+    "shots": {
+     "home": 6,
+     "away": 0,
+     "total": 6
+    },
+    "fouls": {
+     "home": 11,
+     "away": 5,
+     "total": 16
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 1,
+     "away": 0,
+     "total": 1
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Serie A",
+   "league_id": 384,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Milan",
+   "away": "Parma",
+   "full_time": {
+    "goals": {
+     "home": 1,
+     "away": 0,
+     "total": 1
+    },
+    "corners": {
+     "home": 11,
+     "away": 0,
+     "total": 11
+    },
+    "cards": {
+     "home": 0,
+     "away": 3,
+     "total": 3
+    },
+    "shots": {
+     "home": 4,
+     "away": 0,
+     "total": 4
+    },
+    "fouls": {
+     "home": 9,
+     "away": 11,
+     "total": 20
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 0,
+     "away": 0,
+     "total": 0
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Serie A",
+   "league_id": 384,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-07T12:00:00+02:00",
+   "home": "Venezia",
+   "away": "Sassuolo",
+   "full_time": {
+    "goals": {
+     "home": 2,
+     "away": 1,
+     "total": 3
+    },
+    "corners": {
+     "home": 8,
+     "away": 3,
+     "total": 11
+    },
+    "cards": {
+     "home": 5,
+     "away": 3,
+     "total": 8
+    },
+    "shots": {
+     "home": 8,
+     "away": 3,
+     "total": 11
+    },
+    "fouls": {
+     "home": 15,
+     "away": 10,
+     "total": 25
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 0,
+     "away": 1,
+     "total": 1
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Serie A",
+   "league_id": 384,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-07T12:00:00+02:00",
+   "home": "Fiorentina",
+   "away": "Cagliari",
+   "full_time": {
+    "goals": {
+     "home": 3,
+     "away": 1,
+     "total": 4
+    },
+    "corners": {
+     "home": 8,
+     "away": 3,
+     "total": 11
+    },
+    "cards": {
+     "home": 1,
+     "away": 3,
+     "total": 4
+    },
+    "shots": {
+     "home": 11,
+     "away": 3,
+     "total": 14
+    },
+    "fouls": {
+     "home": 13,
+     "away": 11,
+     "total": 24
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 2,
+     "away": 1,
+     "total": 3
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Bundesliga",
+   "league_id": 82,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Schalke 04",
+   "away": "Dortmund",
+   "full_time": {
+    "goals": {
+     "home": 0,
+     "away": 1,
+     "total": 1
+    },
+    "corners": {
+     "home": 2,
+     "away": 4,
+     "total": 6
+    },
+    "cards": {
+     "home": 3,
+     "away": 1,
+     "total": 4
+    },
+    "shots": {
+     "home": 3,
+     "away": 2,
+     "total": 5
+    },
+    "fouls": {
+     "home": 7,
+     "away": 10,
+     "total": 17
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 0,
+     "away": 1,
+     "total": 1
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Bundesliga",
+   "league_id": 82,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Elversberg",
+   "away": "Stuttgart",
+   "full_time": {
+    "goals": {
+     "home": 5,
+     "away": 2,
+     "total": 7
+    },
+    "corners": {
+     "home": 6,
+     "away": 7,
+     "total": 13
+    },
+    "cards": {
+     "home": 3,
+     "away": 2,
+     "total": 5
+    },
+    "shots": {
+     "home": 11,
+     "away": 4,
+     "total": 15
+    },
+    "fouls": {
+     "home": 12,
+     "away": 10,
+     "total": 22
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 3,
+     "away": 0,
+     "total": 3
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Ligue 1",
+   "league_id": 301,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Troyes",
+   "away": "Lyon",
+   "full_time": {
+    "goals": {
+     "home": 1,
+     "away": 2,
+     "total": 3
+    },
+    "corners": {
+     "home": 7,
+     "away": 1,
+     "total": 8
+    },
+    "cards": {
+     "home": 1,
+     "away": 2,
+     "total": 3
+    },
+    "shots": {
+     "home": 5,
+     "away": 4,
+     "total": 9
+    },
+    "fouls": {
+     "home": 12,
+     "away": 15,
+     "total": 27
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 0,
+     "away": 1,
+     "total": 1
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Ligue 1",
+   "league_id": 301,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Rennes",
+   "away": "Brest",
+   "full_time": {
+    "goals": {
+     "home": 4,
+     "away": 3,
+     "total": 7
+    },
+    "corners": {
+     "home": 4,
+     "away": 3,
+     "total": 7
+    },
+    "cards": {
+     "home": 2,
+     "away": 1,
+     "total": 3
+    },
+    "shots": {
+     "home": 8,
+     "away": 3,
+     "total": 11
+    },
+    "fouls": {
+     "home": 13,
+     "away": 9,
+     "total": 22
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 2,
+     "away": 1,
+     "total": 3
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Ligue 1",
+   "league_id": 301,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Marseille",
+   "away": "Nice",
+   "full_time": {
+    "goals": {
+     "home": 1,
+     "away": 0,
+     "total": 1
+    },
+    "corners": {
+     "home": 4,
+     "away": 7,
+     "total": 11
+    },
+    "cards": {
+     "home": 2,
+     "away": 3,
+     "total": 5
+    },
+    "shots": {
+     "home": 5,
+     "away": 4,
+     "total": 9
+    },
+    "fouls": {
+     "home": 9,
+     "away": 9,
+     "total": 18
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 0,
+     "away": 0,
+     "total": 0
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Liga Portugal",
+   "league_id": 462,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Estrela",
+   "away": "Gil Vicente",
+   "full_time": {
+    "goals": {
+     "home": 1,
+     "away": 0,
+     "total": 1
+    },
+    "corners": {
+     "home": 1,
+     "away": 7,
+     "total": 8
+    },
+    "cards": {
+     "home": 3,
+     "away": 2,
+     "total": 5
+    },
+    "shots": {
+     "home": 2,
+     "away": 4,
+     "total": 6
+    },
+    "fouls": {
+     "home": 17,
+     "away": 13,
+     "total": 30
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 1,
+     "away": 0,
+     "total": 1
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Liga Portugal",
+   "league_id": 462,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Rio Ave",
+   "away": "Casa Pia",
+   "full_time": {
+    "goals": {
+     "home": 2,
+     "away": 2,
+     "total": 4
+    },
+    "corners": {
+     "home": 0,
+     "away": 4,
+     "total": 4
+    },
+    "cards": {
+     "home": 5,
+     "away": 2,
+     "total": 7
+    },
+    "shots": {
+     "home": 5,
+     "away": 4,
+     "total": 9
+    },
+    "fouls": {
+     "home": 21,
+     "away": 17,
+     "total": 38
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 2,
+     "away": 1,
+     "total": 3
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Liga Portugal",
+   "league_id": 462,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Estoril",
+   "away": "Guimaraes",
+   "full_time": {
+    "goals": {
+     "home": 0,
+     "away": 0,
+     "total": 0
+    },
+    "corners": {
+     "home": 5,
+     "away": 7,
+     "total": 12
+    },
+    "cards": {
+     "home": 3,
+     "away": 3,
+     "total": 6
+    },
+    "shots": {
+     "home": 2,
+     "away": 0,
+     "total": 2
+    },
+    "fouls": {
+     "home": 11,
+     "away": 22,
+     "total": 33
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 0,
+     "away": 0,
+     "total": 0
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Liga Portugal",
+   "league_id": 462,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Famalicao",
+   "away": "Academico Viseu",
+   "full_time": {
+    "goals": {
+     "home": 3,
+     "away": 1,
+     "total": 4
+    },
+    "corners": {
+     "home": 4,
+     "away": 2,
+     "total": 6
+    },
+    "cards": {
+     "home": 1,
+     "away": 3,
+     "total": 4
+    },
+    "shots": {
+     "home": 7,
+     "away": 3,
+     "total": 10
+    },
+    "fouls": {
+     "home": 12,
+     "away": 14,
+     "total": 26
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 1,
+     "away": 0,
+     "total": 1
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Liga Portugal",
+   "league_id": 462,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-07T12:00:00+02:00",
+   "home": "Alverca",
+   "away": "Moreirense",
+   "full_time": {
+    "goals": {
+     "home": 4,
+     "away": 2,
+     "total": 6
+    },
+    "corners": {
+     "home": 0,
+     "away": 4,
+     "total": 4
+    },
+    "cards": {
+     "home": 3,
+     "away": 3,
+     "total": 6
+    },
+    "shots": {
+     "home": 6,
+     "away": 4,
+     "total": 10
+    },
+    "fouls": {
+     "home": 15,
+     "away": 20,
+     "total": 35
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 2,
+     "away": 0,
+     "total": 2
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Eredivisie",
+   "league_id": 72,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Heerenveen",
+   "away": "Cambuur",
+   "full_time": {
+    "goals": {
+     "home": 2,
+     "away": 1,
+     "total": 3
+    },
+    "corners": {
+     "home": 8,
+     "away": 9,
+     "total": 17
+    },
+    "cards": {
+     "home": 1,
+     "away": 3,
+     "total": 4
+    },
+    "shots": {
+     "home": 8,
+     "away": 4,
+     "total": 12
+    },
+    "fouls": {
+     "home": 13,
+     "away": 12,
+     "total": 25
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 0,
+     "away": 0,
+     "total": 0
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Eredivisie",
+   "league_id": 72,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Ajax",
+   "away": "Utrecht",
+   "full_time": {
+    "goals": {
+     "home": 4,
+     "away": 0,
+     "total": 4
+    },
+    "corners": {
+     "home": 11,
+     "away": 3,
+     "total": 14
+    },
+    "cards": {
+     "home": 1,
+     "away": 0,
+     "total": 1
+    },
+    "shots": {
+     "home": 12,
+     "away": 3,
+     "total": 15
+    },
+    "fouls": {
+     "home": 6,
+     "away": 11,
+     "total": 17
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 2,
+     "away": 0,
+     "total": 2
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Eredivisie",
+   "league_id": 72,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-06T12:00:00+02:00",
+   "home": "Go Ahead Eagles",
+   "away": "Twente",
+   "full_time": {
+    "goals": {
+     "home": 3,
+     "away": 2,
+     "total": 5
+    },
+    "corners": {
+     "home": 7,
+     "away": 4,
+     "total": 11
+    },
+    "cards": {
+     "home": 3,
+     "away": 2,
+     "total": 5
+    },
+    "shots": {
+     "home": 5,
+     "away": 5,
+     "total": 10
+    },
+    "fouls": {
+     "home": 9,
+     "away": 14,
+     "total": 23
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 1,
+     "away": 0,
+     "total": 1
+    },
+    "corners": null,
+    "cards": null
+   }
+  },
+  {
+   "id": null,
+   "competition": "Premiership",
+   "league_id": 501,
+   "origin": "free",
+   "kickoff_maputo": "2026-12-07T12:00:00+02:00",
+   "home": "Hibernian",
+   "away": "Rangers",
+   "full_time": {
+    "goals": {
+     "home": 1,
+     "away": 2,
+     "total": 3
+    },
+    "corners": {
+     "home": 6,
+     "away": 6,
+     "total": 12
+    },
+    "cards": {
+     "home": 4,
+     "away": 3,
+     "total": 7
+    },
+    "shots": {
+     "home": 3,
+     "away": 3,
+     "total": 6
+    },
+    "fouls": {
+     "home": 12,
+     "away": 11,
+     "total": 23
+    },
+    "offsides": null
+   },
+   "first_half": {
+    "goals": {
+     "home": 0,
+     "away": 1,
+     "total": 1
+    },
+    "corners": null,
+    "cards": null
+   }
+  }
+ ],
+ "errors": [],
+ "free_api_calls": {
+  "odds": 0,
+  "scores": 0,
+  "football_data": 8,
+  "events": 8
+ },
+ "odds_api_quota": {
+  "x-requests-remaining": "437",
+  "x-requests-used": "63"
+ }
 }
