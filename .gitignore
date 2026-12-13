@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+
+# NBA v3 study: raw BALLDONTLIE downloads (large, re-downloadable)
+data/study/nba_v3/raw/
