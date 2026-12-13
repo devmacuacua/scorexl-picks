@@ -1,0 +1,25 @@
+{
+  "_doc": "NBA v3 selection gates (nbav3/select.py). validated=false: these are the starting values; the backtest (backtest.py) reports how each would have done out of sample and only then do they become the production values. While validated=false the model runs in shadow only. 13/12/2026 (4 weeks of archive): value above the sharp price was anti-predictive (value >= 1.06: 35-144), so ev_max caps it as a likely stale quote; 1.00-1.04 was positive in both halves of the test (+6-9% / +9-10%, ~75 bets), not enough to validate. BEST is off (ev_best 99) until a criterion survives validation: within 1.00-1.04 the higher-value half lost (-16.8%) and the lower half won, i.e. value is not yet a strength signal.",
+  "validated": false,
+  "markets": [
+    "moneyline",
+    "spread",
+    "total"
+  ],
+  "odds_min": 1.5,
+  "odds_max": 2.6,
+  "require_sharp": true,
+  "require_agreement": false,
+  "min_logged_games": 3,
+  "ev_secondary": 1.0,
+  "ev_best": 99,
+  "ev_high": 1.035,
+  "edge_min": 0.0,
+  "edge_best": 0.01,
+  "max_per_game": 1,
+  "max_best": 3,
+  "max_secondary": 3,
+  "warmup_days": 5,
+  "ev_max": 1.04,
+  "require_exact": false
+}
